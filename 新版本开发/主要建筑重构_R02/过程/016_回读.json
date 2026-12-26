@@ -1,0 +1,162 @@
+{
+  "code": "016",
+  "title": "凌云塔",
+  "source": "016 凌云塔 · 重构 R01.blend",
+  "sourceSha": "7872d63f57b4a95cf679f6c0561d1b0b02aead33ab6e8dc5a9605eadc50deca2",
+  "file": "016 凌云塔 · 重构 R02.blend",
+  "sha": "470cf2d1e7beb3ed5f036758a68cfb15abe187a3e1765546fec330fb145c2cce",
+  "deps": {
+    "001.blend": "99ce1b828d4760285bf39512e6f192e7405f433e1e7f25288cc5fa0aad4c7d49",
+    "104.blend": "fefdb5cec4ca54f3778e0542f081b8d49900bb0341ac7812a534a065169a5cc2"
+  },
+  "baseline": {
+    "code": "016",
+    "title": "凌云塔",
+    "design": "七层八角攒尖，灰白粉壁、长身宝珠、直棂平座与高起翘，原凌云塔题额。",
+    "objects": 8449,
+    "meshes": 501,
+    "faces": 14061420,
+    "bounds": [
+      -9.2766,
+      -11.4887,
+      0.0,
+      9.2766,
+      11.4887,
+      49.808
+    ],
+    "size": [
+      18.5532,
+      22.9774,
+      49.808
+    ],
+    "posts": 56,
+    "roles": {
+      "V14原构件": 2455,
+      "V14铺作": 5168,
+      "内梯": 1,
+      "原题匾": 9,
+      "塔刹": 1,
+      "壶门": 28,
+      "实作": 320,
+      "屋面": 56,
+      "移装": 383,
+      "窗龛": 28
+    },
+    "stock": [
+      "001.blend",
+      "104.blend"
+    ],
+    "linked_meshes": 46,
+    "eaves": 7,
+    "faces_per_storey": 8,
+    "openings": 28,
+    "niches": 28,
+    "roof_min_z": [
+      5.656,
+      12.399,
+      18.639,
+      24.136,
+      29.152,
+      33.823,
+      38.105
+    ],
+    "plaque": "凌雲塔",
+    "plaque_x": [
+      0.465,
+      -0.038,
+      -0.503
+    ],
+    "max_joint_mm": 0.0,
+    "max_offset_mm": 0.01,
+    "geometrySlots": "3210e34afd99615a89759a5bf17eb33398fc0989be24e554f6eed93c7c847438",
+    "overrides": 0
+  },
+  "audit": {
+    "code": "016",
+    "title": "凌云塔",
+    "design": "七层八角攒尖，灰白粉壁、长身宝珠、直棂平座与高起翘，原凌云塔题额。四间轻栏圆光配细棂，台缘圆心勾栏，塔面窗龛嵌月轮。",
+    "objects": 8673,
+    "meshes": 537,
+    "faces": 14115060,
+    "bounds": [
+      -9.2766,
+      -11.4887,
+      0.0,
+      9.2766,
+      11.4887,
+      49.808
+    ],
+    "size": [
+      18.5532,
+      22.9774,
+      49.808
+    ],
+    "posts": 56,
+    "roles": {
+      "V14原构件": 2455,
+      "V14铺作": 5168,
+      "内梯": 1,
+      "原题匾": 9,
+      "塔刹": 1,
+      "塔坊深化 · 台明": 8,
+      "塔坊深化 · 塔身": 56,
+      "塔坊深化 · 平座": 48,
+      "塔坊深化 · 廊柱": 56,
+      "塔坊深化 · 翼角": 56,
+      "壶门": 28,
+      "实作": 320,
+      "屋面": 56,
+      "移装": 383,
+      "窗龛": 28
+    },
+    "stock": [
+      "001.blend",
+      "104.blend"
+    ],
+    "linked_meshes": 46,
+    "eaves": 7,
+    "faces_per_storey": 8,
+    "openings": 28,
+    "niches": 28,
+    "roof_min_z": [
+      5.656,
+      12.399,
+      18.639,
+      24.136,
+      29.152,
+      33.823,
+      38.105
+    ],
+    "plaque": "凌雲塔",
+    "plaque_x": [
+      0.465,
+      -0.038,
+      -0.503
+    ],
+    "max_joint_mm": 0.0,
+    "max_offset_mm": 0.01,
+    "geometrySlots": "05e85f9d717d3148935dec225545f21c6e02a55fe31cb60c94dff822c31f036d",
+    "overrides": 112
+  },
+  "changes": {
+    "design": "四间轻栏圆光配细棂，台缘圆心勾栏，塔面窗龛嵌月轮。",
+    "instances": 224,
+    "unique": 36,
+    "newFaces": 33576,
+    "newUniqueFaces": 6584,
+    "materials": {
+      "swaps": {
+        "凌云窑色": 112
+      },
+      "materialCount": 2,
+      "names": [
+        "R02 · 凌云窑色 · 烟青烧陶",
+        "R02 · 凌云窑色 · 脊瓦深黛"
+      ]
+    }
+  },
+  "driver": "c543f5e0153fa1968bbfd61bed6c1bf835861f149cec5b09008b29db35e78039",
+  "craft": "9c8069f739cbc2408daee07a9dc8b452325419e2772ca60d39920804ce6f1b98",
+  "script": "1ec8d4697ec15d55f95c33034a1e3b30f3881c0ab3c579cc729d3ebc7889ceba",
+  "reopened": true
+}

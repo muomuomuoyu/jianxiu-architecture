@@ -1,0 +1,43 @@
+{
+  "config": {
+    "pos": [
+      -104.892,
+      -131.52,
+      6.102
+    ],
+    "tar": [
+      -104.435,
+      -129.732,
+      6.68
+    ],
+    "lens": 157,
+    "shift": 0,
+    "w": 1344,
+    "h": 810,
+    "samples": 16,
+    "seed": 104,
+    "exposure": 0,
+    "display": "AgX / Medium High Contrast",
+    "texLimit": 2048,
+    "lighting": "neutral",
+    "device": "CPU",
+    "denoise": "OPENIMAGEDENOISE",
+    "tile": 512
+  },
+  "source": "5d004228826f2024cb7c1581d7df68d75be4cce65edbbc3fa66e28810a4e556b",
+  "env": {
+    "radius": 5.5,
+    "center": [
+      -104.435,
+      -129.732,
+      6.68
+    ],
+    "meshes": 546,
+    "setHash": "f34f95bfbb68ab32acb6ef26c2b2451d7727ddc6c4bae400f07b4d2f1951236d"
+  },
+  "script": "256fed103206aebd2712a7f609a37b9badde50729864087e4537f2db78dce22a",
+  "params": "348fc5560becec154def0aedffc42cd674e5f61836378b139edaa0285e308292",
+  "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+  "image": "8e8fa53a3ee0b7b3911ad7d88aaffd4d0b3cb8cf05ad48a320a0ee013479e186",
+  "seconds": 139.34
+}

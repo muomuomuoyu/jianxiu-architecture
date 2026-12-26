@@ -1,0 +1,82 @@
+{
+  "code": "003",
+  "title": "问道院悬殿",
+  "design": "高台重檐，五开间三路登堂，内设两级讲坛",
+  "file": "003 问道院悬殿 · 重构 R01.blend",
+  "sha": "701720ca2e788ce9c7eb72333e3a7fda1ead35ccc8dd2c7d8c71185845808f87",
+  "audit": {
+    "code": "003",
+    "title": "问道院悬殿",
+    "design": "高台重檐，五开间三路登堂，内设两级讲坛",
+    "objects": 6246,
+    "meshes": 1445,
+    "faces": 8145799,
+    "bounds": [
+      -10.16,
+      -8.86,
+      -0.0,
+      10.16,
+      6.7162,
+      14.1307
+    ],
+    "size": [
+      20.32,
+      15.5762,
+      14.1307
+    ],
+    "posts": 32,
+    "bearing_posts": 28,
+    "eaves": 2,
+    "beam_z": [
+      5.41,
+      9.0364
+    ],
+    "max_joint_mm": 0.004,
+    "max_offset_mm": 0.013,
+    "stairs": [
+      9,
+      9,
+      9
+    ],
+    "rise_mm": [
+      151.11,
+      151.12
+    ],
+    "plaque": "問道院",
+    "roles": {
+      "其他": 830,
+      "铺地": 132,
+      "踏步": 92,
+      "屋盖": 1125,
+      "瓦作": 8,
+      "铺作": 3695,
+      "柱头枋": 66,
+      "拱眼壁": 28,
+      "方础": 32,
+      "覆盆": 32,
+      "柱身": 32,
+      "门槛": 3,
+      "格扇": 18,
+      "门环": 6,
+      "匾作": 6,
+      "题字": 3,
+      "廊灯": 18,
+      "明披": 120
+    },
+    "stock": [
+      "001.blend",
+      "104.blend"
+    ],
+    "linked_meshes": 1436,
+    "leaf_height_m": 2.954,
+    "leaf_min_width_m": 0.536,
+    "open_angles": []
+  },
+  "builder": "bd190cf354871a6240eea8338a3649f052cd24fdf793dc9e80aeca7002b5963f",
+  "deps": {
+    "001.blend": "99ce1b828d4760285bf39512e6f192e7405f433e1e7f25288cc5fa0aad4c7d49",
+    "104.blend": "fefdb5cec4ca54f3778e0542f081b8d49900bb0341ac7812a534a065169a5cc2"
+  },
+  "reopened": true,
+  "measured_by": "ccc195b2fe99714a5dcab85350caf93802a157bd86bdaa7f06f27200f65c801b"
+}

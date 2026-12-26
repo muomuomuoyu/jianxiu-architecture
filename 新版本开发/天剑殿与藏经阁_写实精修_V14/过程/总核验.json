@@ -1,0 +1,3163 @@
+{
+  "models": {
+    "001": {
+      "material": {
+        "哑光07 材作05 / 旧彩 · 旧朱柱漆": {
+          "instances": 56,
+          "sample": "TJ04 wood_table_001_Diffuse",
+          "role": "柱漆",
+          "changed": true,
+          "added": 35,
+          "finish": "V14 / 柱漆 · 弦切木丝与髹层厚薄",
+          "endSeal": false
+        },
+        "哑光07 材作05 / 旧彩 · 退朱顺纹": {
+          "instances": 472,
+          "sample": "TJ04 wood_table_001_Diffuse",
+          "role": "退朱",
+          "changed": true,
+          "added": 35,
+          "finish": "V14 / 退朱 · 弦切木丝与髹层厚薄",
+          "endSeal": false
+        },
+        "哑光07 材作05 / 旧彩 · 青黛栱木": {
+          "instances": 36,
+          "sample": "TJ04 wood_table_001_Diffuse",
+          "role": "青黛",
+          "changed": true,
+          "added": 35,
+          "finish": "V14 / 青黛 · 弦切木丝与髹层厚薄",
+          "endSeal": false
+        },
+        "哑光07 材作05 / 旧彩 · 素榉枓木": {
+          "instances": 238,
+          "sample": "榉木 B · 顺材 BaseColor",
+          "role": "素榉",
+          "changed": true,
+          "added": 35,
+          "finish": "V14 / 素榉 · 弦切木丝与髹层厚薄",
+          "endSeal": false
+        },
+        "哑光07 木作06 / 旧彩 · 退朱顺纹": {
+          "instances": 1784,
+          "sample": "TJ04 wood_table_001_Diffuse",
+          "role": "退朱",
+          "changed": true,
+          "added": 35,
+          "finish": "V14 / 退朱 · 弦切木丝与髹层厚薄",
+          "endSeal": false
+        },
+        "哑光07 木作06 / 旧彩 · 素榉枓木": {
+          "instances": 2848,
+          "sample": "榉木 B · 顺材 BaseColor",
+          "role": "素榉",
+          "changed": true,
+          "added": 35,
+          "finish": "V14 / 素榉 · 弦切木丝与髹层厚薄",
+          "endSeal": false
+        },
+        "哑光07 木作06 / 旧彩 · 青黛栱木": {
+          "instances": 752,
+          "sample": "TJ04 wood_table_001_Diffuse",
+          "role": "青黛",
+          "changed": true,
+          "added": 35,
+          "finish": "V14 / 青黛 · 弦切木丝与髹层厚薄",
+          "endSeal": false
+        }
+      },
+      "old": "02bb6c72c07d640154a63a289d8afe5c16f7a1e9d30b2ddba894c76de14c3f07",
+      "new": "5d004228826f2024cb7c1581d7df68d75be4cce65edbbc3fa66e28810a4e556b",
+      "checks": {
+        "meshes": 121,
+        "attempted": 924,
+        "pieces": 924,
+        "retained": 0,
+        "arms": 1834,
+        "added": 0,
+        "addedFaces": 0,
+        "moved": 184028,
+        "peakMM": 0.0853,
+        "minAreaRatio": 0.789655,
+        "minCosine": 0.975674,
+        "lipPeakBeforeDeg": 3.394687,
+        "peakTurnBeforeDeg": 3.603521,
+        "turnDiffRmsBeforeDeg": 0.22235,
+        "lipDiffRmsBeforeDeg": 0.0685,
+        "meanJoinBeforeDeg": 1.21692,
+        "overBeforeDeg": 0.0,
+        "bevelRmsBeforeDeg": 8.715315,
+        "lipPeakAfterDeg": 3.389111,
+        "peakTurnAfterDeg": 3.553592,
+        "turnDiffRmsAfterDeg": 0.21987,
+        "lipDiffRmsAfterDeg": 0.06677,
+        "meanJoinAfterDeg": 1.21536,
+        "overAfterDeg": 0.0,
+        "bevelRmsAfterDeg": 8.700744,
+        "changedMeshes": 98,
+        "changedPieces": 763,
+        "risenMeshes": 11,
+        "restoredMeshes": 11,
+        "lipDownMeshes": 95,
+        "bandEdges": 4750542,
+        "allImproved": 95,
+        "joins": 9562,
+        "risen": 94,
+        "restored": 94,
+        "aboveV10": 0,
+        "worse11": 0,
+        "worse12": 0,
+        "better13": 7636,
+        "excessExact": 0,
+        "meanJoinV10Deg": 1.31081,
+        "maxExcessDeg": 0.0,
+        "slopedMin": 0.52028,
+        "peakTurnUpMeshes": 0,
+        "lipPeakUpMeshes": 0,
+        "bevelRmsUpMeshes": 0,
+        "lipDiffRmsUpMeshes": 0,
+        "turnDiffRmsUpMeshes": 0,
+        "worse13": 0
+      },
+      "frame": {
+        "meshes": 1478,
+        "pieces": 6178,
+        "v04pieces": 5365,
+        "otherFinishes": {
+          "哑光07 材作05 / 旧彩 · 朱褐枋面": 45,
+          "哑光07 材作05 / 旧彩 · 朱褐枋面 / 旧彩 · 窗额原纹精修": 3
+        },
+        "frameHash": "3732ba1777325ec85353c3a4945f0e88b8711dd25fbdbf2841364eac19b880a8",
+        "originalMaskEdges": 81184
+      },
+      "packed": 63,
+      "graphs": {
+        "哑光07 材作05 / 旧彩 · 旧朱柱漆": {
+          "nodes": 392,
+          "image": "TJ04 wood_table_001_Diffuse",
+          "graph": "b655b675a399f7e4dbde2c7e61b6269ee667935fb834bd563e281cdc546893cc"
+        },
+        "哑光07 材作05 / 旧彩 · 退朱顺纹": {
+          "nodes": 392,
+          "image": "TJ04 wood_table_001_Diffuse",
+          "graph": "f6b57cef2a85b35b0fbb3789a99808ebdc49e580c32a574d118422d94f4c84e7"
+        },
+        "哑光07 材作05 / 旧彩 · 青黛栱木": {
+          "nodes": 392,
+          "image": "TJ04 wood_table_001_Diffuse",
+          "graph": "adbc1bd18ab66def6c70c8ac1422a3c5470ebd277b20f71c223a93ce4af70bf5"
+        },
+        "哑光07 材作05 / 旧彩 · 素榉枓木": {
+          "nodes": 284,
+          "image": "榉木 B · 顺材 BaseColor",
+          "graph": "7494a311fb7df2d78165e0bed86903cd855087eaa0b0800255053a191d5d9e4b"
+        },
+        "哑光07 木作06 / 旧彩 · 退朱顺纹": {
+          "nodes": 392,
+          "image": "TJ04 wood_table_001_Diffuse",
+          "graph": "f6b57cef2a85b35b0fbb3789a99808ebdc49e580c32a574d118422d94f4c84e7"
+        },
+        "哑光07 木作06 / 旧彩 · 素榉枓木": {
+          "nodes": 284,
+          "image": "榉木 B · 顺材 BaseColor",
+          "graph": "7494a311fb7df2d78165e0bed86903cd855087eaa0b0800255053a191d5d9e4b"
+        },
+        "哑光07 木作06 / 旧彩 · 青黛栱木": {
+          "nodes": 392,
+          "image": "TJ04 wood_table_001_Diffuse",
+          "graph": "adbc1bd18ab66def6c70c8ac1422a3c5470ebd277b20f71c223a93ce4af70bf5"
+        }
+      }
+    },
+    "104": {
+      "material": {
+        "精修 / 哑光07 材作05 / 旧彩 · 退朱顺纹.002": {
+          "instances": 803,
+          "sample": "书阁 wood_table_001 Diffuse 4096.002",
+          "role": "退朱",
+          "changed": true,
+          "added": 35,
+          "finish": "V14 / 退朱 · 弦切木丝与髹层厚薄",
+          "endSeal": true
+        },
+        "精修 / 哑光07 材作05 / 旧彩 · 旧朱柱漆.002": {
+          "instances": 170,
+          "sample": "书阁 wood_table_001 Diffuse 4096.001",
+          "role": "柱漆",
+          "changed": true,
+          "added": 35,
+          "finish": "V14 / 柱漆 · 弦切木丝与髹层厚薄",
+          "endSeal": false
+        },
+        "精修 / 哑光07 木作06 / 旧彩 · 退朱顺纹.002": {
+          "instances": 1206,
+          "sample": "书阁 wood_table_001 Diffuse 4096.002",
+          "role": "退朱",
+          "changed": true,
+          "added": 35,
+          "finish": "V14 / 退朱 · 弦切木丝与髹层厚薄",
+          "endSeal": true
+        },
+        "精修 / 哑光07 木作06 / 旧彩 · 素榉枓木.002": {
+          "instances": 3008,
+          "sample": "榉木 B · 顺材 BaseColor.001",
+          "role": "素榉",
+          "changed": true,
+          "added": 35,
+          "finish": "V14 / 素榉 · 弦切木丝与髹层厚薄",
+          "endSeal": false
+        },
+        "精修 / 哑光07 木作06 / 旧彩 · 青黛栱木.002": {
+          "instances": 670,
+          "sample": "书阁 wood_table_001 Diffuse 4096.002",
+          "role": "青黛",
+          "changed": true,
+          "added": 35,
+          "finish": "V14 / 青黛 · 弦切木丝与髹层厚薄",
+          "endSeal": false
+        },
+        "精修 / 哑光07 材作05 / 旧彩 · 青黛栱木.002": {
+          "instances": 372,
+          "sample": "书阁 wood_table_001 Diffuse 4096.002",
+          "role": "青黛",
+          "changed": true,
+          "added": 35,
+          "finish": "V14 / 青黛 · 弦切木丝与髹层厚薄",
+          "endSeal": false
+        }
+      },
+      "old": "ab8f21a2ff1e03c29b7688e320d345a5486038c90c48ae6d049832907761527f",
+      "new": "5e80bf99c16a07a1923a2141e94ee85c7b0edd71d9ba90956b018164c6896eba",
+      "checks": {
+        "meshes": 203,
+        "attempted": 927,
+        "pieces": 927,
+        "retained": 0,
+        "arms": 1770,
+        "added": 0,
+        "addedFaces": 0,
+        "moved": 175194,
+        "peakMM": 0.059522,
+        "minAreaRatio": 0.840042,
+        "minCosine": 0.992416,
+        "lipPeakBeforeDeg": 3.470447,
+        "peakTurnBeforeDeg": 3.734216,
+        "turnDiffRmsBeforeDeg": 0.22235,
+        "lipDiffRmsBeforeDeg": 0.06365,
+        "meanJoinBeforeDeg": 1.171,
+        "overBeforeDeg": -0.011573,
+        "bevelRmsBeforeDeg": 8.217244,
+        "lipPeakAfterDeg": 3.435376,
+        "peakTurnAfterDeg": 3.725055,
+        "turnDiffRmsAfterDeg": 0.21992,
+        "lipDiffRmsAfterDeg": 0.0634,
+        "meanJoinAfterDeg": 1.17041,
+        "overAfterDeg": -0.011118,
+        "bevelRmsAfterDeg": 8.211905,
+        "changedMeshes": 147,
+        "changedPieces": 685,
+        "risenMeshes": 6,
+        "restoredMeshes": 6,
+        "lipDownMeshes": 104,
+        "bandEdges": 5010646,
+        "allImproved": 104,
+        "joins": 9188,
+        "risen": 23,
+        "restored": 23,
+        "aboveV10": 0,
+        "worse11": 0,
+        "worse12": 0,
+        "better13": 4103,
+        "excessExact": 0,
+        "meanJoinV10Deg": 1.27289,
+        "maxExcessDeg": 0.0,
+        "slopedMin": 0.521024,
+        "peakTurnUpMeshes": 0,
+        "lipPeakUpMeshes": 0,
+        "bevelRmsUpMeshes": 0,
+        "lipDiffRmsUpMeshes": 0,
+        "turnDiffRmsUpMeshes": 0,
+        "worse13": 0
+      },
+      "frame": {
+        "meshes": 1574,
+        "pieces": 6229,
+        "v04pieces": 5017,
+        "otherFinishes": {},
+        "frameHash": "bd26e67f0a35889fc4fb3171dd7acce4e6b5827d17fcdb2a6d5f58dfbfaf265e",
+        "originalMaskEdges": 1208192
+      },
+      "packed": 59,
+      "graphs": {
+        "精修 / 哑光07 材作05 / 旧彩 · 退朱顺纹.002": {
+          "nodes": 412,
+          "image": "书阁 wood_table_001 Diffuse 4096.002",
+          "graph": "1eecca58284f39199b69b841a6c886e5bd0ed60d878bed5c27e9a0a50d6f317f"
+        },
+        "精修 / 哑光07 材作05 / 旧彩 · 旧朱柱漆.002": {
+          "nodes": 392,
+          "image": "书阁 wood_table_001 Diffuse 4096.001",
+          "graph": "b655b675a399f7e4dbde2c7e61b6269ee667935fb834bd563e281cdc546893cc"
+        },
+        "精修 / 哑光07 木作06 / 旧彩 · 退朱顺纹.002": {
+          "nodes": 412,
+          "image": "书阁 wood_table_001 Diffuse 4096.002",
+          "graph": "1eecca58284f39199b69b841a6c886e5bd0ed60d878bed5c27e9a0a50d6f317f"
+        },
+        "精修 / 哑光07 木作06 / 旧彩 · 素榉枓木.002": {
+          "nodes": 284,
+          "image": "榉木 B · 顺材 BaseColor.001",
+          "graph": "7494a311fb7df2d78165e0bed86903cd855087eaa0b0800255053a191d5d9e4b"
+        },
+        "精修 / 哑光07 木作06 / 旧彩 · 青黛栱木.002": {
+          "nodes": 392,
+          "image": "书阁 wood_table_001 Diffuse 4096.002",
+          "graph": "adbc1bd18ab66def6c70c8ac1422a3c5470ebd277b20f71c223a93ce4af70bf5"
+        },
+        "精修 / 哑光07 材作05 / 旧彩 · 青黛栱木.002": {
+          "nodes": 392,
+          "image": "书阁 wood_table_001 Diffuse 4096.002",
+          "graph": "adbc1bd18ab66def6c70c8ac1422a3c5470ebd277b20f71c223a93ce4af70bf5"
+        }
+      }
+    }
+  },
+  "views": {
+    "001_斜面": {
+      "images": [
+        {
+          "config": {
+            "pos": [
+              -126.19,
+              -132.57,
+              5.75
+            ],
+            "tar": [
+              -127.22,
+              -129.96,
+              6.555
+            ],
+            "lens": 118,
+            "shift": 0,
+            "w": 1344,
+            "h": 810,
+            "samples": 14,
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX / Medium High Contrast",
+            "texLimit": 2048,
+            "lighting": "neutral",
+            "device": "CPU",
+            "denoise": "OPENIMAGEDENOISE",
+            "tile": 512
+          },
+          "source": "02bb6c72c07d640154a63a289d8afe5c16f7a1e9d30b2ddba894c76de14c3f07",
+          "env": {
+            "radius": 8.5,
+            "center": [
+              -127.3,
+              -129.97,
+              6.57
+            ],
+            "meshes": 856,
+            "setHash": "8cd1c1798b399b7a9d73fe108479a69e3f816b90a5b220ed408a6db82368a1c5"
+          },
+          "script": "cfce274bf5c3af8345210991b21cf323aa8f5adb992788c567b6098689c30d6b",
+          "params": "078de488f48bb14499ea742f77231b453cd59ce00dd5279005b61e95f5d68564",
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "image": "44c7cf2e95b6107ef9d1be44db57f7046e0553f481a184e9e2a8464a3ababfb7",
+          "seconds": 61.63
+        },
+        {
+          "config": {
+            "pos": [
+              -126.19,
+              -132.57,
+              5.75
+            ],
+            "tar": [
+              -127.22,
+              -129.96,
+              6.555
+            ],
+            "lens": 118,
+            "shift": 0,
+            "w": 1344,
+            "h": 810,
+            "samples": 14,
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX / Medium High Contrast",
+            "texLimit": 2048,
+            "lighting": "neutral",
+            "device": "CPU",
+            "denoise": "OPENIMAGEDENOISE",
+            "tile": 512
+          },
+          "source": "5d004228826f2024cb7c1581d7df68d75be4cce65edbbc3fa66e28810a4e556b",
+          "env": {
+            "radius": 8.5,
+            "center": [
+              -127.3,
+              -129.97,
+              6.57
+            ],
+            "meshes": 856,
+            "setHash": "8cd1c1798b399b7a9d73fe108479a69e3f816b90a5b220ed408a6db82368a1c5"
+          },
+          "script": "b86c8d2edf09ab17d2dba746364797af97e7f0fe76189a6bcb24e0b10353f17f",
+          "params": "078de488f48bb14499ea742f77231b453cd59ce00dd5279005b61e95f5d68564",
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "image": "3c95123d85a9203fa1c09ce48de11a9a3030b83037471b2f3345e5fb7227fbd3",
+          "seconds": 102.19
+        }
+      ],
+      "meanDelta": 1.228
+    },
+    "001_弧口": {
+      "images": [
+        {
+          "config": {
+            "pos": [
+              -126.36,
+              -131.82,
+              5.99
+            ],
+            "tar": [
+              -126.902,
+              -129.754,
+              6.665
+            ],
+            "lens": 123,
+            "shift": 0,
+            "w": 1344,
+            "h": 810,
+            "samples": 16,
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX / Medium High Contrast",
+            "texLimit": 2048,
+            "lighting": "neutral",
+            "device": "CPU",
+            "denoise": "OPENIMAGEDENOISE",
+            "tile": 512
+          },
+          "source": "02bb6c72c07d640154a63a289d8afe5c16f7a1e9d30b2ddba894c76de14c3f07",
+          "env": {
+            "radius": 8.5,
+            "center": [
+              -127.3,
+              -129.97,
+              6.57
+            ],
+            "meshes": 856,
+            "setHash": "8cd1c1798b399b7a9d73fe108479a69e3f816b90a5b220ed408a6db82368a1c5"
+          },
+          "script": "cfce274bf5c3af8345210991b21cf323aa8f5adb992788c567b6098689c30d6b",
+          "params": "078de488f48bb14499ea742f77231b453cd59ce00dd5279005b61e95f5d68564",
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "image": "b47b9c58555f3f10d0d23e68c87146c7fd5c3fbcce75ca223a135b492cf7ddcf",
+          "seconds": 73.57
+        },
+        {
+          "config": {
+            "pos": [
+              -126.36,
+              -131.82,
+              5.99
+            ],
+            "tar": [
+              -126.902,
+              -129.754,
+              6.665
+            ],
+            "lens": 123,
+            "shift": 0,
+            "w": 1344,
+            "h": 810,
+            "samples": 16,
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX / Medium High Contrast",
+            "texLimit": 2048,
+            "lighting": "neutral",
+            "device": "CPU",
+            "denoise": "OPENIMAGEDENOISE",
+            "tile": 512
+          },
+          "source": "5d004228826f2024cb7c1581d7df68d75be4cce65edbbc3fa66e28810a4e556b",
+          "env": {
+            "radius": 8.5,
+            "center": [
+              -127.3,
+              -129.97,
+              6.57
+            ],
+            "meshes": 856,
+            "setHash": "8cd1c1798b399b7a9d73fe108479a69e3f816b90a5b220ed408a6db82368a1c5"
+          },
+          "script": "b86c8d2edf09ab17d2dba746364797af97e7f0fe76189a6bcb24e0b10353f17f",
+          "params": "078de488f48bb14499ea742f77231b453cd59ce00dd5279005b61e95f5d68564",
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "image": "a52c759d7dc38545d4791b76c76e722f36751670376987caec226b91cb5a4d52",
+          "seconds": 98.87
+        }
+      ],
+      "meanDelta": 0.726
+    },
+    "001_斗栱": {
+      "images": [
+        {
+          "config": {
+            "pos": [
+              -125.78,
+              -133.94,
+              5.96
+            ],
+            "tar": [
+              -127.3,
+              -129.97,
+              6.57
+            ],
+            "lens": 60,
+            "shift": 0,
+            "w": 1320,
+            "h": 825,
+            "samples": 12,
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX / Medium High Contrast",
+            "texLimit": 2048,
+            "lighting": "neutral",
+            "device": "CPU",
+            "denoise": "OPENIMAGEDENOISE",
+            "tile": 512
+          },
+          "source": "02bb6c72c07d640154a63a289d8afe5c16f7a1e9d30b2ddba894c76de14c3f07",
+          "env": {
+            "radius": 8.5,
+            "center": [
+              -127.3,
+              -129.97,
+              6.57
+            ],
+            "meshes": 856,
+            "setHash": "8cd1c1798b399b7a9d73fe108479a69e3f816b90a5b220ed408a6db82368a1c5"
+          },
+          "script": "cfce274bf5c3af8345210991b21cf323aa8f5adb992788c567b6098689c30d6b",
+          "params": "078de488f48bb14499ea742f77231b453cd59ce00dd5279005b61e95f5d68564",
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "image": "65c5890228a5e7b43012ee90fbe9b770df7e0052fc6647806e3d1cf1fc1b4c77",
+          "seconds": 52.85
+        },
+        {
+          "config": {
+            "pos": [
+              -125.78,
+              -133.94,
+              5.96
+            ],
+            "tar": [
+              -127.3,
+              -129.97,
+              6.57
+            ],
+            "lens": 60,
+            "shift": 0,
+            "w": 1320,
+            "h": 825,
+            "samples": 12,
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX / Medium High Contrast",
+            "texLimit": 2048,
+            "lighting": "neutral",
+            "device": "CPU",
+            "denoise": "OPENIMAGEDENOISE",
+            "tile": 512
+          },
+          "source": "5d004228826f2024cb7c1581d7df68d75be4cce65edbbc3fa66e28810a4e556b",
+          "env": {
+            "radius": 8.5,
+            "center": [
+              -127.3,
+              -129.97,
+              6.57
+            ],
+            "meshes": 856,
+            "setHash": "8cd1c1798b399b7a9d73fe108479a69e3f816b90a5b220ed408a6db82368a1c5"
+          },
+          "script": "b86c8d2edf09ab17d2dba746364797af97e7f0fe76189a6bcb24e0b10353f17f",
+          "params": "078de488f48bb14499ea742f77231b453cd59ce00dd5279005b61e95f5d68564",
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "image": "8acad06523920336738a97a77fffdb644c07d17bca2282995cbe83f428efb525",
+          "seconds": 85.92
+        }
+      ],
+      "meanDelta": 0.864
+    },
+    "001_檐下": {
+      "images": [
+        {
+          "config": {
+            "pos": [
+              -125.24,
+              -134.25,
+              4.7
+            ],
+            "tar": [
+              -127.22,
+              -129.97,
+              6.52
+            ],
+            "lens": 52,
+            "shift": 0,
+            "w": 1296,
+            "h": 840,
+            "samples": 12,
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX / Medium High Contrast",
+            "texLimit": 2048,
+            "lighting": "neutral",
+            "device": "CPU",
+            "denoise": "OPENIMAGEDENOISE",
+            "tile": 512
+          },
+          "source": "02bb6c72c07d640154a63a289d8afe5c16f7a1e9d30b2ddba894c76de14c3f07",
+          "env": {
+            "radius": 8.5,
+            "center": [
+              -127.3,
+              -129.97,
+              6.57
+            ],
+            "meshes": 856,
+            "setHash": "8cd1c1798b399b7a9d73fe108479a69e3f816b90a5b220ed408a6db82368a1c5"
+          },
+          "script": "cfce274bf5c3af8345210991b21cf323aa8f5adb992788c567b6098689c30d6b",
+          "params": "078de488f48bb14499ea742f77231b453cd59ce00dd5279005b61e95f5d68564",
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "image": "ee0edc1010c882ba45425355cbe6177d047701a10a061627b084cbffb9df66be",
+          "seconds": 53.79
+        },
+        {
+          "config": {
+            "pos": [
+              -125.24,
+              -134.25,
+              4.7
+            ],
+            "tar": [
+              -127.22,
+              -129.97,
+              6.52
+            ],
+            "lens": 52,
+            "shift": 0,
+            "w": 1296,
+            "h": 840,
+            "samples": 12,
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX / Medium High Contrast",
+            "texLimit": 2048,
+            "lighting": "neutral",
+            "device": "CPU",
+            "denoise": "OPENIMAGEDENOISE",
+            "tile": 512
+          },
+          "source": "5d004228826f2024cb7c1581d7df68d75be4cce65edbbc3fa66e28810a4e556b",
+          "env": {
+            "radius": 8.5,
+            "center": [
+              -127.3,
+              -129.97,
+              6.57
+            ],
+            "meshes": 856,
+            "setHash": "8cd1c1798b399b7a9d73fe108479a69e3f816b90a5b220ed408a6db82368a1c5"
+          },
+          "script": "b86c8d2edf09ab17d2dba746364797af97e7f0fe76189a6bcb24e0b10353f17f",
+          "params": "078de488f48bb14499ea742f77231b453cd59ce00dd5279005b61e95f5d68564",
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "image": "e7ff3e57ae5cdeeb5e50036cd650538cfc902066599270805130c704a4ce42f8",
+          "seconds": 91.46
+        }
+      ],
+      "meanDelta": 0.454
+    },
+    "001_补间": {
+      "images": [
+        {
+          "config": {
+            "pos": [
+              -104.892,
+              -131.52,
+              6.102
+            ],
+            "tar": [
+              -104.435,
+              -129.732,
+              6.68
+            ],
+            "lens": 157,
+            "shift": 0,
+            "w": 1344,
+            "h": 810,
+            "samples": 16,
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX / Medium High Contrast",
+            "texLimit": 2048,
+            "lighting": "neutral",
+            "device": "CPU",
+            "denoise": "OPENIMAGEDENOISE",
+            "tile": 512
+          },
+          "source": "02bb6c72c07d640154a63a289d8afe5c16f7a1e9d30b2ddba894c76de14c3f07",
+          "env": {
+            "radius": 5.5,
+            "center": [
+              -104.435,
+              -129.732,
+              6.68
+            ],
+            "meshes": 546,
+            "setHash": "f34f95bfbb68ab32acb6ef26c2b2451d7727ddc6c4bae400f07b4d2f1951236d"
+          },
+          "script": "762a2ca332ca6c8809d3ef8b1b41e285cf3b8cedafb92b81ebf0a12dc9820265",
+          "params": "348fc5560becec154def0aedffc42cd674e5f61836378b139edaa0285e308292",
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "image": "78462727421382d6e72630ed2ede90e875afdec6984d25c501fdcfc51879e3d1",
+          "seconds": 69.72
+        },
+        {
+          "config": {
+            "pos": [
+              -104.892,
+              -131.52,
+              6.102
+            ],
+            "tar": [
+              -104.435,
+              -129.732,
+              6.68
+            ],
+            "lens": 157,
+            "shift": 0,
+            "w": 1344,
+            "h": 810,
+            "samples": 16,
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX / Medium High Contrast",
+            "texLimit": 2048,
+            "lighting": "neutral",
+            "device": "CPU",
+            "denoise": "OPENIMAGEDENOISE",
+            "tile": 512
+          },
+          "source": "5d004228826f2024cb7c1581d7df68d75be4cce65edbbc3fa66e28810a4e556b",
+          "env": {
+            "radius": 5.5,
+            "center": [
+              -104.435,
+              -129.732,
+              6.68
+            ],
+            "meshes": 546,
+            "setHash": "f34f95bfbb68ab32acb6ef26c2b2451d7727ddc6c4bae400f07b4d2f1951236d"
+          },
+          "script": "256fed103206aebd2712a7f609a37b9badde50729864087e4537f2db78dce22a",
+          "params": "348fc5560becec154def0aedffc42cd674e5f61836378b139edaa0285e308292",
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "image": "8e8fa53a3ee0b7b3911ad7d88aaffd4d0b3cb8cf05ad48a320a0ee013479e186",
+          "seconds": 139.34
+        }
+      ],
+      "meanDelta": 0.945
+    },
+    "104_斜面": {
+      "images": [
+        {
+          "config": {
+            "pos": [
+              171.33,
+              -53.65,
+              4.4
+            ],
+            "tar": [
+              172.2,
+              -51.6,
+              5.065
+            ],
+            "lens": 113,
+            "shift": 0,
+            "w": 1344,
+            "h": 810,
+            "samples": 14,
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX / Medium High Contrast",
+            "texLimit": 2048,
+            "lighting": "neutral",
+            "device": "CPU",
+            "denoise": "OPENIMAGEDENOISE",
+            "tile": 512
+          },
+          "source": "ab8f21a2ff1e03c29b7688e320d345a5486038c90c48ae6d049832907761527f",
+          "env": {
+            "radius": 5.85,
+            "center": [
+              172.22,
+              -51.6,
+              5.01
+            ],
+            "meshes": 1373,
+            "setHash": "60795008ad79cf5ee1be34f451af669d471f0bf3f58eb37ec9f5436b01d67aaa"
+          },
+          "script": "cfce274bf5c3af8345210991b21cf323aa8f5adb992788c567b6098689c30d6b",
+          "params": "078de488f48bb14499ea742f77231b453cd59ce00dd5279005b61e95f5d68564",
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "image": "493db893e12328082f38ab589c7eab6b40e1d625016b3ef3e921be9a3ce9b692",
+          "seconds": 64.1
+        },
+        {
+          "config": {
+            "pos": [
+              171.33,
+              -53.65,
+              4.4
+            ],
+            "tar": [
+              172.2,
+              -51.6,
+              5.065
+            ],
+            "lens": 113,
+            "shift": 0,
+            "w": 1344,
+            "h": 810,
+            "samples": 14,
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX / Medium High Contrast",
+            "texLimit": 2048,
+            "lighting": "neutral",
+            "device": "CPU",
+            "denoise": "OPENIMAGEDENOISE",
+            "tile": 512
+          },
+          "source": "5e80bf99c16a07a1923a2141e94ee85c7b0edd71d9ba90956b018164c6896eba",
+          "env": {
+            "radius": 5.85,
+            "center": [
+              172.22,
+              -51.6,
+              5.01
+            ],
+            "meshes": 1373,
+            "setHash": "60795008ad79cf5ee1be34f451af669d471f0bf3f58eb37ec9f5436b01d67aaa"
+          },
+          "script": "b86c8d2edf09ab17d2dba746364797af97e7f0fe76189a6bcb24e0b10353f17f",
+          "params": "078de488f48bb14499ea742f77231b453cd59ce00dd5279005b61e95f5d68564",
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "image": "1c7f2c95f55cf1168222144e98360be303a98c7e8f5121c56ab6ea80338f61e0",
+          "seconds": 88.89
+        }
+      ],
+      "meanDelta": 1.008
+    },
+    "104_弧口": {
+      "images": [
+        {
+          "config": {
+            "pos": [
+              171.255,
+              -53.44,
+              4.52
+            ],
+            "tar": [
+              171.858,
+              -51.672,
+              5.108
+            ],
+            "lens": 132,
+            "shift": 0,
+            "w": 1344,
+            "h": 810,
+            "samples": 16,
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX / Medium High Contrast",
+            "texLimit": 2048,
+            "lighting": "neutral",
+            "device": "CPU",
+            "denoise": "OPENIMAGEDENOISE",
+            "tile": 512
+          },
+          "source": "ab8f21a2ff1e03c29b7688e320d345a5486038c90c48ae6d049832907761527f",
+          "env": {
+            "radius": 5.85,
+            "center": [
+              172.22,
+              -51.6,
+              5.01
+            ],
+            "meshes": 1373,
+            "setHash": "60795008ad79cf5ee1be34f451af669d471f0bf3f58eb37ec9f5436b01d67aaa"
+          },
+          "script": "cfce274bf5c3af8345210991b21cf323aa8f5adb992788c567b6098689c30d6b",
+          "params": "078de488f48bb14499ea742f77231b453cd59ce00dd5279005b61e95f5d68564",
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "image": "5d283b4fde2ecf3f5a474796db5663df983e4e6bc6469ec14b47939a187afd06",
+          "seconds": 78.86
+        },
+        {
+          "config": {
+            "pos": [
+              171.255,
+              -53.44,
+              4.52
+            ],
+            "tar": [
+              171.858,
+              -51.672,
+              5.108
+            ],
+            "lens": 132,
+            "shift": 0,
+            "w": 1344,
+            "h": 810,
+            "samples": 16,
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX / Medium High Contrast",
+            "texLimit": 2048,
+            "lighting": "neutral",
+            "device": "CPU",
+            "denoise": "OPENIMAGEDENOISE",
+            "tile": 512
+          },
+          "source": "5e80bf99c16a07a1923a2141e94ee85c7b0edd71d9ba90956b018164c6896eba",
+          "env": {
+            "radius": 5.85,
+            "center": [
+              172.22,
+              -51.6,
+              5.01
+            ],
+            "meshes": 1373,
+            "setHash": "60795008ad79cf5ee1be34f451af669d471f0bf3f58eb37ec9f5436b01d67aaa"
+          },
+          "script": "b86c8d2edf09ab17d2dba746364797af97e7f0fe76189a6bcb24e0b10353f17f",
+          "params": "078de488f48bb14499ea742f77231b453cd59ce00dd5279005b61e95f5d68564",
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "image": "ff15d9850d3f25fc3a49943709fbf038d2cf9b1bf660e82ad354be316a6775de",
+          "seconds": 124.38
+        }
+      ],
+      "meanDelta": 1.343
+    },
+    "104_斗栱": {
+      "images": [
+        {
+          "config": {
+            "pos": [
+              170.6,
+              -55.47,
+              4.24
+            ],
+            "tar": [
+              172.22,
+              -51.6,
+              5.01
+            ],
+            "lens": 60,
+            "shift": 0,
+            "w": 1320,
+            "h": 825,
+            "samples": 12,
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX / Medium High Contrast",
+            "texLimit": 2048,
+            "lighting": "neutral",
+            "device": "CPU",
+            "denoise": "OPENIMAGEDENOISE",
+            "tile": 512
+          },
+          "source": "ab8f21a2ff1e03c29b7688e320d345a5486038c90c48ae6d049832907761527f",
+          "env": {
+            "radius": 5.85,
+            "center": [
+              172.22,
+              -51.6,
+              5.01
+            ],
+            "meshes": 1373,
+            "setHash": "60795008ad79cf5ee1be34f451af669d471f0bf3f58eb37ec9f5436b01d67aaa"
+          },
+          "script": "cfce274bf5c3af8345210991b21cf323aa8f5adb992788c567b6098689c30d6b",
+          "params": "078de488f48bb14499ea742f77231b453cd59ce00dd5279005b61e95f5d68564",
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "image": "8e54becb97cebbef3ef9173e5e1c98512c992608a707136c9fbb49c40b8f2672",
+          "seconds": 49.91
+        },
+        {
+          "config": {
+            "pos": [
+              170.6,
+              -55.47,
+              4.24
+            ],
+            "tar": [
+              172.22,
+              -51.6,
+              5.01
+            ],
+            "lens": 60,
+            "shift": 0,
+            "w": 1320,
+            "h": 825,
+            "samples": 12,
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX / Medium High Contrast",
+            "texLimit": 2048,
+            "lighting": "neutral",
+            "device": "CPU",
+            "denoise": "OPENIMAGEDENOISE",
+            "tile": 512
+          },
+          "source": "5e80bf99c16a07a1923a2141e94ee85c7b0edd71d9ba90956b018164c6896eba",
+          "env": {
+            "radius": 5.85,
+            "center": [
+              172.22,
+              -51.6,
+              5.01
+            ],
+            "meshes": 1373,
+            "setHash": "60795008ad79cf5ee1be34f451af669d471f0bf3f58eb37ec9f5436b01d67aaa"
+          },
+          "script": "b86c8d2edf09ab17d2dba746364797af97e7f0fe76189a6bcb24e0b10353f17f",
+          "params": "078de488f48bb14499ea742f77231b453cd59ce00dd5279005b61e95f5d68564",
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "image": "eff02a77c025a8821593e5c7c6286e7e6f50749fbf734d9a1c55192af1426569",
+          "seconds": 78.21
+        }
+      ],
+      "meanDelta": 0.695
+    },
+    "104_檐下": {
+      "images": [
+        {
+          "config": {
+            "pos": [
+              172.11,
+              -56.65,
+              3.38
+            ],
+            "tar": [
+              174.12,
+              -51.74,
+              4.85
+            ],
+            "lens": 42,
+            "shift": 0,
+            "w": 1296,
+            "h": 840,
+            "samples": 12,
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX / Medium High Contrast",
+            "texLimit": 2048,
+            "lighting": "neutral",
+            "device": "CPU",
+            "denoise": "OPENIMAGEDENOISE",
+            "tile": 512
+          },
+          "source": "ab8f21a2ff1e03c29b7688e320d345a5486038c90c48ae6d049832907761527f",
+          "env": {
+            "radius": 5.85,
+            "center": [
+              172.22,
+              -51.6,
+              5.01
+            ],
+            "meshes": 1373,
+            "setHash": "60795008ad79cf5ee1be34f451af669d471f0bf3f58eb37ec9f5436b01d67aaa"
+          },
+          "script": "cfce274bf5c3af8345210991b21cf323aa8f5adb992788c567b6098689c30d6b",
+          "params": "078de488f48bb14499ea742f77231b453cd59ce00dd5279005b61e95f5d68564",
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "image": "8076b177fcaea6fe1541a989284bbae2a4feb34aa8ce6bfc5ba37a3821bae18a",
+          "seconds": 41.44
+        },
+        {
+          "config": {
+            "pos": [
+              172.11,
+              -56.65,
+              3.38
+            ],
+            "tar": [
+              174.12,
+              -51.74,
+              4.85
+            ],
+            "lens": 42,
+            "shift": 0,
+            "w": 1296,
+            "h": 840,
+            "samples": 12,
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX / Medium High Contrast",
+            "texLimit": 2048,
+            "lighting": "neutral",
+            "device": "CPU",
+            "denoise": "OPENIMAGEDENOISE",
+            "tile": 512
+          },
+          "source": "5e80bf99c16a07a1923a2141e94ee85c7b0edd71d9ba90956b018164c6896eba",
+          "env": {
+            "radius": 5.85,
+            "center": [
+              172.22,
+              -51.6,
+              5.01
+            ],
+            "meshes": 1373,
+            "setHash": "60795008ad79cf5ee1be34f451af669d471f0bf3f58eb37ec9f5436b01d67aaa"
+          },
+          "script": "b86c8d2edf09ab17d2dba746364797af97e7f0fe76189a6bcb24e0b10353f17f",
+          "params": "078de488f48bb14499ea742f77231b453cd59ce00dd5279005b61e95f5d68564",
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "image": "a36c976c864245ca67e1c28f53384eb5e179f7242248aa06f77c9783764b92fb",
+          "seconds": 65.19
+        }
+      ],
+      "meanDelta": 0.431
+    },
+    "104_补间": {
+      "images": [
+        {
+          "config": {
+            "pos": [
+              182.852,
+              -49.222,
+              10.367
+            ],
+            "tar": [
+              181.568,
+              -48.855,
+              10.821
+            ],
+            "lens": 145,
+            "shift": 0,
+            "w": 1344,
+            "h": 810,
+            "samples": 16,
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX / Medium High Contrast",
+            "texLimit": 2048,
+            "lighting": "neutral",
+            "device": "CPU",
+            "denoise": "OPENIMAGEDENOISE",
+            "tile": 512
+          },
+          "source": "ab8f21a2ff1e03c29b7688e320d345a5486038c90c48ae6d049832907761527f",
+          "env": {
+            "radius": 4.65,
+            "center": [
+              181.568,
+              -48.855,
+              10.821
+            ],
+            "meshes": 895,
+            "setHash": "aff15768bcc1b264fdedc173a18fa1513de69f250213f1b29df6424a8850bd82"
+          },
+          "script": "762a2ca332ca6c8809d3ef8b1b41e285cf3b8cedafb92b81ebf0a12dc9820265",
+          "params": "348fc5560becec154def0aedffc42cd674e5f61836378b139edaa0285e308292",
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "image": "d171b4cfd587ca19b5e2593f24fe91f22f6051642bab07a77e4830e896c7201f",
+          "seconds": 67.13
+        },
+        {
+          "config": {
+            "pos": [
+              182.852,
+              -49.222,
+              10.367
+            ],
+            "tar": [
+              181.568,
+              -48.855,
+              10.821
+            ],
+            "lens": 145,
+            "shift": 0,
+            "w": 1344,
+            "h": 810,
+            "samples": 16,
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX / Medium High Contrast",
+            "texLimit": 2048,
+            "lighting": "neutral",
+            "device": "CPU",
+            "denoise": "OPENIMAGEDENOISE",
+            "tile": 512
+          },
+          "source": "5e80bf99c16a07a1923a2141e94ee85c7b0edd71d9ba90956b018164c6896eba",
+          "env": {
+            "radius": 4.65,
+            "center": [
+              181.568,
+              -48.855,
+              10.821
+            ],
+            "meshes": 895,
+            "setHash": "aff15768bcc1b264fdedc173a18fa1513de69f250213f1b29df6424a8850bd82"
+          },
+          "script": "256fed103206aebd2712a7f609a37b9badde50729864087e4537f2db78dce22a",
+          "params": "348fc5560becec154def0aedffc42cd674e5f61836378b139edaa0285e308292",
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "image": "088e04365404d5f5bf5daa1bbe391d7fbf9cc15541b371e2bfc5837226651bfe",
+          "seconds": 91.84
+        }
+      ],
+      "meanDelta": 0.952
+    }
+  },
+  "macros": {
+    "001": [
+      {
+        "source": "02bb6c72c07d640154a63a289d8afe5c16f7a1e9d30b2ddba894c76de14c3f07",
+        "part": "d3f2dae1723128d7d4745210561d95fddf2d35c42ea964aec4ec3893f54ceab7",
+        "version": "V13",
+        "config": {
+          "object": "001 窄棱试件",
+          "world": [
+            [
+              -1.0,
+              8.742277657347586e-08,
+              0.0,
+              -123.89798736572266
+            ],
+            [
+              -8.742277657347586e-08,
+              -1.0,
+              0.0,
+              -129.6325225830078
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              5.531375885009766
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "pos": [
+            -125.00599670410156,
+            -130.04000854492188,
+            5.260000228881836
+          ],
+          "rot": [
+            1.9749666452407837,
+            1.3633588480388426e-08,
+            -0.8553380370140076
+          ],
+          "tar": [
+            -124.58599853515625,
+            -129.6750030517578,
+            5.498000144958496
+          ],
+          "lens": 125.0,
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "w": 864,
+          "h": 552,
+          "samples": 32,
+          "seed": 104,
+          "engine": "CPU",
+          "denoise": "OPENIMAGEDENOISE",
+          "materials": [
+            "哑光07 木作06 / 旧彩 · 退朱顺纹"
+          ],
+          "faces": 5132,
+          "exposure": 0.0,
+          "view": "AgX",
+          "look": "AgX - Medium High Contrast"
+        },
+        "script": "5baaaeff0194743fa17fb1d8f83bcd413ff49861e9167ca718b972275a556ba1",
+        "sample": {
+          "title": "天剑殿",
+          "mesh": "TJ06_13f262e14d8f6a7.001",
+          "finish": "退朱",
+          "station": 6,
+          "ref": 7,
+          "vertex": 557,
+          "rotation": [
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "origin": [
+            0.6920064091682434,
+            0.07749000191688538,
+            -0.031375836580991745
+          ],
+          "angles": [
+            2.488581,
+            0.1219305,
+            0.1195533
+          ],
+          "old": "873da619458c47cb13754f913b94e77ae93120c603498a7381fac9ab5beb35d9",
+          "new": "d3f2dae1723128d7d4745210561d95fddf2d35c42ea964aec4ec3893f54ceab7"
+        },
+        "image": "8ecf1dca46ca9ee6168e3e4ac421b1c3f192dbb3c6bcd594999fa5d599a19082"
+      },
+      {
+        "source": "5d004228826f2024cb7c1581d7df68d75be4cce65edbbc3fa66e28810a4e556b",
+        "part": "0b9a3b8e329d051c8479da63b6522b0cbbce2453466de6af8df09ec328ae6bd6",
+        "version": "V14",
+        "config": {
+          "object": "001 窄棱试件",
+          "world": [
+            [
+              -1.0,
+              8.742277657347586e-08,
+              0.0,
+              -123.89798736572266
+            ],
+            [
+              -8.742277657347586e-08,
+              -1.0,
+              0.0,
+              -129.6325225830078
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              5.531375885009766
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "pos": [
+            -125.00599670410156,
+            -130.04000854492188,
+            5.260000228881836
+          ],
+          "rot": [
+            1.9749666452407837,
+            1.3633588480388426e-08,
+            -0.8553380370140076
+          ],
+          "tar": [
+            -124.58599853515625,
+            -129.6750030517578,
+            5.498000144958496
+          ],
+          "lens": 125.0,
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "w": 864,
+          "h": 552,
+          "samples": 32,
+          "seed": 104,
+          "engine": "CPU",
+          "denoise": "OPENIMAGEDENOISE",
+          "materials": [
+            "哑光07 木作06 / 旧彩 · 退朱顺纹"
+          ],
+          "faces": 5132,
+          "exposure": 0.0,
+          "view": "AgX",
+          "look": "AgX - Medium High Contrast"
+        },
+        "script": "9c93deee555a2d93c26e3bb90bba64a0d54a203fcb15ac0e0911bac960eb5411",
+        "sample": {
+          "title": "天剑殿",
+          "mesh": "TJ06_13f262e14d8f6a7.001",
+          "finish": "退朱",
+          "station": 6,
+          "ref": 7,
+          "vertex": 557,
+          "rotation": [
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "origin": [
+            0.6920064091682434,
+            0.07749000191688538,
+            -0.031375836580991745
+          ],
+          "angles": [
+            0.1219305,
+            0.1195533,
+            0.1195533
+          ],
+          "old": "d3f2dae1723128d7d4745210561d95fddf2d35c42ea964aec4ec3893f54ceab7",
+          "new": "0b9a3b8e329d051c8479da63b6522b0cbbce2453466de6af8df09ec328ae6bd6"
+        },
+        "image": "d5d9a5e859c2cdcd043facf34d363428e28638c00650ff27a7764175ac74a84e"
+      }
+    ],
+    "104": [
+      {
+        "source": "ab8f21a2ff1e03c29b7688e320d345a5486038c90c48ae6d049832907761527f",
+        "part": "2734fd8aa952707bf22ad289af531499b99106c13f5884b6790015a268054874",
+        "version": "V13",
+        "config": {
+          "object": "104 窄棱试件",
+          "world": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              174.7744903564453
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              -51.20250701904297
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              5.521335124969482
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "pos": [
+            173.82400512695312,
+            -51.61000061035156,
+            5.260000228881836
+          ],
+          "rot": [
+            1.9749683141708374,
+            4.7396245150821414e-08,
+            -0.8553433418273926
+          ],
+          "tar": [
+            174.24400329589844,
+            -51.244998931884766,
+            5.498000144958496
+          ],
+          "lens": 125.0,
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "w": 864,
+          "h": 552,
+          "samples": 32,
+          "seed": 104,
+          "engine": "CPU",
+          "denoise": "OPENIMAGEDENOISE",
+          "materials": [
+            "精修 / 哑光07 木作06 / 旧彩 · 青黛栱木.002"
+          ],
+          "faces": 6066,
+          "exposure": 0.0,
+          "view": "AgX",
+          "look": "AgX - Medium High Contrast"
+        },
+        "script": "5baaaeff0194743fa17fb1d8f83bcd413ff49861e9167ca718b972275a556ba1",
+        "sample": {
+          "title": "藏经阁",
+          "mesh": "TJ06_7535a8ccccccb69.007",
+          "finish": "青黛",
+          "station": 1,
+          "ref": 2,
+          "vertex": 19,
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "origin": [
+            -0.5344921946525574,
+            -0.07748997211456299,
+            -0.021335309371352196
+          ],
+          "angles": [
+            2.9987517,
+            0.4813126,
+            0.475895
+          ],
+          "old": "e56a790668533d9cb0aa0ca8098fba58354d31f32ee755d4dcf9292c3a48ceed",
+          "new": "2734fd8aa952707bf22ad289af531499b99106c13f5884b6790015a268054874"
+        },
+        "image": "81267dd75a17b14f872eaab1db9b957f734fe3de709983ff2ead61a0d09fb97a"
+      },
+      {
+        "source": "5e80bf99c16a07a1923a2141e94ee85c7b0edd71d9ba90956b018164c6896eba",
+        "part": "2734fd8aa952707bf22ad289af531499b99106c13f5884b6790015a268054874",
+        "version": "V14",
+        "config": {
+          "object": "104 窄棱试件",
+          "world": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              174.7744903564453
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              -51.20250701904297
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              5.521335124969482
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "pos": [
+            173.82400512695312,
+            -51.61000061035156,
+            5.260000228881836
+          ],
+          "rot": [
+            1.9749683141708374,
+            4.7396245150821414e-08,
+            -0.8553433418273926
+          ],
+          "tar": [
+            174.24400329589844,
+            -51.244998931884766,
+            5.498000144958496
+          ],
+          "lens": 125.0,
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "w": 864,
+          "h": 552,
+          "samples": 32,
+          "seed": 104,
+          "engine": "CPU",
+          "denoise": "OPENIMAGEDENOISE",
+          "materials": [
+            "精修 / 哑光07 木作06 / 旧彩 · 青黛栱木.002"
+          ],
+          "faces": 6066,
+          "exposure": 0.0,
+          "view": "AgX",
+          "look": "AgX - Medium High Contrast"
+        },
+        "script": "9c93deee555a2d93c26e3bb90bba64a0d54a203fcb15ac0e0911bac960eb5411",
+        "sample": {
+          "title": "藏经阁",
+          "mesh": "TJ06_7535a8ccccccb69.007",
+          "finish": "青黛",
+          "station": 1,
+          "ref": 2,
+          "vertex": 19,
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "origin": [
+            -0.5344921946525574,
+            -0.07748997211456299,
+            -0.021335309371352196
+          ],
+          "angles": [
+            0.4813126,
+            0.475895,
+            0.475895
+          ],
+          "old": "2734fd8aa952707bf22ad289af531499b99106c13f5884b6790015a268054874",
+          "new": "2734fd8aa952707bf22ad289af531499b99106c13f5884b6790015a268054874"
+        },
+        "image": "2a6a42759b2ae75e55d8fd49763a90ce1c065cc4f17b5afaefd6aae06c187539"
+      }
+    ]
+  },
+  "targets": {
+    "104_端头": [
+      {
+        "source": "ab8f21a2ff1e03c29b7688e320d345a5486038c90c48ae6d049832907761527f",
+        "part": "32471b3b081f5da0ed75ee967b60a3ffb402c31ea6172a7229e52cef83345868",
+        "version": "V13",
+        "config": {
+          "object": "104 窄棱试件",
+          "world": [
+            [
+              -1.0,
+              8.742277657347586e-08,
+              0.0,
+              174.7698211669922
+            ],
+            [
+              -8.742277657347586e-08,
+              -1.0,
+              0.0,
+              -51.20250701904297
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              5.4764509201049805
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "pos": [
+            173.9860076904297,
+            -51.58599853515625,
+            5.394000053405762
+          ],
+          "rot": [
+            1.8080394268035889,
+            -4.144235177250266e-08,
+            -0.686057984828949
+          ],
+          "tar": [
+            174.2480010986328,
+            -51.26599884033203,
+            5.49399995803833
+          ],
+          "lens": 125.0,
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "w": 864,
+          "h": 552,
+          "samples": 32,
+          "seed": 104,
+          "engine": "CPU",
+          "denoise": "OPENIMAGEDENOISE",
+          "materials": [
+            "精修 / 哑光07 木作06 / 旧彩 · 青黛栱木.002"
+          ],
+          "faces": 6838,
+          "exposure": 0.0,
+          "view": "AgX",
+          "look": "AgX - Medium High Contrast"
+        },
+        "script": "5baaaeff0194743fa17fb1d8f83bcd413ff49861e9167ca718b972275a556ba1",
+        "sample": {
+          "title": "藏经阁",
+          "mesh": "TJ06_21d45e08a0f5d01.022",
+          "finish": "青黛",
+          "station": 0,
+          "vertex": 586,
+          "rotation": [
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "origin": [
+            0.5298134088516235,
+            0.07748997211456299,
+            0.023549092933535576
+          ],
+          "angles": [
+            4.945826,
+            4.67152,
+            3.470447
+          ],
+          "old": "f15d1b6b6009894a93a6dc4af3d68898e78e980a611ac1e222993ccec633bbab",
+          "new": "32471b3b081f5da0ed75ee967b60a3ffb402c31ea6172a7229e52cef83345868",
+          "orient": 1,
+          "atSameIndex": 3.47044698898533
+        },
+        "image": "a00bb862839814a751aed68ef449be7fd8ed6fb7e835e45a97ed1bc444c7110b"
+      },
+      {
+        "source": "5e80bf99c16a07a1923a2141e94ee85c7b0edd71d9ba90956b018164c6896eba",
+        "part": "199767075e895ebb14739d375eb0b7e98d2c97d9410d25c57694a466646911f0",
+        "version": "V14",
+        "config": {
+          "object": "104 窄棱试件",
+          "world": [
+            [
+              -1.0,
+              8.742277657347586e-08,
+              0.0,
+              174.7698211669922
+            ],
+            [
+              -8.742277657347586e-08,
+              -1.0,
+              0.0,
+              -51.20250701904297
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              5.4764509201049805
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "pos": [
+            173.9860076904297,
+            -51.58599853515625,
+            5.394000053405762
+          ],
+          "rot": [
+            1.8080394268035889,
+            -4.144235177250266e-08,
+            -0.686057984828949
+          ],
+          "tar": [
+            174.2480010986328,
+            -51.26599884033203,
+            5.49399995803833
+          ],
+          "lens": 125.0,
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "w": 864,
+          "h": 552,
+          "samples": 32,
+          "seed": 104,
+          "engine": "CPU",
+          "denoise": "OPENIMAGEDENOISE",
+          "materials": [
+            "精修 / 哑光07 木作06 / 旧彩 · 青黛栱木.002"
+          ],
+          "faces": 6838,
+          "exposure": 0.0,
+          "view": "AgX",
+          "look": "AgX - Medium High Contrast"
+        },
+        "script": "9c93deee555a2d93c26e3bb90bba64a0d54a203fcb15ac0e0911bac960eb5411",
+        "sample": {
+          "title": "藏经阁",
+          "mesh": "TJ06_21d45e08a0f5d01.022",
+          "finish": "青黛",
+          "station": 0,
+          "vertex": 586,
+          "rotation": [
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "origin": [
+            0.5298134088516235,
+            0.07748997211456299,
+            0.023549092933535576
+          ],
+          "angles": [
+            4.67152,
+            3.470447,
+            3.435376
+          ],
+          "old": "32471b3b081f5da0ed75ee967b60a3ffb402c31ea6172a7229e52cef83345868",
+          "new": "199767075e895ebb14739d375eb0b7e98d2c97d9410d25c57694a466646911f0",
+          "orient": 1,
+          "atSameIndex": 3.435376379628323
+        },
+        "image": "47bc99457b08ee5a5871835831c81f7fbccabc972afa9c5411e1f6e7db8caf5c"
+      }
+    ],
+    "104_回落": [
+      {
+        "source": "ab8f21a2ff1e03c29b7688e320d345a5486038c90c48ae6d049832907761527f",
+        "part": "6a5f112d3eac1222f1c87c9f21e4d1907b274b216d93b6cc978d3bc3386faaee",
+        "version": "V13",
+        "config": {
+          "object": "104 窄棱试件",
+          "world": [
+            [
+              -1.0,
+              8.742277657347586e-08,
+              0.0,
+              173.69264221191406
+            ],
+            [
+              -8.742277657347586e-08,
+              -1.0,
+              0.0,
+              -51.20250701904297
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              5.484063148498535
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "pos": [
+            174.49400329589844,
+            -51.58599853515625,
+            5.394000053405762
+          ],
+          "rot": [
+            1.8080394268035889,
+            4.144235177250266e-08,
+            0.686057984828949
+          ],
+          "tar": [
+            174.2320098876953,
+            -51.26599884033203,
+            5.49399995803833
+          ],
+          "lens": 125.0,
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "w": 864,
+          "h": 552,
+          "samples": 32,
+          "seed": 104,
+          "engine": "CPU",
+          "denoise": "OPENIMAGEDENOISE",
+          "materials": [
+            "精修 / 哑光07 木作06 / 旧彩 · 青黛栱木.002"
+          ],
+          "faces": 6094,
+          "exposure": 0.0,
+          "view": "AgX",
+          "look": "AgX - Medium High Contrast"
+        },
+        "script": "5baaaeff0194743fa17fb1d8f83bcd413ff49861e9167ca718b972275a556ba1",
+        "sample": {
+          "title": "藏经阁",
+          "mesh": "TJ06_5d7cc8390aef321.015",
+          "finish": "青黛",
+          "station": 2,
+          "vertex": 974,
+          "rotation": [
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "origin": [
+            -0.5473681092262268,
+            0.07748997211456299,
+            0.01593671552836895
+          ],
+          "angles": [
+            2.630687,
+            2.707828,
+            2.588498
+          ],
+          "old": "165bd158ec27dbf966ebcaf789d26bd163653873a118580d321b09486a8eb420",
+          "new": "6a5f112d3eac1222f1c87c9f21e4d1907b274b216d93b6cc978d3bc3386faaee",
+          "orient": -1,
+          "atSameIndex": 2.588037294317843
+        },
+        "image": "a3f165bea654102657680a6f1fd4e62b6d0867e368b494360c1f0e5c510c5a3b"
+      },
+      {
+        "source": "5e80bf99c16a07a1923a2141e94ee85c7b0edd71d9ba90956b018164c6896eba",
+        "part": "6a5f112d3eac1222f1c87c9f21e4d1907b274b216d93b6cc978d3bc3386faaee",
+        "version": "V14",
+        "config": {
+          "object": "104 窄棱试件",
+          "world": [
+            [
+              -1.0,
+              8.742277657347586e-08,
+              0.0,
+              173.69264221191406
+            ],
+            [
+              -8.742277657347586e-08,
+              -1.0,
+              0.0,
+              -51.20250701904297
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              5.484063148498535
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "pos": [
+            174.49400329589844,
+            -51.58599853515625,
+            5.394000053405762
+          ],
+          "rot": [
+            1.8080394268035889,
+            4.144235177250266e-08,
+            0.686057984828949
+          ],
+          "tar": [
+            174.2320098876953,
+            -51.26599884033203,
+            5.49399995803833
+          ],
+          "lens": 125.0,
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "w": 864,
+          "h": 552,
+          "samples": 32,
+          "seed": 104,
+          "engine": "CPU",
+          "denoise": "OPENIMAGEDENOISE",
+          "materials": [
+            "精修 / 哑光07 木作06 / 旧彩 · 青黛栱木.002"
+          ],
+          "faces": 6094,
+          "exposure": 0.0,
+          "view": "AgX",
+          "look": "AgX - Medium High Contrast"
+        },
+        "script": "9c93deee555a2d93c26e3bb90bba64a0d54a203fcb15ac0e0911bac960eb5411",
+        "sample": {
+          "title": "藏经阁",
+          "mesh": "TJ06_5d7cc8390aef321.015",
+          "finish": "青黛",
+          "station": 2,
+          "vertex": 974,
+          "rotation": [
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "origin": [
+            -0.5473681092262268,
+            0.07748997211456299,
+            0.01593671552836895
+          ],
+          "angles": [
+            2.707828,
+            2.588498,
+            2.588498
+          ],
+          "old": "6a5f112d3eac1222f1c87c9f21e4d1907b274b216d93b6cc978d3bc3386faaee",
+          "new": "6a5f112d3eac1222f1c87c9f21e4d1907b274b216d93b6cc978d3bc3386faaee",
+          "orient": -1,
+          "atSameIndex": 2.588037294317843
+        },
+        "image": "69ff42658db2966de371a2349a74ed590b95da02b0505a257890a2cb1404face"
+      }
+    ],
+    "001_回落": [
+      {
+        "source": "02bb6c72c07d640154a63a289d8afe5c16f7a1e9d30b2ddba894c76de14c3f07",
+        "part": "327441a26cc207bda347146188fe294f2b5fe873325753b131576d31836cf823",
+        "version": "V13",
+        "config": {
+          "object": "001 窄棱试件",
+          "world": [
+            [
+              7.549790126404332e-08,
+              -1.0,
+              0.0,
+              -125.13938903808594
+            ],
+            [
+              1.0,
+              7.549790126404332e-08,
+              0.0,
+              -129.6325225830078
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              5.5431623458862305
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "pos": [
+            -124.33599853515625,
+            -130.01600646972656,
+            5.394000053405762
+          ],
+          "rot": [
+            1.8080334663391113,
+            -6.368427563074874e-08,
+            0.6860604286193848
+          ],
+          "tar": [
+            -124.5979995727539,
+            -129.6959991455078,
+            5.49399995803833
+          ],
+          "lens": 125.0,
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "w": 864,
+          "h": 552,
+          "samples": 32,
+          "seed": 104,
+          "engine": "CPU",
+          "denoise": "OPENIMAGEDENOISE",
+          "materials": [
+            "哑光07 木作06 / 旧彩 · 退朱顺纹"
+          ],
+          "faces": 5592,
+          "exposure": 0.0,
+          "view": "AgX",
+          "look": "AgX - Medium High Contrast"
+        },
+        "script": "5baaaeff0194743fa17fb1d8f83bcd413ff49861e9167ca718b972275a556ba1",
+        "sample": {
+          "title": "天剑殿",
+          "mesh": "TJ06_2ab23ccf9c1161b",
+          "finish": "退朱",
+          "station": 4,
+          "vertex": 905,
+          "rotation": [
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "origin": [
+            -0.07748985290527344,
+            -0.5493958592414856,
+            -0.043162498623132706
+          ],
+          "angles": [
+            3.06173,
+            3.343753,
+            2.995172
+          ],
+          "old": "3cef217bc52ef7113c1f563b580f92f7d65f2908e692de72c5f2cbce885867ec",
+          "new": "327441a26cc207bda347146188fe294f2b5fe873325753b131576d31836cf823",
+          "orient": -1,
+          "atSameIndex": 2.9944757860343145
+        },
+        "image": "aaf3601f25cced302dd7586d715cce9b574975aae44256f1e7c3e7acdfd84957"
+      },
+      {
+        "source": "5d004228826f2024cb7c1581d7df68d75be4cce65edbbc3fa66e28810a4e556b",
+        "part": "7fd28f4216c470c143be385c79ba082ab3429c505a08dae5297fcfe1bdded176",
+        "version": "V14",
+        "config": {
+          "object": "001 窄棱试件",
+          "world": [
+            [
+              7.549790126404332e-08,
+              -1.0,
+              0.0,
+              -125.13938903808594
+            ],
+            [
+              1.0,
+              7.549790126404332e-08,
+              0.0,
+              -129.6325225830078
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              5.5431623458862305
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "pos": [
+            -124.33599853515625,
+            -130.01600646972656,
+            5.394000053405762
+          ],
+          "rot": [
+            1.8080334663391113,
+            -6.368427563074874e-08,
+            0.6860604286193848
+          ],
+          "tar": [
+            -124.5979995727539,
+            -129.6959991455078,
+            5.49399995803833
+          ],
+          "lens": 125.0,
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "w": 864,
+          "h": 552,
+          "samples": 32,
+          "seed": 104,
+          "engine": "CPU",
+          "denoise": "OPENIMAGEDENOISE",
+          "materials": [
+            "哑光07 木作06 / 旧彩 · 退朱顺纹"
+          ],
+          "faces": 5592,
+          "exposure": 0.0,
+          "view": "AgX",
+          "look": "AgX - Medium High Contrast"
+        },
+        "script": "9c93deee555a2d93c26e3bb90bba64a0d54a203fcb15ac0e0911bac960eb5411",
+        "sample": {
+          "title": "天剑殿",
+          "mesh": "TJ06_2ab23ccf9c1161b",
+          "finish": "退朱",
+          "station": 4,
+          "vertex": 905,
+          "rotation": [
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "origin": [
+            -0.07748985290527344,
+            -0.5493958592414856,
+            -0.043162498623132706
+          ],
+          "angles": [
+            3.343753,
+            2.995172,
+            2.985732
+          ],
+          "old": "327441a26cc207bda347146188fe294f2b5fe873325753b131576d31836cf823",
+          "new": "7fd28f4216c470c143be385c79ba082ab3429c505a08dae5297fcfe1bdded176",
+          "orient": -1,
+          "atSameIndex": 2.9854236059417047
+        },
+        "image": "61f1cd59bbe317a84db8970111847d7a070735e41deb6c26d72eaff9bc6df488"
+      }
+    ],
+    "104_侧影": [
+      {
+        "source": "ab8f21a2ff1e03c29b7688e320d345a5486038c90c48ae6d049832907761527f",
+        "part": "32471b3b081f5da0ed75ee967b60a3ffb402c31ea6172a7229e52cef83345868",
+        "version": "V13",
+        "config": {
+          "object": "104 窄棱试件",
+          "world": [
+            [
+              -1.0,
+              8.742277657347586e-08,
+              0.0,
+              174.7698211669922
+            ],
+            [
+              -8.742277657347586e-08,
+              -1.0,
+              0.0,
+              -51.20250701904297
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              5.4764509201049805
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "pos": [
+            174.32699584960938,
+            -51.63100051879883,
+            5.450999736785889
+          ],
+          "rot": [
+            1.6589994430541992,
+            4.118832386268423e-09,
+            0.20876885950565338
+          ],
+          "tar": [
+            174.2519989013672,
+            -51.277000427246094,
+            5.482999801635742
+          ],
+          "lens": 125.0,
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "w": 864,
+          "h": 552,
+          "samples": 32,
+          "seed": 104,
+          "engine": "CPU",
+          "denoise": "OPENIMAGEDENOISE",
+          "materials": [
+            "精修 / 哑光07 木作06 / 旧彩 · 青黛栱木.002"
+          ],
+          "faces": 6838,
+          "exposure": 0.0,
+          "view": "AgX",
+          "look": "AgX - Medium High Contrast"
+        },
+        "script": "038540b002f694382fc0edc9f351b9284a1e275261989abe00d291e24e3b2df4",
+        "sample": {
+          "title": "藏经阁",
+          "mesh": "TJ06_21d45e08a0f5d01.022",
+          "finish": "青黛",
+          "station": 0,
+          "vertex": 586,
+          "rotation": [
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "origin": [
+            0.5298134088516235,
+            0.07748997211456299,
+            0.023549092933535576
+          ],
+          "angles": [
+            4.945826,
+            4.67152,
+            3.470447
+          ],
+          "old": "f15d1b6b6009894a93a6dc4af3d68898e78e980a611ac1e222993ccec633bbab",
+          "new": "32471b3b081f5da0ed75ee967b60a3ffb402c31ea6172a7229e52cef83345868",
+          "orient": 1,
+          "atSameIndex": 3.47044698898533
+        },
+        "image": "73f6b4d526ce7e330bba25e618b0c494b301351da3f132025d0ce40f9b569ad2"
+      },
+      {
+        "source": "5e80bf99c16a07a1923a2141e94ee85c7b0edd71d9ba90956b018164c6896eba",
+        "part": "199767075e895ebb14739d375eb0b7e98d2c97d9410d25c57694a466646911f0",
+        "version": "V14",
+        "config": {
+          "object": "104 窄棱试件",
+          "world": [
+            [
+              -1.0,
+              8.742277657347586e-08,
+              0.0,
+              174.7698211669922
+            ],
+            [
+              -8.742277657347586e-08,
+              -1.0,
+              0.0,
+              -51.20250701904297
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              5.4764509201049805
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "pos": [
+            174.32699584960938,
+            -51.63100051879883,
+            5.450999736785889
+          ],
+          "rot": [
+            1.6589994430541992,
+            4.118832386268423e-09,
+            0.20876885950565338
+          ],
+          "tar": [
+            174.2519989013672,
+            -51.277000427246094,
+            5.482999801635742
+          ],
+          "lens": 125.0,
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "w": 864,
+          "h": 552,
+          "samples": 32,
+          "seed": 104,
+          "engine": "CPU",
+          "denoise": "OPENIMAGEDENOISE",
+          "materials": [
+            "精修 / 哑光07 木作06 / 旧彩 · 青黛栱木.002"
+          ],
+          "faces": 6838,
+          "exposure": 0.0,
+          "view": "AgX",
+          "look": "AgX - Medium High Contrast"
+        },
+        "script": "137c51c3d9cc81df3044552aba59d9dd8f4a0393844fe8c606bb27b0f7c859ff",
+        "sample": {
+          "title": "藏经阁",
+          "mesh": "TJ06_21d45e08a0f5d01.022",
+          "finish": "青黛",
+          "station": 0,
+          "vertex": 586,
+          "rotation": [
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "origin": [
+            0.5298134088516235,
+            0.07748997211456299,
+            0.023549092933535576
+          ],
+          "angles": [
+            4.67152,
+            3.470447,
+            3.435376
+          ],
+          "old": "32471b3b081f5da0ed75ee967b60a3ffb402c31ea6172a7229e52cef83345868",
+          "new": "199767075e895ebb14739d375eb0b7e98d2c97d9410d25c57694a466646911f0",
+          "orient": 1,
+          "atSameIndex": 3.435376379628323
+        },
+        "image": "14d57174088c718a409e7ba1534efec85add5cc29839609304fb1fa4c6278b7c"
+      }
+    ],
+    "001_内侧": [
+      {
+        "source": "02bb6c72c07d640154a63a289d8afe5c16f7a1e9d30b2ddba894c76de14c3f07",
+        "part": "9f15ffff2476f382a0b0af779252a96b58d030bb620f3f97c0fe621e183aca12",
+        "version": "V13",
+        "config": {
+          "object": "001 窄棱试件",
+          "world": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -124.11888122558594
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              -129.6325225830078
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              5.48109769821167
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "pos": [
+            -124.96199035644531,
+            -130.04000854492188,
+            5.333000183105469
+          ],
+          "rot": [
+            1.874854326248169,
+            -3.6689637994413715e-08,
+            -0.8408983945846558
+          ],
+          "tar": [
+            -124.58199310302734,
+            -129.70001220703125,
+            5.493000030517578
+          ],
+          "lens": 125.0,
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "w": 864,
+          "h": 552,
+          "samples": 32,
+          "seed": 104,
+          "engine": "CPU",
+          "denoise": "OPENIMAGEDENOISE",
+          "materials": [
+            "哑光07 木作06 / 旧彩 · 青黛栱木"
+          ],
+          "faces": 5210,
+          "exposure": 0.0,
+          "view": "AgX",
+          "look": "AgX - Medium High Contrast"
+        },
+        "script": "7e0e6378b639009b38ab85727d8670eb5dfd095d3add8cb276bdf9e9f461ce97",
+        "sample": {
+          "mesh": "TJ06_8dd28ac5f52c6a6",
+          "title": "天剑殿",
+          "finish": "青黛",
+          "station": 1,
+          "sign": -1,
+          "vertex": 1285,
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "origin": [
+            -0.47111445665359497,
+            -0.07749000191688538,
+            0.018902312964200974
+          ],
+          "angles": [
+            0.315647,
+            0.361213,
+            0.315027
+          ],
+          "old": "9f15ffff2476f382a0b0af779252a96b58d030bb620f3f97c0fe621e183aca12",
+          "new": "85d3e88c17541b0420edaee76e6b706c73b68c9d3d91c1fdcbd1c982b9eae6f4"
+        },
+        "image": "bcf79eec3c09d792cbb4ef7a77cfea69e02c7914ae756f396a43f27bacbb75d7"
+      },
+      {
+        "source": "5d004228826f2024cb7c1581d7df68d75be4cce65edbbc3fa66e28810a4e556b",
+        "part": "85d3e88c17541b0420edaee76e6b706c73b68c9d3d91c1fdcbd1c982b9eae6f4",
+        "version": "V14",
+        "config": {
+          "object": "001 窄棱试件",
+          "world": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -124.11888122558594
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              -129.6325225830078
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              5.48109769821167
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "pos": [
+            -124.96199035644531,
+            -130.04000854492188,
+            5.333000183105469
+          ],
+          "rot": [
+            1.874854326248169,
+            -3.6689637994413715e-08,
+            -0.8408983945846558
+          ],
+          "tar": [
+            -124.58199310302734,
+            -129.70001220703125,
+            5.493000030517578
+          ],
+          "lens": 125.0,
+          "light": "58467859dd54dfd52861dcdb4b275f6491e8e26506ab0b6dc7d0974e2fc2ada8",
+          "w": 864,
+          "h": 552,
+          "samples": 32,
+          "seed": 104,
+          "engine": "CPU",
+          "denoise": "OPENIMAGEDENOISE",
+          "materials": [
+            "哑光07 木作06 / 旧彩 · 青黛栱木"
+          ],
+          "faces": 5210,
+          "exposure": 0.0,
+          "view": "AgX",
+          "look": "AgX - Medium High Contrast"
+        },
+        "script": "7e0e6378b639009b38ab85727d8670eb5dfd095d3add8cb276bdf9e9f461ce97",
+        "sample": {
+          "mesh": "TJ06_8dd28ac5f52c6a6",
+          "title": "天剑殿",
+          "finish": "青黛",
+          "station": 1,
+          "sign": -1,
+          "vertex": 1285,
+          "rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "origin": [
+            -0.47111445665359497,
+            -0.07749000191688538,
+            0.018902312964200974
+          ],
+          "angles": [
+            0.315647,
+            0.361213,
+            0.315027
+          ],
+          "old": "9f15ffff2476f382a0b0af779252a96b58d030bb620f3f97c0fe621e183aca12",
+          "new": "85d3e88c17541b0420edaee76e6b706c73b68c9d3d91c1fdcbd1c982b9eae6f4"
+        },
+        "image": "03afdf1c76110d41936e915e5bcc9484fc2142eac02b9e67c36887eec096664f"
+      }
+    ]
+  },
+  "plates": {
+    "17处窄棱实测": "deec1eab598a1dfbc779953b44c8a70d20f96075463570c06c06490b8fa861b0",
+    "窄棱实测": "377e8440ccba36416b1f7efed93c573a390cbeccf8ff27235dc5be7d9b1edf01",
+    "柱漆": "dd5982a28fa2e2061b5be8e6ef1885293c33e2e78db38c973dbb6fe6b2dd92b0",
+    "藏经阁木口": "f9ebe8bc5cb1d35968e43ed620f7d1e937dada2c5da144aea943143eeb08decf",
+    "木口": "fda4f82cb915f4037458b90205fcfec96b55bd442cf2d14905d4d531f3f49bc5",
+    "背光": "44e8278428163426f1492d655cbc8cd7e82a769901142445f824263cd4a85464",
+    "001": "5749825b3a68f6c60e8aee6c41a7bb63e83067b66af9f2f40018a37698a5dfa5",
+    "104": "897dd2b7cc0015f835120eadce14c844c7419d920cbc8016e5b29c769d07e842",
+    "补间": "2c15cb0db3a2dbe035b33e2e500b39cf1513214647bd59a9c545906279001e4e",
+    "原接点": "f72ee0aea1d3a52ae03392ec388d1df47064af916320cc474063f9694b58b632",
+    "窄边": "be155ce0659055b65248be38b23ca99ad763ee91c69491448b90165109b9d460",
+    "端头侧影": "a1f93c88a833402a60b2f6799c5d5a3d061d6aa5e7ce373a291cdd8d2880ca0a",
+    "内侧波动实测": "8f745b5bb233dccdf743f8673fe3e4a66643c6da3ae3a4a42bc75e675a30f0cb"
+  },
+  "trend": {
+    "001": {
+      "turnDiffRms": {
+        "priorUp": [
+          "TJ06_8dd28ac5f52c6a6.001",
+          "TJ06_28e7ae9b7575d6a",
+          "TJ06_96ab40f79f81221",
+          "TJ06_df921b806159874.001",
+          "TJ06_2ab23ccf9c1161b",
+          "TJ06_3c7f60f808696b8",
+          "TJ06_28e7ae9b7575d6a.001",
+          "TJ06_6b6e2541b110653",
+          "TJ06_76cbcefa72367ad",
+          "TJ06_86d0ea39fef6abc.001",
+          "TJ06_8dd28ac5f52c6a6.002",
+          "TJ06_0b19e4c7437a708",
+          "TJ06_2ab23ccf9c1161b.001",
+          "TJ06_28e7ae9b7575d6a.002",
+          "TJ06_2624b7023b493ce",
+          "TJ06_86d0ea39fef6abc.002",
+          "TJ06_13f262e14d8f6a7.001",
+          "TJ06_8dd28ac5f52c6a6",
+          "TJ06_86d0ea39fef6abc"
+        ],
+        "backToV12": [
+          "TJ06_28e7ae9b7575d6a",
+          "TJ06_96ab40f79f81221",
+          "TJ06_df921b806159874.001",
+          "TJ06_2ab23ccf9c1161b",
+          "TJ06_3c7f60f808696b8",
+          "TJ06_28e7ae9b7575d6a.001",
+          "TJ06_6b6e2541b110653",
+          "TJ06_76cbcefa72367ad",
+          "TJ06_8dd28ac5f52c6a6.002",
+          "TJ06_0b19e4c7437a708",
+          "TJ06_2ab23ccf9c1161b.001",
+          "TJ06_28e7ae9b7575d6a.002",
+          "TJ06_2624b7023b493ce",
+          "TJ06_86d0ea39fef6abc.002",
+          "TJ06_13f262e14d8f6a7.001",
+          "TJ06_8dd28ac5f52c6a6",
+          "TJ06_86d0ea39fef6abc"
+        ],
+        "stillAboveV12": [
+          "TJ06_8dd28ac5f52c6a6.001",
+          "TJ06_86d0ea39fef6abc.001"
+        ],
+        "improved": 98
+      },
+      "lipDiffRms": {
+        "priorUp": [
+          "TJ06_76cbcefa72367ad"
+        ],
+        "backToV12": [
+          "TJ06_76cbcefa72367ad"
+        ],
+        "stillAboveV12": [],
+        "improved": 95
+      },
+      "lipPeak": {
+        "priorUp": [],
+        "backToV12": [],
+        "stillAboveV12": [],
+        "improved": 95
+      }
+    },
+    "104": {
+      "turnDiffRms": {
+        "priorUp": [
+          "TJ06_0b19e4c7437a708.002",
+          "TJ06_23ac37c33bf737d.001",
+          "TJ06_7535a8ccccccb69.020",
+          "TJ06_13f262e14d8f6a7.003",
+          "TJ06_bf0e7309fa343b9.020",
+          "TJ06_6e53eabe7c93646.003",
+          "TJ06_df921b806159874.003",
+          "TJ06_719eb1cc6e0f340.013",
+          "TJ06_5d7cc8390aef321.002",
+          "TJ06_1e44b11fa041fa0.002",
+          "TJ06_55e44c324e25c11.013",
+          "TJ06_9476fe529e9011b.013",
+          "TJ06_0b19e4c7437a708.003",
+          "TJ06_23ac37c33bf737d.003",
+          "TJ06_21d45e08a0f5d01.002",
+          "TJ06_13f262e14d8f6a7.002",
+          "TJ06_c88a8f1507c957b.035",
+          "TJ06_df921b806159874.013",
+          "TJ06_2ca367942f06ce0.003",
+          "TJ06_719eb1cc6e0f340.003",
+          "TJ06_5d7cc8390aef321.001",
+          "TJ06_9476fe529e9011b.003",
+          "TJ06_0b19e4c7437a708.001",
+          "TJ06_23ac37c33bf737d.035",
+          "TJ06_7535a8ccccccb69.002",
+          "TJ06_df921b806159874.002",
+          "TJ06_28e7ae9b7575d6a.013",
+          "TJ06_1e44b11fa041fa0.001",
+          "TJ06_55e44c324e25c11.002",
+          "TJ06_96ab40f79f81221.002",
+          "TJ06_8dd28ac5f52c6a6.002",
+          "TJ06_23ac37c33bf737d.002",
+          "TJ06_21d45e08a0f5d01.003",
+          "TJ06_7535a8ccccccb69.001",
+          "TJ06_df921b806159874.001",
+          "TJ06_719eb1cc6e0f340.001",
+          "TJ06_5d7cc8390aef321.003",
+          "TJ06_1e44b11fa041fa0.013",
+          "TJ06_9476fe529e9011b.001",
+          "TJ06_0b19e4c7437a708.035",
+          "TJ06_13f262e14d8f6a7.001",
+          "TJ06_bf0e7309fa343b9.003",
+          "TJ06_c88a8f1507c957b.001",
+          "TJ06_2ca367942f06ce0.001",
+          "TJ06_719eb1cc6e0f340.002",
+          "TJ06_5d7cc8390aef321.013",
+          "TJ06_1e44b11fa041fa0.003",
+          "TJ06_13f262e14d8f6a7.020",
+          "TJ06_6e53eabe7c93646.001",
+          "TJ06_7535a8ccccccb69.003",
+          "TJ06_bf0e7309fa343b9.001",
+          "TJ06_c88a8f1507c957b.002",
+          "TJ06_21d45e08a0f5d01.020",
+          "TJ06_6e53eabe7c93646.002",
+          "TJ06_55e44c324e25c11.003",
+          "TJ06_8dd28ac5f52c6a6.004",
+          "TJ06_0b19e4c7437a708.006",
+          "TJ06_21d45e08a0f5d01.021",
+          "TJ06_7535a8ccccccb69.005",
+          "TJ06_13f262e14d8f6a7.006",
+          "TJ06_bf0e7309fa343b9.005",
+          "TJ06_c88a8f1507c957b.036",
+          "TJ06_6e53eabe7c93646.036",
+          "TJ06_8dd28ac5f52c6a6.036",
+          "TJ06_0b19e4c7437a708.036",
+          "TJ06_23ac37c33bf737d.036",
+          "TJ06_13f262e14d8f6a7.004",
+          "TJ06_bf0e7309fa343b9.004",
+          "TJ06_df921b806159874.005",
+          "TJ06_719eb1cc6e0f340.006",
+          "TJ06_5d7cc8390aef321.014",
+          "TJ06_1e44b11fa041fa0.005",
+          "TJ06_55e44c324e25c11.014",
+          "TJ06_9476fe529e9011b.005",
+          "TJ06_13f262e14d8f6a7.021",
+          "TJ06_bf0e7309fa343b9.006",
+          "TJ06_23ac37c33bf737d.005",
+          "TJ06_bf0e7309fa343b9.021",
+          "TJ06_6e53eabe7c93646.004",
+          "TJ06_2ca367942f06ce0.006",
+          "TJ06_28e7ae9b7575d6a.004",
+          "TJ06_719eb1cc6e0f340.004",
+          "TJ06_6e53eabe7c93646.005",
+          "TJ06_7535a8ccccccb69.021",
+          "TJ06_6e53eabe7c93646.006",
+          "TJ06_21d45e08a0f5d01.004",
+          "TJ06_8dd28ac5f52c6a6.005",
+          "TJ06_7535a8ccccccb69.004",
+          "TJ06_c88a8f1507c957b.004",
+          "TJ06_1e44b11fa041fa0.014",
+          "TJ06_55e44c324e25c11.005",
+          "TJ06_96ab40f79f81221.005",
+          "TJ06_9476fe529e9011b.014",
+          "TJ06_df921b806159874.014",
+          "TJ06_28e7ae9b7575d6a.014",
+          "TJ06_5d7cc8390aef321.006",
+          "TJ06_1e44b11fa041fa0.004",
+          "TJ06_96ab40f79f81221.014",
+          "TJ06_9476fe529e9011b.004",
+          "TJ06_df921b806159874.004",
+          "TJ06_719eb1cc6e0f340.014",
+          "TJ06_1e44b11fa041fa0.006",
+          "TJ06_55e44c324e25c11.006",
+          "TJ06_8dd28ac5f52c6a6.007",
+          "TJ06_23ac37c33bf737d.008",
+          "TJ06_21d45e08a0f5d01.009",
+          "TJ06_7535a8ccccccb69.008",
+          "TJ06_13f262e14d8f6a7.022",
+          "TJ06_bf0e7309fa343b9.008",
+          "TJ06_c88a8f1507c957b.009",
+          "TJ06_21d45e08a0f5d01.008",
+          "TJ06_7535a8ccccccb69.022",
+          "TJ06_28e7ae9b7575d6a.007",
+          "TJ06_719eb1cc6e0f340.007",
+          "TJ06_55e44c324e25c11.015",
+          "TJ06_96ab40f79f81221.015",
+          "TJ06_9476fe529e9011b.007",
+          "TJ06_8dd28ac5f52c6a6.009",
+          "TJ06_0b19e4c7437a708.009",
+          "TJ06_23ac37c33bf737d.037",
+          "TJ06_21d45e08a0f5d01.007",
+          "TJ06_13f262e14d8f6a7.008",
+          "TJ06_bf0e7309fa343b9.022",
+          "TJ06_23ac37c33bf737d.007",
+          "TJ06_c88a8f1507c957b.037",
+          "TJ06_719eb1cc6e0f340.015",
+          "TJ06_5d7cc8390aef321.007",
+          "TJ06_9476fe529e9011b.015",
+          "TJ06_23ac37c33bf737d.009",
+          "TJ06_bf0e7309fa343b9.009",
+          "TJ06_7535a8ccccccb69.009",
+          "TJ06_2ca367942f06ce0.015",
+          "TJ06_1e44b11fa041fa0.007",
+          "TJ06_2ca367942f06ce0.014",
+          "TJ06_719eb1cc6e0f340.005",
+          "TJ06_5d7cc8390aef321.004",
+          "TJ06_28e7ae9b7575d6a.006"
+        ],
+        "backToV12": [
+          "TJ06_0b19e4c7437a708.002",
+          "TJ06_23ac37c33bf737d.001",
+          "TJ06_13f262e14d8f6a7.003",
+          "TJ06_6e53eabe7c93646.003",
+          "TJ06_719eb1cc6e0f340.013",
+          "TJ06_21d45e08a0f5d01.002",
+          "TJ06_c88a8f1507c957b.035",
+          "TJ06_df921b806159874.013",
+          "TJ06_2ca367942f06ce0.003",
+          "TJ06_9476fe529e9011b.003",
+          "TJ06_df921b806159874.002",
+          "TJ06_28e7ae9b7575d6a.013",
+          "TJ06_96ab40f79f81221.002",
+          "TJ06_8dd28ac5f52c6a6.002",
+          "TJ06_21d45e08a0f5d01.003",
+          "TJ06_719eb1cc6e0f340.001",
+          "TJ06_0b19e4c7437a708.035",
+          "TJ06_2ca367942f06ce0.001",
+          "TJ06_5d7cc8390aef321.013",
+          "TJ06_c88a8f1507c957b.002",
+          "TJ06_21d45e08a0f5d01.020",
+          "TJ06_6e53eabe7c93646.002",
+          "TJ06_0b19e4c7437a708.006",
+          "TJ06_7535a8ccccccb69.005",
+          "TJ06_13f262e14d8f6a7.006",
+          "TJ06_8dd28ac5f52c6a6.036",
+          "TJ06_0b19e4c7437a708.036",
+          "TJ06_23ac37c33bf737d.036",
+          "TJ06_1e44b11fa041fa0.005",
+          "TJ06_55e44c324e25c11.014",
+          "TJ06_2ca367942f06ce0.006",
+          "TJ06_6e53eabe7c93646.006",
+          "TJ06_21d45e08a0f5d01.004",
+          "TJ06_8dd28ac5f52c6a6.005",
+          "TJ06_c88a8f1507c957b.004",
+          "TJ06_55e44c324e25c11.005",
+          "TJ06_df921b806159874.014",
+          "TJ06_28e7ae9b7575d6a.014",
+          "TJ06_df921b806159874.004",
+          "TJ06_55e44c324e25c11.006",
+          "TJ06_8dd28ac5f52c6a6.007",
+          "TJ06_21d45e08a0f5d01.009",
+          "TJ06_13f262e14d8f6a7.022",
+          "TJ06_bf0e7309fa343b9.008",
+          "TJ06_c88a8f1507c957b.009",
+          "TJ06_21d45e08a0f5d01.008",
+          "TJ06_7535a8ccccccb69.022",
+          "TJ06_28e7ae9b7575d6a.007",
+          "TJ06_719eb1cc6e0f340.007",
+          "TJ06_55e44c324e25c11.015",
+          "TJ06_8dd28ac5f52c6a6.009",
+          "TJ06_0b19e4c7437a708.009",
+          "TJ06_23ac37c33bf737d.037",
+          "TJ06_21d45e08a0f5d01.007",
+          "TJ06_13f262e14d8f6a7.008",
+          "TJ06_719eb1cc6e0f340.015",
+          "TJ06_2ca367942f06ce0.015",
+          "TJ06_2ca367942f06ce0.014",
+          "TJ06_5d7cc8390aef321.004",
+          "TJ06_28e7ae9b7575d6a.006"
+        ],
+        "stillAboveV12": [
+          "TJ06_7535a8ccccccb69.020",
+          "TJ06_bf0e7309fa343b9.020",
+          "TJ06_df921b806159874.003",
+          "TJ06_5d7cc8390aef321.002",
+          "TJ06_1e44b11fa041fa0.002",
+          "TJ06_55e44c324e25c11.013",
+          "TJ06_9476fe529e9011b.013",
+          "TJ06_0b19e4c7437a708.003",
+          "TJ06_23ac37c33bf737d.003",
+          "TJ06_13f262e14d8f6a7.002",
+          "TJ06_719eb1cc6e0f340.003",
+          "TJ06_5d7cc8390aef321.001",
+          "TJ06_0b19e4c7437a708.001",
+          "TJ06_23ac37c33bf737d.035",
+          "TJ06_7535a8ccccccb69.002",
+          "TJ06_1e44b11fa041fa0.001",
+          "TJ06_55e44c324e25c11.002",
+          "TJ06_23ac37c33bf737d.002",
+          "TJ06_7535a8ccccccb69.001",
+          "TJ06_df921b806159874.001",
+          "TJ06_5d7cc8390aef321.003",
+          "TJ06_1e44b11fa041fa0.013",
+          "TJ06_9476fe529e9011b.001",
+          "TJ06_13f262e14d8f6a7.001",
+          "TJ06_bf0e7309fa343b9.003",
+          "TJ06_c88a8f1507c957b.001",
+          "TJ06_719eb1cc6e0f340.002",
+          "TJ06_1e44b11fa041fa0.003",
+          "TJ06_13f262e14d8f6a7.020",
+          "TJ06_6e53eabe7c93646.001",
+          "TJ06_7535a8ccccccb69.003",
+          "TJ06_bf0e7309fa343b9.001",
+          "TJ06_55e44c324e25c11.003",
+          "TJ06_8dd28ac5f52c6a6.004",
+          "TJ06_21d45e08a0f5d01.021",
+          "TJ06_bf0e7309fa343b9.005",
+          "TJ06_c88a8f1507c957b.036",
+          "TJ06_6e53eabe7c93646.036",
+          "TJ06_13f262e14d8f6a7.004",
+          "TJ06_bf0e7309fa343b9.004",
+          "TJ06_df921b806159874.005",
+          "TJ06_719eb1cc6e0f340.006",
+          "TJ06_5d7cc8390aef321.014",
+          "TJ06_9476fe529e9011b.005",
+          "TJ06_13f262e14d8f6a7.021",
+          "TJ06_bf0e7309fa343b9.006",
+          "TJ06_23ac37c33bf737d.005",
+          "TJ06_bf0e7309fa343b9.021",
+          "TJ06_6e53eabe7c93646.004",
+          "TJ06_28e7ae9b7575d6a.004",
+          "TJ06_719eb1cc6e0f340.004",
+          "TJ06_6e53eabe7c93646.005",
+          "TJ06_7535a8ccccccb69.021",
+          "TJ06_7535a8ccccccb69.004",
+          "TJ06_1e44b11fa041fa0.014",
+          "TJ06_96ab40f79f81221.005",
+          "TJ06_9476fe529e9011b.014",
+          "TJ06_5d7cc8390aef321.006",
+          "TJ06_1e44b11fa041fa0.004",
+          "TJ06_96ab40f79f81221.014",
+          "TJ06_9476fe529e9011b.004",
+          "TJ06_719eb1cc6e0f340.014",
+          "TJ06_1e44b11fa041fa0.006",
+          "TJ06_23ac37c33bf737d.008",
+          "TJ06_7535a8ccccccb69.008",
+          "TJ06_96ab40f79f81221.015",
+          "TJ06_9476fe529e9011b.007",
+          "TJ06_bf0e7309fa343b9.022",
+          "TJ06_23ac37c33bf737d.007",
+          "TJ06_c88a8f1507c957b.037",
+          "TJ06_5d7cc8390aef321.007",
+          "TJ06_9476fe529e9011b.015",
+          "TJ06_23ac37c33bf737d.009",
+          "TJ06_bf0e7309fa343b9.009",
+          "TJ06_7535a8ccccccb69.009",
+          "TJ06_1e44b11fa041fa0.007",
+          "TJ06_719eb1cc6e0f340.005"
+        ],
+        "improved": 141
+      },
+      "lipDiffRms": {
+        "priorUp": [
+          "TJ06_13f262e14d8f6a7.003",
+          "TJ06_28e7ae9b7575d6a.003",
+          "TJ06_bf0e7309fa343b9.002",
+          "TJ06_df921b806159874.013",
+          "TJ06_5d7cc8390aef321.001",
+          "TJ06_1e44b11fa041fa0.001",
+          "TJ06_13f262e14d8f6a7.001",
+          "TJ06_28e7ae9b7575d6a.001",
+          "TJ06_5d7cc8390aef321.013",
+          "TJ06_bf0e7309fa343b9.001",
+          "TJ06_28e7ae9b7575d6a.002",
+          "TJ06_8dd28ac5f52c6a6.004",
+          "TJ06_bf0e7309fa343b9.005",
+          "TJ06_2ca367942f06ce0.004",
+          "TJ06_28e7ae9b7575d6a.005",
+          "TJ06_55e44c324e25c11.014",
+          "TJ06_96ab40f79f81221.004",
+          "TJ06_13f262e14d8f6a7.005",
+          "TJ06_6e53eabe7c93646.004",
+          "TJ06_55e44c324e25c11.004",
+          "TJ06_8dd28ac5f52c6a6.005",
+          "TJ06_28e7ae9b7575d6a.014",
+          "TJ06_8dd28ac5f52c6a6.006",
+          "TJ06_df921b806159874.004",
+          "TJ06_0b19e4c7437a708.037",
+          "TJ06_c88a8f1507c957b.009",
+          "TJ06_28e7ae9b7575d6a.007",
+          "TJ06_8dd28ac5f52c6a6.009",
+          "TJ06_13f262e14d8f6a7.008",
+          "TJ06_bf0e7309fa343b9.022",
+          "TJ06_6e53eabe7c93646.037",
+          "TJ06_13f262e14d8f6a7.009",
+          "TJ06_bf0e7309fa343b9.009",
+          "TJ06_6e53eabe7c93646.007",
+          "TJ06_1e44b11fa041fa0.007",
+          "TJ06_28e7ae9b7575d6a.015",
+          "TJ06_2ca367942f06ce0.014"
+        ],
+        "backToV12": [
+          "TJ06_13f262e14d8f6a7.003",
+          "TJ06_28e7ae9b7575d6a.003",
+          "TJ06_df921b806159874.013",
+          "TJ06_5d7cc8390aef321.001",
+          "TJ06_13f262e14d8f6a7.001",
+          "TJ06_28e7ae9b7575d6a.001",
+          "TJ06_5d7cc8390aef321.013",
+          "TJ06_8dd28ac5f52c6a6.004",
+          "TJ06_28e7ae9b7575d6a.005",
+          "TJ06_55e44c324e25c11.014",
+          "TJ06_96ab40f79f81221.004",
+          "TJ06_13f262e14d8f6a7.005",
+          "TJ06_6e53eabe7c93646.004",
+          "TJ06_8dd28ac5f52c6a6.005",
+          "TJ06_28e7ae9b7575d6a.014",
+          "TJ06_8dd28ac5f52c6a6.006",
+          "TJ06_df921b806159874.004",
+          "TJ06_0b19e4c7437a708.037",
+          "TJ06_c88a8f1507c957b.009",
+          "TJ06_28e7ae9b7575d6a.007",
+          "TJ06_13f262e14d8f6a7.008",
+          "TJ06_13f262e14d8f6a7.009",
+          "TJ06_1e44b11fa041fa0.007",
+          "TJ06_28e7ae9b7575d6a.015",
+          "TJ06_2ca367942f06ce0.014"
+        ],
+        "stillAboveV12": [
+          "TJ06_bf0e7309fa343b9.002",
+          "TJ06_1e44b11fa041fa0.001",
+          "TJ06_bf0e7309fa343b9.001",
+          "TJ06_28e7ae9b7575d6a.002",
+          "TJ06_bf0e7309fa343b9.005",
+          "TJ06_2ca367942f06ce0.004",
+          "TJ06_55e44c324e25c11.004",
+          "TJ06_8dd28ac5f52c6a6.009",
+          "TJ06_bf0e7309fa343b9.022",
+          "TJ06_6e53eabe7c93646.037",
+          "TJ06_bf0e7309fa343b9.009",
+          "TJ06_6e53eabe7c93646.007"
+        ],
+        "improved": 109
+      },
+      "lipPeak": {
+        "priorUp": [],
+        "backToV12": [],
+        "stillAboveV12": [],
+        "improved": 104
+      }
+    }
+  },
+  "html": "6adc03a662c91c339a3558ca8d608d5d7599b2a99f62fa6befc5f59e579d2e6a",
+  "manifest": "9553ed39aa83501cb3c1000f6bbf81588e10a20a23e628db0cbe9a4e70618696"
+}

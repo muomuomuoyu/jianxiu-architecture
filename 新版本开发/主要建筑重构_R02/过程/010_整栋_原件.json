@@ -1,0 +1,266 @@
+{
+  "source": "历史资料/010 · 落霞院.blend",
+  "sha": "55a92a0589b4c8bc12531d8e369e56727be6b4ce013702aee020dec65949ba4c",
+  "frame": 0.9199999741331144,
+  "offset": [
+    48.07345962524414,
+    155.4487762451172,
+    0.0
+  ],
+  "config": {
+    "pos": [
+      -16.356700897216797,
+      -30.118919372558594,
+      10.813562393188477
+    ],
+    "rot": [
+      1.343903660774231,
+      7.937986623574034e-08,
+      -0.5061455965042114
+    ],
+    "lens": 55.0,
+    "w": 1500,
+    "h": 1000,
+    "world": 0.69,
+    "sun": 2.2,
+    "dir": [
+      0.62,
+      0.73,
+      -1
+    ],
+    "seed": 104,
+    "exposure": 0,
+    "display": "AgX",
+    "look": "None",
+    "samples": 14,
+    "items": "m",
+    "sensor": 36
+  },
+  "device": "GPU",
+  "texture_limit": "1024",
+  "image": "67629f7138930d597072b4733c1deeb67745eca4b4b30f401194e5f3a182c679",
+  "sources": {
+    "clay_plaster_Color.jpg.001": [
+      "6e24d01ae7135cb43ae5c0621d9c0f724f757c71272b926eb80f853fc98eca47",
+      "sRGB",
+      "STRAIGHT",
+      "ebac6ac66645aba75434ba72d071498c4f640636d3e96fed98d07f240de2d740"
+    ],
+    "clay_plaster_NormalGL.jpg.001": [
+      "f29e185b9c7548b8604c0c21f2beea83ea685ffcae9d1d6a5a1448c66c2c7d5a",
+      "Non-Color",
+      "STRAIGHT",
+      "18bb29ce54bae48666f63f400e18b74ae2a7221e6f8a7c1b20e4b80bbda561f4"
+    ],
+    "clay_plaster_Roughness.jpg.001": [
+      "5da40d49d65719f7072b63ce04fa8f365a6e5ab48e06a57c73b48ea32a8761ff",
+      "Non-Color",
+      "STRAIGHT",
+      "34b2da2977f058bfdfd429a84328cac148b03bdae3e99d592bac2ec71d61221b"
+    ],
+    "crepe_satin_Color.jpg.001": [
+      "f835aa033c55d192391c26be643c54edca8e88ee4c5b05387a0de355b220628d",
+      "sRGB",
+      "STRAIGHT",
+      "c45231f1155799bfcbd1e5fc82778c177c5ebd1baa6002d33854bdaee37f099d"
+    ],
+    "crepe_satin_NormalGL.jpg.001": [
+      "e1c02b7ce403e2ed494972abd91370222db88e27949eb1c5ad38a1ebf9c580f1",
+      "Non-Color",
+      "STRAIGHT",
+      "63ef95a42b84b5a92d54a4f11da62617866baecabb7f29538652dbcf7865a4d3"
+    ],
+    "crepe_satin_Roughness.jpg.001": [
+      "edd94bb3441afd328686abb765f21f70c10ceaeac88a267c0fffbf65dc9a4f1f",
+      "Non-Color",
+      "STRAIGHT",
+      "124d4b06efa58a84d0cae1c1c785f8ea9a681415fc54057ac99ad63aa408aa81"
+    ],
+    "Metal048C_Color.jpg.001": [
+      "f971774f116ecc682ea33bce8240674294ebcfc4444671b4266b69eeabc15e6d",
+      "sRGB",
+      "STRAIGHT",
+      "6c3872be941cc491e09b4453ebf1c3a9af355ddb367b4629bb3b589aaf863fe2"
+    ],
+    "Metal048C_NormalGL.png.001": [
+      "fcf1576c7182253177247cd1f1188a0237335a8197bc964bc4692de6a47e2e44",
+      "Non-Color",
+      "STRAIGHT",
+      "89f43fa7fdcdbd1d601418c50166b281c875e36c4bd75c753339ed4f61c46a70"
+    ],
+    "Metal048C_Roughness.jpg.001": [
+      "2836dd4d22ef4ed2a502c1b8736231f324200ea6f540c93aa716da6d24e8d623",
+      "Non-Color",
+      "STRAIGHT",
+      "8d6cfb6ebee75b88adb4911e25798c581b6a8e4d6425ad62d14367bba98d0b23"
+    ],
+    "metal_plate_02_Color.jpg.001": [
+      "2bf77bbcf18c862bf1e1501d1953ce9d511e80df6305b46e2f38b788bd37b581",
+      "sRGB",
+      "STRAIGHT",
+      "d9fecf6f1e7ed5f0b627cefa751543e4c1868710d8b51ffcc42b38bceb3bd010"
+    ],
+    "metal_plate_02_NormalGL.jpg.001": [
+      "1da6ddb0f455d53636754b3b629942e6aec2f77fafaf6a53cee102ec107854c1",
+      "Non-Color",
+      "STRAIGHT",
+      "9ac0cd52aef39bcaf83ae84628483bf54c7ccd721ccc5b9519eb681e721615b7"
+    ],
+    "metal_plate_02_Roughness.jpg.001": [
+      "7abccc92dfebe4c6fd21b57b4de659a3b8be7747434af39306fcff2059927734",
+      "Non-Color",
+      "STRAIGHT",
+      "1491d38e44553f684af9cecb777b09bc77b53299827c131a1bd250326f885eff"
+    ],
+    "TJ04 clay_plaster_Diffuse.001": [
+      "a5916acefcfe8fc50bdb8796bce642411d7f007a2385f31fcd2fa2a1376da0e0",
+      "sRGB",
+      "STRAIGHT",
+      "a5916acefcfe8fc50bdb8796bce642411d7f007a2385f31fcd2fa2a1376da0e0"
+    ],
+    "TJ04 clay_plaster_nor_gl.001": [
+      "66e6f31ec51d0265aff49ba3bccf603ea4ae2339935cd6635a0dcea4f93698d1",
+      "Non-Color",
+      "STRAIGHT",
+      "66e6f31ec51d0265aff49ba3bccf603ea4ae2339935cd6635a0dcea4f93698d1"
+    ],
+    "TJ04 clay_plaster_Rough.001": [
+      "ceae0db6259e11b728a4565550f63498116c1c4e53b9879cfce79f5a1b001513",
+      "Non-Color",
+      "STRAIGHT",
+      "ceae0db6259e11b728a4565550f63498116c1c4e53b9879cfce79f5a1b001513"
+    ],
+    "书阁 plastered_wall_04 Diffuse 4096.001": [
+      "9acb89c06ffdf46073b0045f61babe38b9a773d29b39050381ee17a7cbbb90f7",
+      "sRGB",
+      "STRAIGHT",
+      "ff489732327b00da83dd7e6c7718a051bbc1ed8446971ff187de54274cf1ad10"
+    ],
+    "书阁 plastered_wall_04 nor_gl 4096.001": [
+      "0b3975a6f59c11a19d128c9ad0be16ede5415110dad57c9538e5b7d9b7c8832d",
+      "Non-Color",
+      "STRAIGHT",
+      "ea00842ffc758a028090aaa9ec7434b80459c6411ad8ce58b1524e780f70668b"
+    ],
+    "书阁 plastered_wall_04 Rough 4096.001": [
+      "4e482d4c764bee60beaf2fde37e54114d5f710e0ace2a2039d64385c494f7c10",
+      "Non-Color",
+      "STRAIGHT",
+      "6199ba08f510ef2c3f0dd0f477a1c7fc3483ef353032a5a2828d08d4ae7bdc65"
+    ],
+    "书阁 rock_surface Diffuse 2048.001": [
+      "00b52fc626948b0bb4a3ebe4c6513d75d19cc8ff50c3bc92567d66002836877b",
+      "sRGB",
+      "STRAIGHT",
+      "5bf4c39ff3a5414f2f15a575101af488f8737f9dea5e0610504d8a6117bfffb8"
+    ],
+    "书阁 rock_surface nor_gl 2048.001": [
+      "f1cc9e614014461bbd556e5c83f434abf2b7b2a3b19af57ab39d6dfc1fd61f32",
+      "Non-Color",
+      "STRAIGHT",
+      "55a567e430dd5862055b3bebcf726ff8b4674c68d0a043a831dc3f71d94e34db"
+    ],
+    "书阁 rock_surface Rough 2048.001": [
+      "d64d3cda42beeea104d72d3b7b47f19968bd3deec021b17b80b65af015b9c4db",
+      "Non-Color",
+      "STRAIGHT",
+      "32bc250e6a69b3bf86efc74388a926e38c7282d563da899be7114c3066857568"
+    ],
+    "书阁 rough_wood Diffuse 2048.001": [
+      "0bd2b3195db9b54d55aa0f842801220ec5e1d389f5fc1e670b378bdaca3f8e7b",
+      "sRGB",
+      "STRAIGHT",
+      "24f75cbc57fd44a052316fd21742b89655a8ee396044aa05d578f5237a0e77f4"
+    ],
+    "书阁 rough_wood nor_gl 2048.001": [
+      "b75cb1e989407e442c3255f3e05ea8c40162c0e5dc2efc9ef2515fce61319194",
+      "Non-Color",
+      "STRAIGHT",
+      "28e456368d7771ff2278c9dbbdf13c0504283ab1430c4884acfe30c6c5313d47"
+    ],
+    "书阁 rough_wood Rough 2048.001": [
+      "38343cb062e7fadcda513ded0b17271c9d7f1da56765d03508dc84c8ff1bd475",
+      "Non-Color",
+      "STRAIGHT",
+      "3625b6e10433338c97b863c66c0cb872da5f9f1e6d330607f2a623a862703dd2"
+    ],
+    "书阁 wood_table_001 Diffuse 4096.001": [
+      "5da68c7ebe8732f029ecbd602cb0d86d2a271e32539df953a0f10efa052b9516",
+      "sRGB",
+      "STRAIGHT",
+      "efc27ad87413411201b35b2f95e5b50dff64546339f0b4507938e8e89aa48868"
+    ],
+    "书阁 wood_table_001 nor_gl 4096.001": [
+      "fc9f1d2600e7686504b36d805b79bd785a327b752a3e7943a41e7d6e9bdfe399",
+      "Non-Color",
+      "STRAIGHT",
+      "2385268ddbb094633c4b188371c18944a1e728d4fdcd2a910a137d205f1f7055"
+    ],
+    "书阁 wood_table_001 Rough 4096.001": [
+      "1349d61fee3ccc6f6b4bfe5f49ebf4803c1d88bd4ba2c6e2fd3a40da84a459af",
+      "Non-Color",
+      "STRAIGHT",
+      "a131e012a1ddc877d8277716c2a69df2bb0f732484380d2169309f383e64a0aa"
+    ],
+    "天剑纹理 · silk_normal.002": [
+      "4e7f3e26313dfb26ebe96a9c2ea518b42ccb5681fcdd8a7f62dd5f1c46036db9",
+      "Non-Color",
+      "STRAIGHT",
+      "4e7f3e26313dfb26ebe96a9c2ea518b42ccb5681fcdd8a7f62dd5f1c46036db9"
+    ],
+    "题材3 / foil / Metallic": [
+      "338976c9f19914d78c31473164cf71766a71005eec9621796d0186b97bf4376e",
+      "Non-Color",
+      "STRAIGHT",
+      "986748c6af8f720543c320101f1ed08c2400538cdb139f052fb19731dcdb3db9"
+    ],
+    "题材3 / foil / NormalGL": [
+      "698ee90c5fc793b5f6f1d646f77238e233c298e319a9173da706b9792298dc04",
+      "Non-Color",
+      "STRAIGHT",
+      "ad1f9667df986567fdb6296a652f468bf4741db84a88cc7b0ecb5dddf13b1721"
+    ],
+    "题材3 / foil / Roughness": [
+      "0060975492e4e6014246e0c0af2b2afc9dfff8de2eaf20f718f2f7ff64bfaabc",
+      "Non-Color",
+      "STRAIGHT",
+      "886cda057f0ce979c641b0cd58e7f6f4eb096470453f4ea384065b3896c0c295"
+    ],
+    "题材3 / foil / 浅金箔_Color": [
+      "998d6eb7b58c72e286b8dd7ffaa4c2a45b972825d25aa7ef51336e0c456f3b29",
+      "sRGB",
+      "STRAIGHT",
+      "b8f9f8676df1e3f9471b92fadef012865ff751a033ff0c015ea5fdc313b4cdb0"
+    ],
+    "题材3 / lacquer / NormalGL": [
+      "93eedb73e2a6ad1297231e7e8e5662d59cbe333beed4d3eac06c31aa2385cfc5",
+      "Non-Color",
+      "STRAIGHT",
+      "bb37902a83c0fffa407b8a8a6474409e4a136d77cb603e22a9eedea0d8666421"
+    ],
+    "题材3 / lacquer / Roughness": [
+      "78e111b630190623bfbb4b17ae374287b301713b4be120d81036b9a25f691f37",
+      "Non-Color",
+      "STRAIGHT",
+      "0e2b31fc1da0d67f18808909eeccb4ca886b78858925756efc13ad96a95bd320"
+    ],
+    "题材3 / lacquer / 栗红磨边_Color": [
+      "1aadbedb2416bbad399f2c80be4571894a357d24ce7458ca1f08c6a498ed2795",
+      "sRGB",
+      "STRAIGHT",
+      "e457cf5e2cd4b939e716c3054a1e74de21affa0fe26cab700aaeb248fe3186aa"
+    ],
+    "题材3 / lacquer / 靛青漆_Color": [
+      "ce4b35f5028b864a3def11a83add67ad4285e5e70fa767271d8dfe6a2c949cc0",
+      "sRGB",
+      "STRAIGHT",
+      "00e003cfc71e1af5142df27e2744f8925e46ffa829ea0ed2f1d218ffc9a3d1b0"
+    ],
+    "题材3 / 磨口 / 擦拭分区": [
+      "9de2ceae85f7863ac54581b5addf8c5a588576992b75cb88793beae1c09662b3",
+      "Non-Color",
+      "STRAIGHT",
+      "e77fc2407364d899113fa17420e662e869431fd18b467badccc171f092ba41ad"
+    ]
+  }
+}

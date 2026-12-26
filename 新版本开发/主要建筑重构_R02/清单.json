@@ -1,0 +1,2864 @@
+{
+  "versions": [
+    "原件",
+    "R01",
+    "R02"
+  ],
+  "calibration": {
+    "001": {
+      "v14": "001 天剑殿（双匾）· 写实精修 V14.blend",
+      "sourceSha": "5d004228826f2024cb7c1581d7df68d75be4cce65edbbc3fa66e28810a4e556b",
+      "libSha": "99ce1b828d4760285bf39512e6f192e7405f433e1e7f25288cc5fa0aad4c7d49"
+    },
+    "104": {
+      "v14": "104 迎泽式藏经阁 · 写实精修 V14.blend",
+      "sourceSha": "5e80bf99c16a07a1923a2141e94ee85c7b0edd71d9ba90956b018164c6896eba",
+      "libSha": "fefdb5cec4ca54f3778e0542f081b8d49900bb0341ac7812a534a065169a5cc2"
+    }
+  },
+  "buildings": [
+    {
+      "code": "002",
+      "name": "文渊斋",
+      "file": "002 文淵齋 · 重构 R02.blend",
+      "sha": "3d92c8d13a207e7dc424b6cfd45b838b5c2c6264cfba9bde5591e7ab39e162f4",
+      "deps": {
+        "001.blend": "99ce1b828d4760285bf39512e6f192e7405f433e1e7f25288cc5fa0aad4c7d49",
+        "104.blend": "fefdb5cec4ca54f3778e0542f081b8d49900bb0341ac7812a534a065169a5cc2"
+      },
+      "sourceOriginal": "历史资料/002 · 文淵齋.blend",
+      "shaOriginal": "72e0b556b2ec0ebf8877711bd6a7a2cfea268f2501dd197399617e477336c8df",
+      "shaR01": "7d959c44cf44b15735abe39c9bfafa1dfecd39dbf3774c32673e7c988ca49079",
+      "design": "书廊海棠落地罩，双间经架与读书案分层，明间中扇内启",
+      "baselineFaces": 3522108,
+      "audit": {
+        "code": "002",
+        "title": "文淵齋",
+        "design": "明间六扇，两次间藏书，廊下设阅案、横披与通风棂。书廊海棠落地罩，双间经架与读书案分层，明间中扇内启",
+        "objects": 2779,
+        "meshes": 745,
+        "faces": 3535248,
+        "bounds": [
+          -9.7382,
+          -7.369,
+          -0.0,
+          9.7382,
+          6.4162,
+          9.3139
+        ],
+        "size": [
+          19.4765,
+          13.7852,
+          9.3139
+        ],
+        "posts": 12,
+        "bearing_posts": 10,
+        "eaves": 1,
+        "beam_z": [
+          4.88
+        ],
+        "max_joint_mm": 0.0,
+        "max_offset_mm": 0.009,
+        "stairs": [
+          7
+        ],
+        "rise_mm": [
+          150.0,
+          150.0
+        ],
+        "plaque": "文淵齋",
+        "roles": {
+          "其他": 438,
+          "铺地": 100,
+          "踏步": 21,
+          "垂带石": 2,
+          "屋盖": 537,
+          "瓦作": 4,
+          "铺作": 1333,
+          "柱头枋": 24,
+          "拱眼壁": 10,
+          "方础": 12,
+          "覆盆": 12,
+          "柱身": 12,
+          "门槛": 1,
+          "格扇": 6,
+          "门环": 2,
+          "匾作": 14,
+          "题字": 3,
+          "廊灯": 18,
+          "经架": 12,
+          "石细作": 64,
+          "细木作": 146,
+          "曲木": 8
+        },
+        "stock": [
+          "001.blend",
+          "104.blend"
+        ],
+        "linked_meshes": 724,
+        "leaf_height_m": 2.734,
+        "leaf_min_width_m": 0.84,
+        "open_angles": [
+          -80,
+          80
+        ],
+        "geometrySlots": "dfaf663bce56a490b0a7e56faee66612b2cc9de1d5b313b00d2143a31b82eef4",
+        "overrides": 878
+      },
+      "pairs": {
+        "整栋": {
+          "config": {
+            "pos": [
+              18.865625381469727,
+              -34.56516647338867,
+              12.326791763305664
+            ],
+            "rot": [
+              1.343903660774231,
+              -7.937986623574034e-08,
+              0.5061455965042114
+            ],
+            "lens": 55.0,
+            "w": 1500,
+            "h": 1000,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/002_整栋_原件.png",
+              "sha": "e82037e531e65ba75b7307dcf8fb601f50245f42fa2e2ee13551cd89adf7cbad",
+              "device": "GPU",
+              "offset": [
+                117.2901611328125,
+                172.86029052734375,
+                0.0
+              ],
+              "frame": 0.8724279563316919,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/002_整栋_R01.png",
+              "sha": "28368b3463d8abb1bf186e7a86fcbb0ed47e9c5d8b7912442c5de4aafd49e526",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.8981578678513192,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/002_整栋_R02.png",
+              "sha": "2f7714834754de9a48117c913dfbeeac8df962dd6395dd5cf4c5ca2a4afd9932",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.8981578678513192,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/002_整栋.png",
+          "sha": "fff5b07402719234f5d97bc9c448c646e3ba9703ec66d941e67a5f5b99bb1035"
+        },
+        "近景": {
+          "config": {
+            "pos": [
+              -6.586850166320801,
+              -21.644695281982422,
+              3.5399999618530273
+            ],
+            "rot": [
+              1.5707963705062866,
+              1.0458172994276538e-08,
+              -0.24434609711170197
+            ],
+            "lens": 64,
+            "w": 1536,
+            "h": 1024,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/002_近景_原件.png",
+              "sha": "149ab6306f67ddc5daac49887e1548894f92c190a1f88719eebb9997133db27f",
+              "device": "GPU",
+              "offset": [
+                117.2901611328125,
+                172.86029052734375,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/002_近景_R01.png",
+              "sha": "bc74cd8105857b7ee4159409e6766e37782d28c87dc935079b2c5509c39fca49",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/002_近景_R02.png",
+              "sha": "127bc6ce05f6eb2cb82fba8f272a722468cae2ede19786eafa64264942a22a33",
+              "device": "CPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/002_近景.png",
+          "sha": "5b7fadecf8a3452b2e644574cb15f618c7391c3951c89c03d1ed7369e878c33e"
+        }
+      }
+    },
+    {
+      "code": "003",
+      "name": "问道院悬殿",
+      "file": "003 问道院悬殿 · 重构 R02.blend",
+      "sha": "ce621dd293355fee48015b58dbfffa783f863473955c794ab0b03e1996c25430",
+      "deps": {
+        "001.blend": "99ce1b828d4760285bf39512e6f192e7405f433e1e7f25288cc5fa0aad4c7d49",
+        "104.blend": "fefdb5cec4ca54f3778e0542f081b8d49900bb0341ac7812a534a065169a5cc2"
+      },
+      "sourceOriginal": "历史资料/003 · 问道院 · 悬殿.blend",
+      "shaOriginal": "ae8419276067ee189fd3729678d783df90207827b74cb28a3148fae1050e1980",
+      "shaR01": "701720ca2e788ce9c7eb72333e3a7fda1ead35ccc8dd2c7d8c71185845808f87",
+      "design": "三路登堂，正阶斜栏、分落望柱与卷云托木，两翼绵格窗",
+      "baselineFaces": 8145799,
+      "audit": {
+        "code": "003",
+        "title": "问道院悬殿",
+        "design": "高台重檐，五开间三路登堂，内设两级讲坛。三路登堂，正阶斜栏、分落望柱与卷云托木，两翼绵格窗",
+        "objects": 6470,
+        "meshes": 1449,
+        "faces": 8159963,
+        "bounds": [
+          -10.16,
+          -8.86,
+          -0.0,
+          10.16,
+          6.7162,
+          14.1307
+        ],
+        "size": [
+          20.32,
+          15.5762,
+          14.1307
+        ],
+        "posts": 32,
+        "bearing_posts": 28,
+        "eaves": 2,
+        "beam_z": [
+          5.41,
+          9.0364
+        ],
+        "max_joint_mm": 0.004,
+        "max_offset_mm": 0.013,
+        "stairs": [
+          9,
+          9,
+          9
+        ],
+        "rise_mm": [
+          151.11,
+          151.12
+        ],
+        "plaque": "問道院",
+        "roles": {
+          "其他": 830,
+          "铺地": 132,
+          "踏步": 92,
+          "屋盖": 1125,
+          "瓦作": 8,
+          "铺作": 3695,
+          "柱头枋": 66,
+          "拱眼壁": 28,
+          "方础": 32,
+          "覆盆": 32,
+          "柱身": 32,
+          "门槛": 3,
+          "格扇": 18,
+          "门环": 6,
+          "匾作": 6,
+          "题字": 3,
+          "廊灯": 18,
+          "明披": 120,
+          "石细作": 88,
+          "细木作": 120,
+          "曲木": 12,
+          "铸作": 4
+        },
+        "stock": [
+          "001.blend",
+          "104.blend"
+        ],
+        "linked_meshes": 1436,
+        "leaf_height_m": 2.954,
+        "leaf_min_width_m": 0.536,
+        "open_angles": [
+          -82,
+          82
+        ],
+        "geometrySlots": "b05dc57d220237d5e04e41f9aaa4bbe5dbd353f6ef7d9440bd892e1430baf870",
+        "overrides": 1779
+      },
+      "pairs": {
+        "整栋": {
+          "config": {
+            "pos": [
+              22.654827117919922,
+              -41.27415084838867,
+              15.807145118713379
+            ],
+            "rot": [
+              1.343903660774231,
+              -7.937986623574034e-08,
+              0.5061455965042114
+            ],
+            "lens": 55.0,
+            "w": 1500,
+            "h": 1000,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/003_整栋_原件.png",
+              "sha": "96668d1bb2de64340880bbe4afe7e89a4137d15388e65c697651f01b3224fd8e",
+              "device": "GPU",
+              "offset": [
+                90.92726135253906,
+                108.4009017944336,
+                0.0
+              ],
+              "frame": 0.7951683339207813,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/003_整栋_R01.png",
+              "sha": "be53c8bd6a56404170455d829c7a958e8748e6860bfa8cc5429b806b4a50c15c",
+              "device": "CPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.8996249213148452,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/003_整栋_R02.png",
+              "sha": "5fb4365203fa9a99102ae8dfd18ab6cdca99e609fe4619754b4328436dfe00c5",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.8996249213148452,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/003_整栋.png",
+          "sha": "f84c198c44765c0ba0c15964c9a632536593437ee79defddb2210f36c7f468c6"
+        },
+        "近景": {
+          "config": {
+            "pos": [
+              5.42018985748291,
+              -30.499988555908203,
+              6.342968940734863
+            ],
+            "rot": [
+              1.5009833574295044,
+              -7.6762383116602e-09,
+              0.20943953096866608
+            ],
+            "lens": 64,
+            "w": 1536,
+            "h": 1024,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/003_近景_原件.png",
+              "sha": "09031feec8270cb530e5cdcdd504ae1f3cbada1c434ec0389e541f97d67e443d",
+              "device": "GPU",
+              "offset": [
+                90.92726135253906,
+                108.4009017944336,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/003_近景_R01.png",
+              "sha": "1c4bc939121cc5e3f9940ffc7c63dbc17d69dc068c1bea9b251b1e22eb74cb46",
+              "device": "CPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/003_近景_R02.png",
+              "sha": "1ffa959fa94af36f582e2b0dd544099194a237b0530f347467f5c18cf05db57b",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/003_近景.png",
+          "sha": "9e569ffe62810103888315626adaa0c24bd9d9eaffca32fa0ea5a339031aa2bd"
+        }
+      }
+    },
+    {
+      "code": "005",
+      "name": "炼丹堂",
+      "file": "005 炼丹堂 · 重构 R02.blend",
+      "sha": "819e9546b12f06af85de3dc6031c9109ee3a88828e1f83e9ba5a4edfac0426b1",
+      "deps": {
+        "001.blend": "99ce1b828d4760285bf39512e6f192e7405f433e1e7f25288cc5fa0aad4c7d49",
+        "104.blend": "fefdb5cec4ca54f3778e0542f081b8d49900bb0341ac7812a534a065169a5cc2"
+      },
+      "sourceOriginal": "历史资料/005 · 炼丹堂.blend",
+      "shaOriginal": "a6d1e1c0b7dd77c5464c97b723dc32a0d033055a60d4f02a70cfc36151c2869a",
+      "shaR01": "263d53e8c1f648f7f1e6aa7964c228db786fbfc3fad57044a6e18677a45f815f",
+      "design": "通风楼、收口百叶，阶前铜鼎与拣药案上的陶罐",
+      "baselineFaces": 8191089,
+      "audit": {
+        "code": "005",
+        "title": "炼丹堂",
+        "design": "五间药作，双药橱、上层排热百叶，重檐通风楼。通风楼、收口百叶，阶前铜鼎与拣药案上的陶罐",
+        "objects": 6117,
+        "meshes": 1454,
+        "faces": 8208985,
+        "bounds": [
+          -8.0558,
+          -7.105,
+          0.0,
+          9.025,
+          6.2337,
+          11.7408
+        ],
+        "size": [
+          17.0808,
+          13.3387,
+          11.7408
+        ],
+        "posts": 32,
+        "bearing_posts": 28,
+        "eaves": 2,
+        "beam_z": [
+          4.36,
+          7.2126
+        ],
+        "max_joint_mm": 0.004,
+        "max_offset_mm": 0.02,
+        "stairs": [
+          5,
+          5
+        ],
+        "rise_mm": [
+          146.0,
+          146.0
+        ],
+        "plaque": "煉丹堂",
+        "roles": {
+          "其他": 536,
+          "铺地": 90,
+          "踏步": 28,
+          "垂带石": 4,
+          "屋盖": 1125,
+          "瓦作": 8,
+          "铺作": 3695,
+          "柱头枋": 66,
+          "拱眼壁": 28,
+          "方础": 32,
+          "覆盆": 32,
+          "柱身": 32,
+          "门槛": 2,
+          "格扇": 12,
+          "门环": 4,
+          "匾作": 10,
+          "题字": 3,
+          "廊灯": 18,
+          "药屉": 64,
+          "百叶": 48,
+          "石细作": 58,
+          "细木作": 182,
+          "曲木": 16,
+          "铸作": 24
+        },
+        "stock": [
+          "001.blend",
+          "104.blend"
+        ],
+        "linked_meshes": 1431,
+        "leaf_height_m": 2.534,
+        "leaf_min_width_m": 0.397,
+        "open_angles": [
+          -78,
+          78
+        ],
+        "geometrySlots": "ce90413c00d9c9b408c8dd7b3040fd34f68be1924191d94a76351ee247a75acb",
+        "overrides": 1401
+      },
+      "pairs": {
+        "整栋": {
+          "config": {
+            "pos": [
+              18.04730987548828,
+              -33.29573059082031,
+              13.101813316345215
+            ],
+            "rot": [
+              1.343903660774231,
+              -7.937986623574034e-08,
+              0.5061455965042114
+            ],
+            "lens": 55.0,
+            "w": 1500,
+            "h": 1000,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/005_整栋_原件.png",
+              "sha": "a3309bb5b552b7bd39eb77bdaf93c78a970ae546bfefab93a413ef5d334b4fb6",
+              "device": "GPU",
+              "offset": [
+                42.460105895996094,
+                96.10999298095703,
+                0.0
+              ],
+              "frame": 0.8873687684724694,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/005_整栋_R01.png",
+              "sha": "09c3413972633cfedd4da2856cc8b18c8d747011269de503725ef5fe20ae2a6d",
+              "device": "CPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.8980703302507895,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/005_整栋_R02.png",
+              "sha": "14ea6c9a10a2239dd7a7ef10adfb4f5da10e4eaeabb4d85f9139bf75527a78bf",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.8983546735828645,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/005_整栋.png",
+          "sha": "3cfaa01ee87c2fce48c3cc9fcb43d8cc131771d36535cd359787b25158781850"
+        },
+        "近景": {
+          "config": {
+            "pos": [
+              6.620041370391846,
+              -23.024194717407227,
+              3.613866090774536
+            ],
+            "rot": [
+              1.5358898639678955,
+              -2.688392009009277e-10,
+              0.2792527675628662
+            ],
+            "lens": 64,
+            "w": 1536,
+            "h": 1024,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/005_近景_原件.png",
+              "sha": "db83204a49c730ab75d8658aa448940357c04a19e75f45a6de4ff322c078dd9f",
+              "device": "GPU",
+              "offset": [
+                42.460105895996094,
+                96.10999298095703,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/005_近景_R01.png",
+              "sha": "cb9d208e9c966ab412c4b82423e1d01060b7a2ddd414f83596a0b7f3da4db632",
+              "device": "CPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/005_近景_R02.png",
+              "sha": "85aceccecb41451f3d7c6a2aa54e5cd63f77842ad63a334a60af6a912bc84533",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/005_近景.png",
+          "sha": "014cb0bfb3c53f03a0eaca22959762b07bb4a9d9b463ae423d273864b662e97b"
+        }
+      }
+    },
+    {
+      "code": "006",
+      "name": "传功堂",
+      "file": "006 傳功堂 · 重构 R02.blend",
+      "sha": "909e0503df25a24cbed427d33970fb2c97f269350a2c9a4bf72e15524ecf6508",
+      "deps": {
+        "001.blend": "99ce1b828d4760285bf39512e6f192e7405f433e1e7f25288cc5fa0aad4c7d49",
+        "104.blend": "fefdb5cec4ca54f3778e0542f081b8d49900bb0341ac7812a534a065169a5cc2"
+      },
+      "sourceOriginal": "历史资料/006 · 傳功堂.blend",
+      "shaOriginal": "3debcf53e7dcecf96af9de9ee10a0a4e87714a80e29743c63b69574f383afafe",
+      "shaR01": "9edf6009423dea9f4679374e0b72b36bfd250280f6690f0842d88cfe03efe29f",
+      "design": "三间前门联开，中堂宽口，廊下弧形撑木与束柱",
+      "baselineFaces": 3511126,
+      "audit": {
+        "code": "006",
+        "title": "傳功堂",
+        "design": "前出三门，通阶，正中演示席与东西观课长凳。三间前门联开，中堂宽口，廊下弧形撑木与束柱",
+        "objects": 2685,
+        "meshes": 732,
+        "faces": 3520550,
+        "bounds": [
+          -9.5191,
+          -6.905,
+          0.0,
+          9.5191,
+          6.5057,
+          9.0809
+        ],
+        "size": [
+          19.0382,
+          13.4107,
+          9.0809
+        ],
+        "posts": 12,
+        "bearing_posts": 10,
+        "eaves": 1,
+        "beam_z": [
+          4.93
+        ],
+        "max_joint_mm": 0.0,
+        "max_offset_mm": 0.011,
+        "stairs": [
+          5
+        ],
+        "rise_mm": [
+          166.0,
+          166.0
+        ],
+        "plaque": "傳功堂",
+        "roles": {
+          "其他": 395,
+          "铺地": 100,
+          "踏步": 22,
+          "垂带石": 2,
+          "屋盖": 537,
+          "瓦作": 4,
+          "铺作": 1333,
+          "柱头枋": 24,
+          "拱眼壁": 10,
+          "方础": 12,
+          "覆盆": 12,
+          "柱身": 12,
+          "门槛": 3,
+          "格扇": 18,
+          "门环": 6,
+          "匾作": 6,
+          "题字": 3,
+          "廊灯": 18,
+          "石细作": 56,
+          "细木作": 100,
+          "曲木": 8,
+          "铸作": 4
+        },
+        "stock": [
+          "001.blend",
+          "104.blend"
+        ],
+        "linked_meshes": 718,
+        "leaf_height_m": 3.004,
+        "leaf_min_width_m": 0.82,
+        "open_angles": [
+          -82,
+          82
+        ],
+        "geometrySlots": "efee61d87f5b4849814ea96fa6dd871446bbfff696d07cfc2454bf466f2aefa9",
+        "overrides": 825
+      },
+      "pairs": {
+        "整栋": {
+          "config": {
+            "pos": [
+              18.589689254760742,
+              -34.17732620239258,
+              12.06761360168457
+            ],
+            "rot": [
+              1.343903660774231,
+              -7.937986623574034e-08,
+              0.5061455965042114
+            ],
+            "lens": 55.0,
+            "w": 1500,
+            "h": 1000,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/006_整栋_原件.png",
+              "sha": "8f9a960f88c442546bcf8f87497fd7c1c6550617aaf081f1e76820bc9269edeb",
+              "device": "GPU",
+              "offset": [
+                92.75313568115234,
+                166.92970275878906,
+                0.0
+              ],
+              "frame": 0.8942581429035669,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/006_整栋_R01.png",
+              "sha": "14a3c249032858d73e4a9003424d18e2a93124aad8e58efc18c6d4ff68fa1fd1",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.8980949792557449,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/006_整栋_R02.png",
+              "sha": "c8e8c5064e394ed71a048eb32a4c630507b032eeca00666f4e75ec4db266c077",
+              "device": "CPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.8980949792557449,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/006_整栋.png",
+          "sha": "096112184c5419403e39c9907b5522c90ff9b3265c0dfe93f1b3c185e38456c6"
+        },
+        "近景": {
+          "config": {
+            "pos": [
+              -4.028252601623535,
+              -22.951438903808594,
+              3.4881889820098877
+            ],
+            "rot": [
+              1.5533431768417358,
+              8.846761545555637e-09,
+              -0.20943953096866608
+            ],
+            "lens": 64,
+            "w": 1536,
+            "h": 1024,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/006_近景_原件.png",
+              "sha": "d1c054f4e53ed81d7c39d47c455f0fcf208fb4c0307444a517edac577ebdf941",
+              "device": "GPU",
+              "offset": [
+                92.75313568115234,
+                166.92970275878906,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/006_近景_R01.png",
+              "sha": "f75b028202d970b087e6e3fe7384f908edfc517205bfbf857014277e2dd56e8b",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/006_近景_R02.png",
+              "sha": "06963c132e923a0af58baa016993adb736e54031ef4a8ecec8f5725917f779c8",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/006_近景.png",
+          "sha": "4a681c1e3dac5fffdac27ac84360b8a2f117c7b4db60b507f2508b28b863649b"
+        }
+      }
+    },
+    {
+      "code": "009",
+      "name": "朝阳院",
+      "file": "009 朝陽院 · 重构 R02.blend",
+      "sha": "bbd73f6ada3e5357a9bd2eef0ebd47b527deff8b6ef97a5902740a40e024afaa",
+      "deps": {
+        "001.blend": "99ce1b828d4760285bf39512e6f192e7405f433e1e7f25288cc5fa0aad4c7d49",
+        "104.blend": "fefdb5cec4ca54f3778e0542f081b8d49900bb0341ac7812a534a065169a5cc2"
+      },
+      "sourceOriginal": "历史资料/009 · 朝陽院.blend",
+      "shaOriginal": "40d492c9bf26b5ce9355b54b3360ac9188f8a5851c08b72e740d9900ced71176",
+      "shaR01": "30f1eba0b9cf0628b178a67c55a57efb86d0901f0825bfb71a0fc21f940dc174",
+      "design": "朝阳圆光棂、槛下牙板、东山次门，圆心朝前院",
+      "baselineFaces": 3494143,
+      "audit": {
+        "code": "009",
+        "title": "朝陽院",
+        "design": "正阶入院，东山开次门作陪阶，西侧槛窗与靠坐。朝阳圆光棂、槛下牙板、东山次门，圆心朝前院",
+        "objects": 2660,
+        "meshes": 731,
+        "faces": 3505029,
+        "bounds": [
+          -7.8514,
+          -6.115,
+          -0.0,
+          8.885,
+          5.491,
+          8.0836
+        ],
+        "size": [
+          16.7364,
+          11.606,
+          8.0836
+        ],
+        "posts": 12,
+        "bearing_posts": 10,
+        "eaves": 1,
+        "beam_z": [
+          4.31
+        ],
+        "max_joint_mm": 0.0,
+        "max_offset_mm": 0.016,
+        "stairs": [
+          5,
+          5
+        ],
+        "rise_mm": [
+          168.0,
+          168.0
+        ],
+        "plaque": "朝陽院",
+        "roles": {
+          "其他": 341,
+          "铺地": 81,
+          "踏步": 24,
+          "垂带石": 4,
+          "屋盖": 537,
+          "瓦作": 4,
+          "铺作": 1333,
+          "柱头枋": 24,
+          "拱眼壁": 10,
+          "方础": 12,
+          "覆盆": 12,
+          "柱身": 12,
+          "门槛": 2,
+          "格扇": 12,
+          "门环": 4,
+          "匾作": 6,
+          "题字": 3,
+          "廊灯": 18,
+          "石细作": 50,
+          "细木作": 155,
+          "曲木": 16
+        },
+        "stock": [
+          "001.blend",
+          "104.blend"
+        ],
+        "linked_meshes": 715,
+        "leaf_height_m": 2.451,
+        "leaf_min_width_m": 0.28,
+        "open_angles": [
+          -42,
+          42
+        ],
+        "geometrySlots": "5c72df34c7a01777a79771f61260874372fa7c82c95a607d417bcfc428f3603e",
+        "overrides": 770
+      },
+      "pairs": {
+        "整栋": {
+          "config": {
+            "pos": [
+              16.56140899658203,
+              -30.47117805480957,
+              10.785013198852539
+            ],
+            "rot": [
+              1.343903660774231,
+              -7.937986623574034e-08,
+              0.5061455965042114
+            ],
+            "lens": 55.0,
+            "w": 1500,
+            "h": 1000,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/009_整栋_原件.png",
+              "sha": "e272bde831215db067c6f59dce126063344297bd48009432ba43f4aa60fbf0b0",
+              "device": "GPU",
+              "offset": [
+                69.72914123535156,
+                160.84109497070312,
+                0.0
+              ],
+              "frame": 0.920000135421431,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/009_整栋_R01.png",
+              "sha": "f82bd1184a5838e3a2f6207a2134d512e2891d68ef3732330a50ae27e9575c6d",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.8376102360448475,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/009_整栋_R02.png",
+              "sha": "3bbba83ff673420830627c927934350ad3744dec59b636141a6b28ce9858fa0a",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.8376102360448475,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/009_整栋.png",
+          "sha": "a1debd6494b510bc802beac139f51186095de6a651ad5cdee086ad3844d4b609"
+        },
+        "近景": {
+          "config": {
+            "pos": [
+              7.108302593231201,
+              -19.271738052368164,
+              3.3385462760925293
+            ],
+            "rot": [
+              1.5533430576324463,
+              -5.501046729250447e-09,
+              0.3141593039035797
+            ],
+            "lens": 64,
+            "w": 1536,
+            "h": 1024,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/009_近景_原件.png",
+              "sha": "dd8715b2e43c866a5751ca7a1b793dc8334dfe52fcf2e560141a21ea14357195",
+              "device": "GPU",
+              "offset": [
+                69.72914123535156,
+                160.84109497070312,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/009_近景_R01.png",
+              "sha": "c197d478e90abf02c1f625ee97edaa1e69f6ac21635009af4f54713f0905ef3e",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/009_近景_R02.png",
+              "sha": "eead425e4818f8171ffc38017768993137986c9402c1b81563a1e9e16f345dd6",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/009_近景.png",
+          "sha": "e4324f0794fadc363d61ccf606e87c1fea43401626199cd367ed63d80959d6cd"
+        }
+      }
+    },
+    {
+      "code": "010",
+      "name": "落霞院",
+      "file": "010 落霞院 · 重构 R02.blend",
+      "sha": "53f99eb129b08f5f56fb96674938923e52ab37ab41af227b1625e9757edbfa0d",
+      "deps": {
+        "001.blend": "99ce1b828d4760285bf39512e6f192e7405f433e1e7f25288cc5fa0aad4c7d49",
+        "104.blend": "fefdb5cec4ca54f3778e0542f081b8d49900bb0341ac7812a534a065169a5cc2"
+      },
+      "sourceOriginal": "历史资料/010 · 落霞院.blend",
+      "shaOriginal": "55a92a0589b4c8bc12531d8e369e56727be6b4ce013702aee020dec65949ba4c",
+      "shaR01": "97b26aab38b559916ee6d4b0600622e2a95c9dd2c681e8ad5441158b073edc01",
+      "design": "观霞廊起伏挂落、菱花漏格与两翼垂莲收头",
+      "baselineFaces": 3496031,
+      "audit": {
+        "code": "010",
+        "title": "落霞院",
+        "design": "西偏阶转入观霞廊，两翼设美人靠与挂落。观霞廊起伏挂落、菱花漏格与两翼垂莲收头",
+        "objects": 2689,
+        "meshes": 730,
+        "faces": 3506385,
+        "bounds": [
+          -9.155,
+          -6.385,
+          -0.0,
+          7.9001,
+          5.5507,
+          8.5324
+        ],
+        "size": [
+          17.0551,
+          11.9357,
+          8.5324
+        ],
+        "posts": 12,
+        "bearing_posts": 10,
+        "eaves": 1,
+        "beam_z": [
+          4.24
+        ],
+        "max_joint_mm": 0.0,
+        "max_offset_mm": 0.016,
+        "stairs": [
+          5,
+          5
+        ],
+        "rise_mm": [
+          168.0,
+          168.0
+        ],
+        "plaque": "落霞院",
+        "roles": {
+          "其他": 404,
+          "铺地": 81,
+          "踏步": 24,
+          "垂带石": 4,
+          "屋盖": 537,
+          "瓦作": 4,
+          "铺作": 1333,
+          "柱头枋": 24,
+          "拱眼壁": 10,
+          "方础": 12,
+          "覆盆": 12,
+          "柱身": 12,
+          "门槛": 2,
+          "格扇": 12,
+          "门环": 4,
+          "匾作": 6,
+          "题字": 3,
+          "廊灯": 18,
+          "石细作": 52,
+          "细木作": 119,
+          "曲木": 8,
+          "铸作": 8
+        },
+        "stock": [
+          "001.blend",
+          "104.blend"
+        ],
+        "linked_meshes": 715,
+        "leaf_height_m": 2.422,
+        "leaf_min_width_m": 0.271,
+        "open_angles": [],
+        "geometrySlots": "8792391696a0bdb419783c21fe9f27d190101a5b3be9a4ba63c90c6cd0dc1e70",
+        "overrides": 778
+      },
+      "pairs": {
+        "整栋": {
+          "config": {
+            "pos": [
+              -16.356700897216797,
+              -30.118919372558594,
+              10.813562393188477
+            ],
+            "rot": [
+              1.343903660774231,
+              7.937986623574034e-08,
+              -0.5061455965042114
+            ],
+            "lens": 55.0,
+            "w": 1500,
+            "h": 1000,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/010_整栋_原件.png",
+              "sha": "67629f7138930d597072b4733c1deeb67745eca4b4b30f401194e5f3a182c679",
+              "device": "GPU",
+              "offset": [
+                48.07345962524414,
+                155.4487762451172,
+                0.0
+              ],
+              "frame": 0.9199999741331144,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/010_整栋_R01.png",
+              "sha": "a5fad589d9e1f64eed61ed329387ec0b03f89b5c8a0b1ec33c02fc5da7097031",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.8540225529717855,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/010_整栋_R02.png",
+              "sha": "af99c42b04d93960683b211fc17c36587d1ded015e359784c6fa905ec76bfbbe",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.8540225529717855,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/010_整栋.png",
+          "sha": "cbe6fc3400fa4f8dc458a4a0d160188f9f8c5e1d2307997c71642b885301c824"
+        },
+        "近景": {
+          "config": {
+            "pos": [
+              -7.574848651885986,
+              -19.114482879638672,
+              3.0999999046325684
+            ],
+            "rot": [
+              1.5707964897155762,
+              -5.196103813887021e-08,
+              -0.33161258697509766
+            ],
+            "lens": 64,
+            "w": 1536,
+            "h": 1024,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/010_近景_原件.png",
+              "sha": "300eb6ddfe6032000b445b389e4fc75862fac5a8707676362b929919430c155c",
+              "device": "GPU",
+              "offset": [
+                48.07345962524414,
+                155.4487762451172,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/010_近景_R01.png",
+              "sha": "6eb79104d608ee84b2c529c9e2c2f4279a40efbe7a479099c1324e58b62c7dbd",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/010_近景_R02.png",
+              "sha": "781b6de4fd452ae08f2836f6553b8eb83ab2ac82fe1117cf49b090d797ddeeda",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/010_近景.png",
+          "sha": "d103c6e078f45936d434bd66fd392e07648377bf8c317be49ae5936c1b2193db"
+        }
+      }
+    },
+    {
+      "code": "013",
+      "name": "百兵阁",
+      "file": "013 百兵閣 · 重构 R02.blend",
+      "sha": "5202e311b4649c3f2fcc4483610bf18eea4e2923a568b4dd19a4378f28405ed5",
+      "deps": {
+        "001.blend": "99ce1b828d4760285bf39512e6f192e7405f433e1e7f25288cc5fa0aad4c7d49",
+        "104.blend": "fefdb5cec4ca54f3778e0542f081b8d49900bb0341ac7812a534a065169a5cc2"
+      },
+      "sourceOriginal": "历史资料/013 · 百兵閣.blend",
+      "shaOriginal": "dcff6242332c4c62a40717dae5f5e4d40ce35db83913269daf1c1d2638db6e7a",
+      "shaR01": "5e971970addd79a75f47da8d142f41436817d699e737ebe6d9ff3d241a8a72b8",
+      "design": "两层巡廊加交叉护栏，山墙横枋、青黛门额与兵器架收口",
+      "baselineFaces": 11420919,
+      "audit": {
+        "code": "013",
+        "title": "百兵閣",
+        "design": "逐层收分，三层三檐，双排兵架与临外巡廊。两层巡廊加交叉护栏，山墙横枋、青黛门额与兵器架收口",
+        "objects": 8682,
+        "meshes": 1320,
+        "faces": 11445073,
+        "bounds": [
+          -5.7069,
+          -6.695,
+          0.0,
+          5.7069,
+          6.4776,
+          17.9596
+        ],
+        "size": [
+          11.4138,
+          13.1726,
+          17.9596
+        ],
+        "posts": 36,
+        "bearing_posts": 30,
+        "eaves": 3,
+        "beam_z": [
+          4.13,
+          9.2319,
+          14.153
+        ],
+        "max_joint_mm": 0.002,
+        "max_offset_mm": 0.016,
+        "stairs": [
+          5
+        ],
+        "rise_mm": [
+          162.0,
+          162.0
+        ],
+        "plaque": "百兵閣",
+        "roles": {
+          "其他": 1136,
+          "铺地": 60,
+          "踏步": 14,
+          "垂带石": 2,
+          "屋盖": 1617,
+          "瓦作": 12,
+          "铺作": 4921,
+          "柱头枋": 92,
+          "拱眼壁": 30,
+          "方础": 36,
+          "覆盆": 36,
+          "柱身": 36,
+          "门槛": 3,
+          "格扇": 18,
+          "门环": 6,
+          "匾作": 6,
+          "题字": 3,
+          "廊灯": 18,
+          "兵架": 28,
+          "木梯": 54,
+          "石细作": 44,
+          "细木作": 456,
+          "曲木": 28,
+          "铸作": 26
+        },
+        "stock": [
+          "001.blend",
+          "104.blend"
+        ],
+        "linked_meshes": 1286,
+        "leaf_height_m": 2.253,
+        "leaf_min_width_m": 0.344,
+        "open_angles": [],
+        "geometrySlots": "578082aa479fcdaf8c22236acc7ba6b4780128836fa522c279019ef7f752ffbb",
+        "overrides": 1911
+      },
+      "pairs": {
+        "整栋": {
+          "config": {
+            "pos": [
+              17.59738540649414,
+              -33.042545318603516,
+              16.437641143798828
+            ],
+            "rot": [
+              1.343903660774231,
+              -7.937986623574034e-08,
+              0.5061455965042114
+            ],
+            "lens": 55.0,
+            "w": 1320,
+            "h": 1320,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/013_整栋_原件.png",
+              "sha": "cd1287ada45f6fcb97e6a8fd2e9bb61b9e289ac5d6a5f1ec32e4a41b0f42a405",
+              "device": "GPU",
+              "offset": [
+                20.801794052124023,
+                96.33638763427734,
+                0.0
+              ],
+              "frame": 0.920000145935885,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/013_整栋_R01.png",
+              "sha": "603ce452b82544e38f1055d6afb2d142333253258902ab63cef3e8e7d1b25855",
+              "device": "CPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.8441100086875084,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/013_整栋_R02.png",
+              "sha": "e121afb746a2b5e2c67f97db6ef82ff3edafdb75d2df91d6ed283401dc9863f1",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.8441100086875084,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/013_整栋.png",
+          "sha": "27f0a0b291654fdba6e21e4915657d5764c218accf96e2a309c81d42c5ab4a78"
+        },
+        "近景": {
+          "config": {
+            "pos": [
+              4.29035758972168,
+              -21.27768325805664,
+              4.009884834289551
+            ],
+            "rot": [
+              1.6406093835830688,
+              -5.9786531281247335e-09,
+              0.24434611201286316
+            ],
+            "lens": 64,
+            "w": 1536,
+            "h": 1024,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/013_近景_原件.png",
+              "sha": "3d1d5743f8e090c7a023f896a4ffef6b3127bfc16e8cb5abc009a700d0d22d95",
+              "device": "GPU",
+              "offset": [
+                20.801794052124023,
+                96.33638763427734,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/013_近景_R01.png",
+              "sha": "104776d33bc83269d2471af013c0de74e2a485fbd240d7fe48194de495fdcb0b",
+              "device": "CPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/013_近景_R02.png",
+              "sha": "3f03aa1b5b1394506eaf2261b26c0abd463e699ee64f81b5ad79a965e5ce4ec7",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/013_近景.png",
+          "sha": "972b58a22bbcaa50cd5fc2b10131d7d4400446eb715ec3f1797b65dba5b63b2c"
+        }
+      }
+    },
+    {
+      "code": "014",
+      "name": "东崖栖霞阁",
+      "file": "014 东崖栖霞阁 · 重构 R02.blend",
+      "sha": "40fa0215623de55f246017861e9598f51d9b03aa5452c4f98cc98ef323848289",
+      "deps": {
+        "001.blend": "99ce1b828d4760285bf39512e6f192e7405f433e1e7f25288cc5fa0aad4c7d49",
+        "104.blend": "fefdb5cec4ca54f3778e0542f081b8d49900bb0341ac7812a534a065169a5cc2"
+      },
+      "sourceOriginal": "历史资料/014 · 东崖 · 栖霞阁.blend",
+      "shaOriginal": "8e6beaadcc0f9687fca52155bdab7fdaf5856cbba5f4defa02e1c694a277d0e5",
+      "shaR01": "e3ed865a1e62586916f62a7b9d639eb97777e47c41bd4f8cfae9bb6d26870afd",
+      "design": "上层通长出挑观景廊、侧面回栏，下层两级踏道扶手与望柱",
+      "baselineFaces": 8154197,
+      "audit": {
+        "code": "014",
+        "title": "东崖栖霞阁",
+        "design": "两层复檐，下层五间，上层退进眺廊，前沿通栏。上层通长出挑观景廊、侧面回栏，下层两级踏道扶手与望柱",
+        "objects": 6798,
+        "meshes": 1454,
+        "faces": 8173019,
+        "bounds": [
+          -8.657,
+          -8.12,
+          -0.0,
+          8.657,
+          5.5396,
+          15.7304
+        ],
+        "size": [
+          17.314,
+          13.6596,
+          15.7304
+        ],
+        "posts": 34,
+        "bearing_posts": 28,
+        "eaves": 2,
+        "beam_z": [
+          5.36,
+          10.8248
+        ],
+        "max_joint_mm": 0.004,
+        "max_offset_mm": 0.017,
+        "stairs": [
+          9
+        ],
+        "rise_mm": [
+          157.77,
+          157.78
+        ],
+        "plaque": "棲霞閣",
+        "roles": {
+          "其他": 1146,
+          "铺地": 100,
+          "踏步": 36,
+          "屋盖": 1125,
+          "瓦作": 8,
+          "铺作": 3695,
+          "柱头枋": 66,
+          "拱眼壁": 28,
+          "方础": 34,
+          "覆盆": 34,
+          "柱身": 34,
+          "门槛": 2,
+          "格扇": 12,
+          "门环": 4,
+          "匾作": 4,
+          "题字": 3,
+          "廊灯": 18,
+          "木梯": 30,
+          "石细作": 86,
+          "细木作": 298,
+          "曲木": 22,
+          "铸作": 13
+        },
+        "stock": [
+          "001.blend",
+          "104.blend"
+        ],
+        "linked_meshes": 1440,
+        "leaf_height_m": 2.447,
+        "leaf_min_width_m": 0.527,
+        "open_angles": [
+          -68,
+          68
+        ],
+        "geometrySlots": "91782c2cb9e66beb17d0b6bed25aa63ec2d36b3554b5aa9b76ac5215547dbfb4",
+        "overrides": 597
+      },
+      "pairs": {
+        "整栋": {
+          "config": {
+            "pos": [
+              17.253816604614258,
+              -31.416120529174805,
+              14.445097923278809
+            ],
+            "rot": [
+              1.343903660774231,
+              -7.937986623574034e-08,
+              0.5061455965042114
+            ],
+            "lens": 55.0,
+            "w": 1320,
+            "h": 1320,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/014_整栋_原件.png",
+              "sha": "1e830469b1f44df634697be3e0efc86230157a9af5f7c01924ec591626a8ce19",
+              "device": "GPU",
+              "offset": [
+                0.8235949873924255,
+                86.0551528930664,
+                0.0
+              ],
+              "frame": 0.9199998332754437,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/014_整栋_R01.png",
+              "sha": "b9a45c11fe8570dc672a3bcd98c95d7bcd4ef341a0b5a335c3f25fbcf3acff7e",
+              "device": "CPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.8525111606233735,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/014_整栋_R02.png",
+              "sha": "9a6c4afb496e591327d1f0f1854af6331824c855b9c9f3c8147a8129410ce690",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.8525111606233735,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/014_整栋.png",
+          "sha": "cfae43205759a7529e0d5813a115f818c56e43d2efd8e0dd76b472588804b7b4"
+        },
+        "近景": {
+          "config": {
+            "pos": [
+              -4.952164173126221,
+              -27.368099212646484,
+              7.415755271911621
+            ],
+            "rot": [
+              1.5533431768417358,
+              8.846761545555637e-09,
+              -0.20943953096866608
+            ],
+            "lens": 64,
+            "w": 1536,
+            "h": 1024,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/014_近景_原件.png",
+              "sha": "95206c6be8046b036b8c231e5fbcd014a9741209ea24da307919b0d9be245a7e",
+              "device": "GPU",
+              "offset": [
+                0.8235949873924255,
+                86.0551528930664,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/014_近景_R01.png",
+              "sha": "debd973f4c4b56813c7655589d233b6f959e52117dd0c6a2288554cffb57e634",
+              "device": "CPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/014_近景_R02.png",
+              "sha": "fd785b0d11d3a2b0a78d7cb474ecc192d97412f555fdf37f2a720572bda5e58f",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/014_近景.png",
+          "sha": "09e6dfbfd70f780e3e371ce1f8c651d9f5d033ad191bafe0f0f81f67cbf17de1"
+        }
+      }
+    },
+    {
+      "code": "015",
+      "name": "镇山剑塔",
+      "file": "015 镇山剑塔 · 重构 R02.blend",
+      "sha": "632fb0181e52675a9b48fb0dd1779498994a0edef0f24933aa719c6d02c82fb9",
+      "deps": {
+        "001.blend": "99ce1b828d4760285bf39512e6f192e7405f433e1e7f25288cc5fa0aad4c7d49",
+        "104.blend": "fefdb5cec4ca54f3778e0542f081b8d49900bb0341ac7812a534a065169a5cc2"
+      },
+      "sourceOriginal": "历史资料/015 · 镇山剑塔.blend",
+      "shaOriginal": "0157ad61777622d88555809538f2cbb9727ddc721ce77bc87baaa719b5307d8f",
+      "shaR01": "648a31c536e8f4009bb4b7f65944813030c69121aabf5a33d6d1c52c98958255",
+      "design": "朱栏菱心抱璧与青黛线脚，台缘方胜石栏，廊柱披肩与斜挑翼角。",
+      "baselineFaces": 14007478,
+      "audit": {
+        "code": "015",
+        "title": "镇山剑塔",
+        "design": "七层八角重檐，赭壁、剑首相轮、菱花阑槛和交替壶门，原镇山剑塔题额。朱栏菱心抱璧与青黛线脚，台缘方胜石栏，廊柱披肩与斜挑翼角。",
+        "objects": 8741,
+        "meshes": 683,
+        "faces": 14048062,
+        "bounds": [
+          -11.4427,
+          -14.2683,
+          0.0,
+          11.4427,
+          14.2683,
+          61.4272
+        ],
+        "size": [
+          22.8854,
+          28.5366,
+          61.4272
+        ],
+        "posts": 56,
+        "roles": {
+          "V14原构件": 2375,
+          "V14铺作": 5168,
+          "内梯": 1,
+          "原题匾": 10,
+          "塔刹": 1,
+          "塔坊深化 · 台明": 8,
+          "塔坊深化 · 塔身": 56,
+          "塔坊深化 · 平座": 48,
+          "塔坊深化 · 廊柱": 56,
+          "塔坊深化 · 翼角": 56,
+          "壶门": 28,
+          "实作": 320,
+          "屋面": 56,
+          "移装": 530,
+          "窗龛": 28
+        },
+        "stock": [
+          "001.blend",
+          "104.blend"
+        ],
+        "linked_meshes": 46,
+        "eaves": 7,
+        "faces_per_storey": 8,
+        "openings": 28,
+        "niches": 28,
+        "roof_min_z": [
+          6.967,
+          15.285,
+          22.982,
+          29.764,
+          35.952,
+          41.707,
+          46.993
+        ],
+        "plaque": "鎮山劍塔",
+        "plaque_x": [
+          0.891,
+          0.326,
+          -0.249,
+          -0.863
+        ],
+        "max_joint_mm": 0.0,
+        "max_offset_mm": 0.01,
+        "geometrySlots": "10f855bc2eb39afb1b9280ed044353b8b3cd0c6051fc41d4fbe30be1af59e080",
+        "overrides": 112
+      },
+      "pairs": {
+        "整栋": {
+          "config": {
+            "pos": [
+              20.16842269897461,
+              -62.808807373046875,
+              40.285179138183594
+            ],
+            "rot": [
+              1.4137166738510132,
+              1.1379523101595623e-08,
+              0.33161258697509766
+            ],
+            "lens": 44.0,
+            "w": 1125,
+            "h": 1688,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/015_整栋_原件.png",
+              "sha": "c6a57af13b45a331862274bf5813cb5ca66d5cb12aeeaba6a1ceac0e9a6d083f",
+              "device": "GPU",
+              "offset": [
+                156.83999633789062,
+                11.410030364990234,
+                0.0
+              ],
+              "frame": 0.9001913346197824,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/015_整栋_R01.png",
+              "sha": "2fc814b0eed67f54a89851368d516fe649738ebef230f92f30c5f8ee6918d52e",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.9001912747646493,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/015_整栋_R02.png",
+              "sha": "f2968e1c203c5d71aa4cb974552582ca5e369b1bdc6485c4ec52c351cdab200c",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.9001912747646493,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/015_整栋.png",
+          "sha": "e18566bacd9aa9b6e37aac4a895b187dc5abf5d09be37e81fec1384f636d2ec5"
+        },
+        "近景": {
+          "config": {
+            "pos": [
+              9.833398818969727,
+              -36.508262634277344,
+              6.385259628295898
+            ],
+            "rot": [
+              1.6057029962539673,
+              2.3562146012068297e-08,
+              0.3316125273704529
+            ],
+            "lens": 64,
+            "w": 1536,
+            "h": 1024,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/015_近景_原件.png",
+              "sha": "8c5117693ac71cc3e23667eda071df263a2c6b7acec13979691a129cd8453601",
+              "device": "GPU",
+              "offset": [
+                156.83999633789062,
+                11.410030364990234,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/015_近景_R01.png",
+              "sha": "76d71201acb20ee384a9e6cde6ee34b6ea0478df163583e94900659d8072c032",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/015_近景_R02.png",
+              "sha": "2c45c12bca5e82db8c70961bdf1378aea54c10ce8fb5b372c6dbdabe1ff4aee5",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/015_近景.png",
+          "sha": "ea0575fa8594676070705814d47d7733bd53f4519db205a1b7476bb20bf0b259"
+        }
+      }
+    },
+    {
+      "code": "016",
+      "name": "凌云塔",
+      "file": "016 凌云塔 · 重构 R02.blend",
+      "sha": "470cf2d1e7beb3ed5f036758a68cfb15abe187a3e1765546fec330fb145c2cce",
+      "deps": {
+        "001.blend": "99ce1b828d4760285bf39512e6f192e7405f433e1e7f25288cc5fa0aad4c7d49",
+        "104.blend": "fefdb5cec4ca54f3778e0542f081b8d49900bb0341ac7812a534a065169a5cc2"
+      },
+      "sourceOriginal": "历史资料/016 · 西峰 · 凌云塔.blend",
+      "shaOriginal": "1a601c003fbc52f396fa469518db42b803e815b86dd5813a2043f320505e753e",
+      "shaR01": "7872d63f57b4a95cf679f6c0561d1b0b02aead33ab6e8dc5a9605eadc50deca2",
+      "design": "四间轻栏圆光配细棂，台缘圆心勾栏，塔面窗龛嵌月轮。",
+      "baselineFaces": 14061420,
+      "audit": {
+        "code": "016",
+        "title": "凌云塔",
+        "design": "七层八角攒尖，灰白粉壁、长身宝珠、直棂平座与高起翘，原凌云塔题额。四间轻栏圆光配细棂，台缘圆心勾栏，塔面窗龛嵌月轮。",
+        "objects": 8673,
+        "meshes": 537,
+        "faces": 14115060,
+        "bounds": [
+          -9.2766,
+          -11.4887,
+          0.0,
+          9.2766,
+          11.4887,
+          49.808
+        ],
+        "size": [
+          18.5532,
+          22.9774,
+          49.808
+        ],
+        "posts": 56,
+        "roles": {
+          "V14原构件": 2455,
+          "V14铺作": 5168,
+          "内梯": 1,
+          "原题匾": 9,
+          "塔刹": 1,
+          "塔坊深化 · 台明": 8,
+          "塔坊深化 · 塔身": 56,
+          "塔坊深化 · 平座": 48,
+          "塔坊深化 · 廊柱": 56,
+          "塔坊深化 · 翼角": 56,
+          "壶门": 28,
+          "实作": 320,
+          "屋面": 56,
+          "移装": 383,
+          "窗龛": 28
+        },
+        "stock": [
+          "001.blend",
+          "104.blend"
+        ],
+        "linked_meshes": 46,
+        "eaves": 7,
+        "faces_per_storey": 8,
+        "openings": 28,
+        "niches": 28,
+        "roof_min_z": [
+          5.656,
+          12.399,
+          18.639,
+          24.136,
+          29.152,
+          33.823,
+          38.105
+        ],
+        "plaque": "凌雲塔",
+        "plaque_x": [
+          0.465,
+          -0.038,
+          -0.503
+        ],
+        "max_joint_mm": 0.0,
+        "max_offset_mm": 0.01,
+        "geometrySlots": "05e85f9d717d3148935dec225545f21c6e02a55fe31cb60c94dff822c31f036d",
+        "overrides": 112
+      },
+      "pairs": {
+        "整栋": {
+          "config": {
+            "pos": [
+              -21.074954986572266,
+              -49.66424560546875,
+              32.61650848388672
+            ],
+            "rot": [
+              1.4137169122695923,
+              4.001683251431132e-08,
+              -0.41887903213500977
+            ],
+            "lens": 44.0,
+            "w": 1125,
+            "h": 1688,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/016_整栋_原件.png",
+              "sha": "2bb7a9995eb4098298048598550e3cb8dc284227e1a1367b7b5d765ef4a9138c",
+              "device": "GPU",
+              "offset": [
+                128.72952270507812,
+                -2.7907700538635254,
+                0.0
+              ],
+              "frame": 0.898894312242312,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/016_整栋_R01.png",
+              "sha": "a9c9103e8f8a1ce4b2f426ed3231d6bdb28dc8f417dcdc5b69da3d31d1284ff0",
+              "device": "CPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.8988942385034714,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/016_整栋_R02.png",
+              "sha": "a69231d935594be39acfd325e31661092373e5d3b3cbae9be8b0dd3cb9b672a2",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.8988942385034714,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/016_整栋.png",
+          "sha": "ac38a0315300d8d668851a4a2d3229a6d666d22ec6e0c7cfa12628766622e929"
+        },
+        "近景": {
+          "config": {
+            "pos": [
+              -8.149724006652832,
+              -30.518518447875977,
+              5.688112258911133
+            ],
+            "rot": [
+              1.6231560707092285,
+              -6.857668211068813e-08,
+              -0.3316124975681305
+            ],
+            "lens": 64,
+            "w": 1536,
+            "h": 1024,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/016_近景_原件.png",
+              "sha": "2c1fa981c68fabe97c51e5644650afb01cd1eab81cd204e811b824dc730b9755",
+              "device": "GPU",
+              "offset": [
+                128.72952270507812,
+                -2.7907700538635254,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/016_近景_R01.png",
+              "sha": "ed1742e7f9c0a73293a7e867a6ceae4e9c7128d539c6cfcddedd57ef5a37048e",
+              "device": "CPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/016_近景_R02.png",
+              "sha": "2c9908c4699e8ff5c5aa8529120a30c1440c330447032a0e91fdc18b763f1cc5",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/016_近景.png",
+          "sha": "aef042b71b0be9e59abb0cc9bb1423584e5481ba7aa6f452a9542a4e1b44a57f"
+        }
+      }
+    },
+    {
+      "code": "017",
+      "name": "天剑宗全石雕牌坊",
+      "file": "017 天剑宗全石雕牌坊 · 重构 R02.blend",
+      "sha": "ad6a2ed26f1310292260c9fc162a24dd6d056597ba70cdfc505f20e1f0a6ef35",
+      "deps": {},
+      "sourceOriginal": "历史资料/天剑宗_017全石雕牌坊.blend",
+      "shaOriginal": "b8dd3b7e5aeacf693463fbf5ae07448d934a85dc89486ef0fd13a8029ec1a124",
+      "shaR01": "8f823ff294cfe4f2f2b49ba72cc4c65d247e99486b2946204ff122ae6ca52d67",
+      "design": "五楼全石坊，悬空过阶补连璧透雕，柱枋托腮和台翼回栏。",
+      "baselineFaces": 3170955,
+      "audit": {
+        "code": "017",
+        "title": "天剑宗全石雕牌坊",
+        "design": "四柱三间五楼全石雕，重开柱枋、透雕云璧及踏道，依实测安装原五楼石檐、题联与抱鼓。五楼全石坊，悬空过阶补连璧透雕，柱枋托腮和台翼回栏。",
+        "objects": 793,
+        "meshes": 651,
+        "faces": 3182563,
+        "bounds": [
+          -16.08,
+          -5.22,
+          0.0,
+          16.08,
+          4.36,
+          23.4561
+        ],
+        "size": [
+          32.16,
+          9.58,
+          23.4561
+        ],
+        "posts": 4,
+        "roles": {
+          "原石 · 卷云石雀替": 12,
+          "原石 · 原抱鼓双面鼓心": 2,
+          "原石 · 夹柱座石": 12,
+          "原石 · 字地": 1,
+          "原石 · 守狮": 2,
+          "原石 · 守狮石座": 2,
+          "原石 · 抱鼓与边柱狮": 1,
+          "原石 · 枋端挑耳": 14,
+          "原石 · 柱联石刻": 2,
+          "原石 · 榜石": 1,
+          "原石 · 榜石线脚": 4,
+          "原石 · 石檐斗栱": 536,
+          "原石 · 石额字": 3,
+          "原石 · 联板": 1,
+          "原石 · 踏道分带": 1,
+          "原石 · 过阶短石柱": 4,
+          "原石 · 雕花石额面": 5,
+          "原石 · 须弥台基": 2,
+          "原石 · 额匾龛口": 1,
+          "塔坊深化 · 石坊": 10,
+          "实作": 1,
+          "石作 · 中央上额": 1,
+          "石作 · 次间压枋石": 2,
+          "石作 · 正身石柱": 4,
+          "石作 · 石蜀柱与贴柱": 6,
+          "石作 · 通长承檐石帽": 4,
+          "石作 · 通间石额枋": 5,
+          "石作 · 铺地": 154
+        },
+        "stock": [],
+        "linked_meshes": 0,
+        "eaves": 5,
+        "passages": 3,
+        "axes": [
+          -12.316,
+          -5.9,
+          5.9,
+          12.316
+        ],
+        "plaque": "天劍宗",
+        "plaque_x": [
+          1.607,
+          -0.185,
+          -1.692
+        ],
+        "geometrySlots": "b3458f5284477394ece2ae067297507bfd05ea92f2a408172dea0d269c2be563",
+        "overrides": 691
+      },
+      "pairs": {
+        "整栋": {
+          "config": {
+            "pos": [
+              34.43547439575195,
+              -60.874183654785156,
+              25.786319732666016
+            ],
+            "rot": [
+              1.343903660774231,
+              -7.937986623574034e-08,
+              0.5061455965042114
+            ],
+            "lens": 55.0,
+            "w": 1500,
+            "h": 1000,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/017_整栋_原件.png",
+              "sha": "fdf0f93c0f4f88592691cd0e70380cdf5a05d2ee42c70ce33b7349e0b4154128",
+              "device": "GPU",
+              "offset": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.9014668071530074,
+              "texture_limit": "2048",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/017_整栋_R01.png",
+              "sha": "55e9adbf12412417edfa3e9a1bf2ab41342efb9339317f11b4932332d636ef4f",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.9014668071530074,
+              "texture_limit": "2048",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/017_整栋_R02.png",
+              "sha": "a8de76aee6125412d087546c01c173fed52ede7f45d2ad323214c006266f71ab",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.9014668071530074,
+              "texture_limit": "2048",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/017_整栋.png",
+          "sha": "0573eddc84f3d4ebf907fb0c3d76370b3b0529f63d8b11410ad81490d9775969"
+        },
+        "近景": {
+          "config": {
+            "pos": [
+              11.496753692626953,
+              -25.15039825439453,
+              13.057426452636719
+            ],
+            "rot": [
+              1.6406093835830688,
+              7.699568982388882e-09,
+              0.36651912331581116
+            ],
+            "lens": 64,
+            "w": 1536,
+            "h": 1024,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/017_近景_原件.png",
+              "sha": "8b7f261cecbbb531b164ab8f547a870ecafb4328d8c2b064d6438504e57ffe55",
+              "device": "GPU",
+              "offset": [
+                -0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "2048",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/017_近景_R01.png",
+              "sha": "a573831e66adbeb9210c917245799930fa0c4e3ec9c52f6f95281e2b23249690",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "2048",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/017_近景_R02.png",
+              "sha": "ec2a93588a3c5d217a01834904340eb4864810a68c2a84a8c465cd8245169993",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "2048",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/017_近景.png",
+          "sha": "15e109326b9b4e3ab0903c711e6fad36b4876f970bb18341d45a61b925012254"
+        }
+      }
+    },
+    {
+      "code": "018",
+      "name": "山门朱木坊",
+      "file": "018 山门朱木坊 · 重构 R02.blend",
+      "sha": "902fcd44332df4ffae6370317dcac09ea4bc70480f9267fab3355dc1cf091f11",
+      "deps": {
+        "001.blend": "99ce1b828d4760285bf39512e6f192e7405f433e1e7f25288cc5fa0aad4c7d49",
+        "104.blend": "fefdb5cec4ca54f3778e0542f081b8d49900bb0341ac7812a534a065169a5cc2"
+      },
+      "sourceOriginal": "历史资料/018 · 朱木牌坊.blend",
+      "shaOriginal": "b483fdabe98106f53d1795f857b0c04dcb303e201922364af65e160a5769aeab",
+      "shaR01": "2b4606b7db3690b33a09f2363947ab8405d3db2959111ebf0f035a8348685aa6",
+      "design": "前后戗杆补铜靴与穿销，额底补双层挂落、垂莲与支承。",
+      "baselineFaces": 2110925,
+      "audit": {
+        "code": "018",
+        "title": "山门朱木坊",
+        "design": "四柱三间高低三楼，朱木戗杆、格心、八角绢灯、原山门题额和曲面分垄瓦。前后戗杆补铜靴与穿销，额底补双层挂落、垂莲与支承。",
+        "objects": 1193,
+        "meshes": 87,
+        "faces": 2119613,
+        "bounds": [
+          -8.0715,
+          -2.0884,
+          0.0,
+          8.0715,
+          2.0884,
+          10.92
+        ],
+        "size": [
+          16.1429,
+          4.1769,
+          10.92
+        ],
+        "posts": 4,
+        "roles": {
+          "V14原构件": 566,
+          "V14铺作": 570,
+          "原题匾": 8,
+          "塔坊深化 · 木坊": 4,
+          "实作": 32,
+          "屋面": 12,
+          "移装": 1
+        },
+        "stock": [
+          "001.blend",
+          "104.blend"
+        ],
+        "linked_meshes": 48,
+        "eaves": 3,
+        "passages": 3,
+        "axes": [
+          -7.15,
+          -3.4,
+          3.4,
+          7.15
+        ],
+        "plaque": "山門",
+        "plaque_x": [
+          0.542,
+          -0.511
+        ],
+        "max_joint_mm": 0.0,
+        "max_offset_mm": 0.01,
+        "geometrySlots": "33269742bc56fcb1699c33a1f140341ff3440478fe39f02230ff71a69a2bf048",
+        "overrides": 24
+      },
+      "pairs": {
+        "整栋": {
+          "config": {
+            "pos": [
+              -16.389631271362305,
+              -28.26129150390625,
+              12.076859474182129
+            ],
+            "rot": [
+              1.343903660774231,
+              7.937986623574034e-08,
+              -0.5061455965042114
+            ],
+            "lens": 55.0,
+            "w": 1500,
+            "h": 1000,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/018_整栋_原件.png",
+              "sha": "7275963ab3449b4649907c5ebb65acd86af165c75e9cea06b6a9bf7bc19e3e8d",
+              "device": "GPU",
+              "offset": [
+                26.36301040649414,
+                187.75167846679688,
+                0.0
+              ],
+              "frame": 0.9141462436334105,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/018_整栋_R01.png",
+              "sha": "c34f011fc95f1a1dd8b5e0d5fbd078bde6c6346a78ed2c81ae8e37cc6210a8c2",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.8965849342173092,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/018_整栋_R02.png",
+              "sha": "19390fa06bb3f78b15ac4a908fa416b4c5f4ab5b28d97c22f95b82ebe5c3ed7e",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.8965849342173092,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/018_整栋.png",
+          "sha": "ec1686e778d7b99fc61ce6908c1796d48076f8d69e28c5fcde08ee15c504aeba"
+        },
+        "近景": {
+          "config": {
+            "pos": [
+              -7.405551910400391,
+              -17.609880447387695,
+              5.302366256713867
+            ],
+            "rot": [
+              1.623155951499939,
+              -3.317394003943264e-08,
+              -0.31415924429893494
+            ],
+            "lens": 64,
+            "w": 1536,
+            "h": 1024,
+            "world": 0.69,
+            "sun": 2.2,
+            "dir": [
+              0.62,
+              0.73,
+              -1
+            ],
+            "seed": 104,
+            "exposure": 0,
+            "display": "AgX",
+            "look": "None",
+            "samples": 14,
+            "items": "m",
+            "sensor": 36
+          },
+          "versions": {
+            "原件": {
+              "pic": "校样/018_近景_原件.png",
+              "sha": "c9e2d10101b7f1b1c6783f94b3cfee9d8e5c8ce7f755f1b488eeec3a841b41ef",
+              "device": "GPU",
+              "offset": [
+                26.36301040649414,
+                187.75167846679688,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R01": {
+              "pic": "校样/018_近景_R01.png",
+              "sha": "067653bf5ddee15c7acad3869c438a151adc44bfd9267737543ba59e3d5d7800",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            },
+            "R02": {
+              "pic": "校样/018_近景_R02.png",
+              "sha": "3a4ba1ccd80a7a76c4ceb09796d1a3eef1a3c3432e13d959e7bcd78237d6b6a0",
+              "device": "GPU",
+              "offset": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "frame": 0.0,
+              "texture_limit": "1024",
+              "magentaCandidates": 0
+            }
+          },
+          "pair": "对照/018_近景.png",
+          "sha": "bc4f89e09de4e0ede080f307cadd951e9f4828d4dbdd79d092afa034327245c0"
+        }
+      }
+    }
+  ],
+  "sheets": {
+    "01_书斋与堂殿.png": "6ad3208524368d6e824a9fc166bb1a74b5d73bfb859f29c532204dd0168da795",
+    "02_庭院与楼阁.png": "205dfccb7a9a3539e0411f05eb2e1057e6cc0e18f365305a59a7a6b6d5e87092",
+    "03_双塔与牌坊.png": "7ec314e3fcd03721964a83966b00c8f46643f3522ac1b0f8fabcb3eeb19a18e2"
+  },
+  "faces": 83519550,
+  "baseFaces": 83286190,
+  "maxJointMm": 0.004,
+  "maxOffsetMm": 0.02
+}

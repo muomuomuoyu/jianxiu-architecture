@@ -1,0 +1,64 @@
+{
+  "code": "018",
+  "title": "山门朱木坊",
+  "design": "四柱三间高低三楼，朱木戗杆、格心、八角绢灯、原山门题额和曲面分垄瓦。",
+  "file": "018 山门朱木坊 · 重构 R01.blend",
+  "sha": "2b4606b7db3690b33a09f2363947ab8405d3db2959111ebf0f035a8348685aa6",
+  "audit": {
+    "code": "018",
+    "title": "山门朱木坊",
+    "design": "四柱三间高低三楼，朱木戗杆、格心、八角绢灯、原山门题额和曲面分垄瓦。",
+    "objects": 1189,
+    "meshes": 83,
+    "faces": 2110925,
+    "bounds": [
+      -8.0715,
+      -2.0884,
+      0.0,
+      8.0715,
+      2.0884,
+      10.92
+    ],
+    "size": [
+      16.1429,
+      4.1769,
+      10.92
+    ],
+    "posts": 4,
+    "roles": {
+      "V14原构件": 566,
+      "V14铺作": 570,
+      "原题匾": 8,
+      "实作": 32,
+      "屋面": 12,
+      "移装": 1
+    },
+    "stock": [
+      "001.blend",
+      "104.blend"
+    ],
+    "linked_meshes": 48,
+    "eaves": 3,
+    "passages": 3,
+    "axes": [
+      -7.15,
+      -3.4,
+      3.4,
+      7.15
+    ],
+    "plaque": "山門",
+    "plaque_x": [
+      0.542,
+      -0.511
+    ],
+    "max_joint_mm": 0.0,
+    "max_offset_mm": 0.01
+  },
+  "builder": "b681efbc7446316c42ff0bb32351ff6f15cfcc42ff5834cee756675257033ed5",
+  "deps": {
+    "001.blend": "99ce1b828d4760285bf39512e6f192e7405f433e1e7f25288cc5fa0aad4c7d49",
+    "104.blend": "fefdb5cec4ca54f3778e0542f081b8d49900bb0341ac7812a534a065169a5cc2"
+  },
+  "reopened": true,
+  "measured_by": "b681efbc7446316c42ff0bb32351ff6f15cfcc42ff5834cee756675257033ed5"
+}

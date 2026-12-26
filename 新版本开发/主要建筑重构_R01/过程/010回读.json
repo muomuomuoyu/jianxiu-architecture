@@ -1,0 +1,79 @@
+{
+  "code": "010",
+  "title": "落霞院",
+  "design": "西偏阶转入观霞廊，两翼设美人靠与挂落",
+  "file": "010 落霞院 · 重构 R01.blend",
+  "sha": "97b26aab38b559916ee6d4b0600622e2a95c9dd2c681e8ad5441158b073edc01",
+  "audit": {
+    "code": "010",
+    "title": "落霞院",
+    "design": "西偏阶转入观霞廊，两翼设美人靠与挂落",
+    "objects": 2538,
+    "meshes": 724,
+    "faces": 3496031,
+    "bounds": [
+      -8.992,
+      -6.222,
+      -0.0,
+      7.9001,
+      5.5507,
+      8.5324
+    ],
+    "size": [
+      16.8921,
+      11.7727,
+      8.5324
+    ],
+    "posts": 12,
+    "bearing_posts": 10,
+    "eaves": 1,
+    "beam_z": [
+      4.24
+    ],
+    "max_joint_mm": 0.0,
+    "max_offset_mm": 0.016,
+    "stairs": [
+      5,
+      5
+    ],
+    "rise_mm": [
+      168.0,
+      168.0
+    ],
+    "plaque": "落霞院",
+    "roles": {
+      "其他": 444,
+      "铺地": 81,
+      "踏步": 24,
+      "屋盖": 537,
+      "瓦作": 4,
+      "铺作": 1333,
+      "柱头枋": 24,
+      "拱眼壁": 10,
+      "方础": 12,
+      "覆盆": 12,
+      "柱身": 12,
+      "门槛": 2,
+      "格扇": 12,
+      "门环": 4,
+      "匾作": 6,
+      "题字": 3,
+      "廊灯": 18
+    },
+    "stock": [
+      "001.blend",
+      "104.blend"
+    ],
+    "linked_meshes": 715,
+    "leaf_height_m": 2.422,
+    "leaf_min_width_m": 0.271,
+    "open_angles": []
+  },
+  "builder": "bd190cf354871a6240eea8338a3649f052cd24fdf793dc9e80aeca7002b5963f",
+  "deps": {
+    "001.blend": "99ce1b828d4760285bf39512e6f192e7405f433e1e7f25288cc5fa0aad4c7d49",
+    "104.blend": "fefdb5cec4ca54f3778e0542f081b8d49900bb0341ac7812a534a065169a5cc2"
+  },
+  "reopened": true,
+  "measured_by": "ccc195b2fe99714a5dcab85350caf93802a157bd86bdaa7f06f27200f65c801b"
+}

@@ -1,0 +1,314 @@
+{
+  "source": "新版本开发/主要建筑重构_R02/017 天剑宗全石雕牌坊 · 重构 R02.blend",
+  "sha": "ad6a2ed26f1310292260c9fc162a24dd6d056597ba70cdfc505f20e1f0a6ef35",
+  "frame": 0.9014668071530074,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "config": {
+    "pos": [
+      34.43547439575195,
+      -60.874183654785156,
+      25.786319732666016
+    ],
+    "rot": [
+      1.343903660774231,
+      -7.937986623574034e-08,
+      0.5061455965042114
+    ],
+    "lens": 55.0,
+    "w": 1500,
+    "h": 1000,
+    "world": 0.69,
+    "sun": 2.2,
+    "dir": [
+      0.62,
+      0.73,
+      -1
+    ],
+    "seed": 104,
+    "exposure": 0,
+    "display": "AgX",
+    "look": "None",
+    "samples": 14,
+    "items": "m",
+    "sensor": 36
+  },
+  "device": "GPU",
+  "texture_limit": "2048",
+  "image": "a8de76aee6125412d087546c01c173fed52ede7f45d2ad323214c006266f71ab",
+  "sources": {
+    "AO.jpg": [
+      "459de6f4ffa2e0a48fe2d9044175f9560a42770dd52ee35a6d2c756890f7f4a7",
+      "Non-Color",
+      "STRAIGHT",
+      "459de6f4ffa2e0a48fe2d9044175f9560a42770dd52ee35a6d2c756890f7f4a7"
+    ],
+    "AO.jpg.001": [
+      "459de6f4ffa2e0a48fe2d9044175f9560a42770dd52ee35a6d2c756890f7f4a7",
+      "Non-Color",
+      "STRAIGHT",
+      "459de6f4ffa2e0a48fe2d9044175f9560a42770dd52ee35a6d2c756890f7f4a7"
+    ],
+    "AO.jpg.002": [
+      "459de6f4ffa2e0a48fe2d9044175f9560a42770dd52ee35a6d2c756890f7f4a7",
+      "Non-Color",
+      "STRAIGHT",
+      "459de6f4ffa2e0a48fe2d9044175f9560a42770dd52ee35a6d2c756890f7f4a7"
+    ],
+    "AO.jpg.003": [
+      "459de6f4ffa2e0a48fe2d9044175f9560a42770dd52ee35a6d2c756890f7f4a7",
+      "Non-Color",
+      "STRAIGHT",
+      "459de6f4ffa2e0a48fe2d9044175f9560a42770dd52ee35a6d2c756890f7f4a7"
+    ],
+    "AO.jpg.004": [
+      "459de6f4ffa2e0a48fe2d9044175f9560a42770dd52ee35a6d2c756890f7f4a7",
+      "Non-Color",
+      "STRAIGHT",
+      "459de6f4ffa2e0a48fe2d9044175f9560a42770dd52ee35a6d2c756890f7f4a7"
+    ],
+    "AO.jpg.005": [
+      "459de6f4ffa2e0a48fe2d9044175f9560a42770dd52ee35a6d2c756890f7f4a7",
+      "Non-Color",
+      "STRAIGHT",
+      "459de6f4ffa2e0a48fe2d9044175f9560a42770dd52ee35a6d2c756890f7f4a7"
+    ],
+    "AO.jpg.006": [
+      "77042524a320002c0a1eaedcfcdb02ef2797b1a66e42e263d9bae0a243bec58b",
+      "Non-Color",
+      "STRAIGHT",
+      "77042524a320002c0a1eaedcfcdb02ef2797b1a66e42e263d9bae0a243bec58b"
+    ],
+    "AO.jpg.007": [
+      "77042524a320002c0a1eaedcfcdb02ef2797b1a66e42e263d9bae0a243bec58b",
+      "Non-Color",
+      "STRAIGHT",
+      "77042524a320002c0a1eaedcfcdb02ef2797b1a66e42e263d9bae0a243bec58b"
+    ],
+    "AO.jpg.008": [
+      "1c3d07613987035a5f5187e6456dc6285d084a6da2f896cf33d10f1e28151b39",
+      "Non-Color",
+      "STRAIGHT",
+      "1c3d07613987035a5f5187e6456dc6285d084a6da2f896cf33d10f1e28151b39"
+    ],
+    "BaseColor.jpg": [
+      "54e23306189a22cc9805f8730658143acb756fb747aade6149834c329a61ba95",
+      "sRGB",
+      "STRAIGHT",
+      "54e23306189a22cc9805f8730658143acb756fb747aade6149834c329a61ba95"
+    ],
+    "BaseColor.jpg.001": [
+      "360a3628eac93186f86d5fdf024805d5d7f1e9ff6a452745093d7b459c84aba5",
+      "sRGB",
+      "STRAIGHT",
+      "360a3628eac93186f86d5fdf024805d5d7f1e9ff6a452745093d7b459c84aba5"
+    ],
+    "BaseColor.jpg.002": [
+      "1102f1fd11306308fbccc3bc0ae139912a0f890920db93978c6c97b61a4261b9",
+      "sRGB",
+      "STRAIGHT",
+      "1102f1fd11306308fbccc3bc0ae139912a0f890920db93978c6c97b61a4261b9"
+    ],
+    "BaseColor.jpg.003": [
+      "798cda6204a21dfcb3b020a11a3db054e83b1aae3b4c23734251de71cba73e31",
+      "sRGB",
+      "STRAIGHT",
+      "798cda6204a21dfcb3b020a11a3db054e83b1aae3b4c23734251de71cba73e31"
+    ],
+    "BaseColor.jpg.004": [
+      "555980cae49ffe84d2d6f3cc53c1cdccb36c35ba6aa9f165f79a5df246b8363c",
+      "sRGB",
+      "STRAIGHT",
+      "555980cae49ffe84d2d6f3cc53c1cdccb36c35ba6aa9f165f79a5df246b8363c"
+    ],
+    "BaseColor.jpg.005": [
+      "9733730876b0323ac0caa5188c2af2e113d5967c2b5424ed25a7bb8fe25abc1d",
+      "sRGB",
+      "STRAIGHT",
+      "9733730876b0323ac0caa5188c2af2e113d5967c2b5424ed25a7bb8fe25abc1d"
+    ],
+    "BaseColor.jpg.006": [
+      "43fad15f9dc380c1b486f8743ee520aff8314fe40d25779028a902e12c5f09a1",
+      "sRGB",
+      "STRAIGHT",
+      "43fad15f9dc380c1b486f8743ee520aff8314fe40d25779028a902e12c5f09a1"
+    ],
+    "BaseColor.jpg.007": [
+      "e35118120f0fdb23e8d81680991f4eb983cb7e7d853e0c6f3024ccec8209f09f",
+      "sRGB",
+      "STRAIGHT",
+      "e35118120f0fdb23e8d81680991f4eb983cb7e7d853e0c6f3024ccec8209f09f"
+    ],
+    "BaseColor.jpg.008": [
+      "ebd1e29c1535a1c0ac1f3f35827b5a8cc4cc03de4cfef77c73a55c3209ecf047",
+      "sRGB",
+      "STRAIGHT",
+      "ebd1e29c1535a1c0ac1f3f35827b5a8cc4cc03de4cfef77c73a55c3209ecf047"
+    ],
+    "Height.png": [
+      "5e368f53e291806a96a5998ee81c2ebff57873b3c64da443395ec2a4ca340c68",
+      "Non-Color",
+      "STRAIGHT",
+      "5e368f53e291806a96a5998ee81c2ebff57873b3c64da443395ec2a4ca340c68"
+    ],
+    "Height.png.001": [
+      "5e368f53e291806a96a5998ee81c2ebff57873b3c64da443395ec2a4ca340c68",
+      "Non-Color",
+      "STRAIGHT",
+      "5e368f53e291806a96a5998ee81c2ebff57873b3c64da443395ec2a4ca340c68"
+    ],
+    "Height.png.002": [
+      "5e368f53e291806a96a5998ee81c2ebff57873b3c64da443395ec2a4ca340c68",
+      "Non-Color",
+      "STRAIGHT",
+      "5e368f53e291806a96a5998ee81c2ebff57873b3c64da443395ec2a4ca340c68"
+    ],
+    "Height.png.003": [
+      "509c96ca5d6be5f0d94b3a8829d73f50fad1617b88513eab24fc3c7dc6df337f",
+      "Non-Color",
+      "STRAIGHT",
+      "509c96ca5d6be5f0d94b3a8829d73f50fad1617b88513eab24fc3c7dc6df337f"
+    ],
+    "Height.png.004": [
+      "509c96ca5d6be5f0d94b3a8829d73f50fad1617b88513eab24fc3c7dc6df337f",
+      "Non-Color",
+      "STRAIGHT",
+      "509c96ca5d6be5f0d94b3a8829d73f50fad1617b88513eab24fc3c7dc6df337f"
+    ],
+    "Height.png.005": [
+      "509c96ca5d6be5f0d94b3a8829d73f50fad1617b88513eab24fc3c7dc6df337f",
+      "Non-Color",
+      "STRAIGHT",
+      "509c96ca5d6be5f0d94b3a8829d73f50fad1617b88513eab24fc3c7dc6df337f"
+    ],
+    "Height.png.006": [
+      "862908c059477f3286256b41d336042f9a5f3bc4f8b89491f4308d657df90681",
+      "Non-Color",
+      "STRAIGHT",
+      "862908c059477f3286256b41d336042f9a5f3bc4f8b89491f4308d657df90681"
+    ],
+    "Height.png.007": [
+      "862908c059477f3286256b41d336042f9a5f3bc4f8b89491f4308d657df90681",
+      "Non-Color",
+      "STRAIGHT",
+      "862908c059477f3286256b41d336042f9a5f3bc4f8b89491f4308d657df90681"
+    ],
+    "Height.png.008": [
+      "dbf56d374a249139d673ae54165280626e3e63680171dc94d17960848a0b6ed6",
+      "Non-Color",
+      "STRAIGHT",
+      "dbf56d374a249139d673ae54165280626e3e63680171dc94d17960848a0b6ed6"
+    ],
+    "NormalGL.png": [
+      "56b2b3dc2d61e7ccbf12ee9bd1826725206846e13eb150aa1bf2cbdec7fa6b3f",
+      "Non-Color",
+      "STRAIGHT",
+      "56b2b3dc2d61e7ccbf12ee9bd1826725206846e13eb150aa1bf2cbdec7fa6b3f"
+    ],
+    "NormalGL.png.001": [
+      "56b2b3dc2d61e7ccbf12ee9bd1826725206846e13eb150aa1bf2cbdec7fa6b3f",
+      "Non-Color",
+      "STRAIGHT",
+      "56b2b3dc2d61e7ccbf12ee9bd1826725206846e13eb150aa1bf2cbdec7fa6b3f"
+    ],
+    "NormalGL.png.002": [
+      "56b2b3dc2d61e7ccbf12ee9bd1826725206846e13eb150aa1bf2cbdec7fa6b3f",
+      "Non-Color",
+      "STRAIGHT",
+      "56b2b3dc2d61e7ccbf12ee9bd1826725206846e13eb150aa1bf2cbdec7fa6b3f"
+    ],
+    "NormalGL.png.003": [
+      "bd408b731ce9720cb08490f56748d6dcfc34393c78651819da090ac3acbf326d",
+      "Non-Color",
+      "STRAIGHT",
+      "bd408b731ce9720cb08490f56748d6dcfc34393c78651819da090ac3acbf326d"
+    ],
+    "NormalGL.png.004": [
+      "884617ecd1c64bd08a014cfc6bac33b7c8aaf2e77a82c9bcb24f086a93a83aca",
+      "Non-Color",
+      "STRAIGHT",
+      "884617ecd1c64bd08a014cfc6bac33b7c8aaf2e77a82c9bcb24f086a93a83aca"
+    ],
+    "NormalGL.png.005": [
+      "bd408b731ce9720cb08490f56748d6dcfc34393c78651819da090ac3acbf326d",
+      "Non-Color",
+      "STRAIGHT",
+      "bd408b731ce9720cb08490f56748d6dcfc34393c78651819da090ac3acbf326d"
+    ],
+    "NormalGL.png.006": [
+      "6ef4134f9c791cf9d624908669204120b26373713f4ab70108f53ff5c1077aee",
+      "Non-Color",
+      "STRAIGHT",
+      "6ef4134f9c791cf9d624908669204120b26373713f4ab70108f53ff5c1077aee"
+    ],
+    "NormalGL.png.007": [
+      "6ef4134f9c791cf9d624908669204120b26373713f4ab70108f53ff5c1077aee",
+      "Non-Color",
+      "STRAIGHT",
+      "6ef4134f9c791cf9d624908669204120b26373713f4ab70108f53ff5c1077aee"
+    ],
+    "NormalGL.png.008": [
+      "06b6e10217b316c297aa6e4da34b5a0435c75bac478a4dce6a80779ac1fe0193",
+      "Non-Color",
+      "STRAIGHT",
+      "06b6e10217b316c297aa6e4da34b5a0435c75bac478a4dce6a80779ac1fe0193"
+    ],
+    "Roughness.jpg": [
+      "ff9dc8476f0d37bb4f3cdfdef4bbd6e1ec2793bdbe0b2f2d4e118e2aec42f65f",
+      "Non-Color",
+      "STRAIGHT",
+      "ff9dc8476f0d37bb4f3cdfdef4bbd6e1ec2793bdbe0b2f2d4e118e2aec42f65f"
+    ],
+    "Roughness.jpg.001": [
+      "aa82663b62ab5960794ae8fa3eb5723ccdfbe011963b7500289cedf111864562",
+      "Non-Color",
+      "STRAIGHT",
+      "aa82663b62ab5960794ae8fa3eb5723ccdfbe011963b7500289cedf111864562"
+    ],
+    "Roughness.jpg.002": [
+      "d41bd9bfc3a8fc723483645cfd267e8366fd82aa52d5f5095b821d27e60a0ba6",
+      "Non-Color",
+      "STRAIGHT",
+      "d41bd9bfc3a8fc723483645cfd267e8366fd82aa52d5f5095b821d27e60a0ba6"
+    ],
+    "Roughness.jpg.003": [
+      "1568ab4bf36dde5b110da687f92ae06fc277d8456aa43ab92ef26395071093b2",
+      "Non-Color",
+      "STRAIGHT",
+      "1568ab4bf36dde5b110da687f92ae06fc277d8456aa43ab92ef26395071093b2"
+    ],
+    "Roughness.jpg.004": [
+      "d41bd9bfc3a8fc723483645cfd267e8366fd82aa52d5f5095b821d27e60a0ba6",
+      "Non-Color",
+      "STRAIGHT",
+      "d41bd9bfc3a8fc723483645cfd267e8366fd82aa52d5f5095b821d27e60a0ba6"
+    ],
+    "Roughness.jpg.005": [
+      "1c15a84fb4f05031a5482d22c53c4d91acc1a107b22fec0f3d103c538edce372",
+      "Non-Color",
+      "STRAIGHT",
+      "1c15a84fb4f05031a5482d22c53c4d91acc1a107b22fec0f3d103c538edce372"
+    ],
+    "Roughness.jpg.006": [
+      "6a66bf8d28a5c7abffe455e94d6cfe35fbf9acb9dc71b97598ec62ed0766b275",
+      "Non-Color",
+      "STRAIGHT",
+      "6a66bf8d28a5c7abffe455e94d6cfe35fbf9acb9dc71b97598ec62ed0766b275"
+    ],
+    "Roughness.jpg.007": [
+      "24ec46cad9ee3d4e1cfbf749a38c073f137f2b6e1123aef86f96e8be149043b4",
+      "Non-Color",
+      "STRAIGHT",
+      "24ec46cad9ee3d4e1cfbf749a38c073f137f2b6e1123aef86f96e8be149043b4"
+    ],
+    "Roughness.jpg.008": [
+      "798b17d3b9e0e65bb48624f126363aac030ff5ab84207a23350fc291f6ad10fa",
+      "Non-Color",
+      "STRAIGHT",
+      "798b17d3b9e0e65bb48624f126363aac030ff5ab84207a23350fc291f6ad10fa"
+    ]
+  }
+}

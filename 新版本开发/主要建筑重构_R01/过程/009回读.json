@@ -1,0 +1,82 @@
+{
+  "code": "009",
+  "title": "朝陽院",
+  "design": "正阶入院，东山开次门作陪阶，西侧槛窗与靠坐",
+  "file": "009 朝陽院 · 重构 R01.blend",
+  "sha": "30f1eba0b9cf0628b178a67c55a57efb86d0901f0825bfb71a0fc21f940dc174",
+  "audit": {
+    "code": "009",
+    "title": "朝陽院",
+    "design": "正阶入院，东山开次门作陪阶，西侧槛窗与靠坐",
+    "objects": 2461,
+    "meshes": 724,
+    "faces": 3494143,
+    "bounds": [
+      -7.8514,
+      -5.952,
+      -0.0,
+      8.722,
+      5.491,
+      8.0836
+    ],
+    "size": [
+      16.5734,
+      11.443,
+      8.0836
+    ],
+    "posts": 12,
+    "bearing_posts": 10,
+    "eaves": 1,
+    "beam_z": [
+      4.31
+    ],
+    "max_joint_mm": 0.0,
+    "max_offset_mm": 0.016,
+    "stairs": [
+      5,
+      5
+    ],
+    "rise_mm": [
+      168.0,
+      168.0
+    ],
+    "plaque": "朝陽院",
+    "roles": {
+      "其他": 367,
+      "铺地": 81,
+      "踏步": 24,
+      "屋盖": 537,
+      "瓦作": 4,
+      "铺作": 1333,
+      "柱头枋": 24,
+      "拱眼壁": 10,
+      "方础": 12,
+      "覆盆": 12,
+      "柱身": 12,
+      "门槛": 2,
+      "格扇": 12,
+      "门环": 4,
+      "匾作": 6,
+      "题字": 3,
+      "廊灯": 18
+    },
+    "stock": [
+      "001.blend",
+      "104.blend"
+    ],
+    "linked_meshes": 715,
+    "leaf_height_m": 2.451,
+    "leaf_min_width_m": 0.28,
+    "open_angles": [
+      -42,
+      42
+    ]
+  },
+  "builder": "bd190cf354871a6240eea8338a3649f052cd24fdf793dc9e80aeca7002b5963f",
+  "deps": {
+    "001.blend": "99ce1b828d4760285bf39512e6f192e7405f433e1e7f25288cc5fa0aad4c7d49",
+    "104.blend": "fefdb5cec4ca54f3778e0542f081b8d49900bb0341ac7812a534a065169a5cc2"
+  },
+  "reopened": true,
+  "measured_by": "ccc195b2fe99714a5dcab85350caf93802a157bd86bdaa7f06f27200f65c801b"
+}

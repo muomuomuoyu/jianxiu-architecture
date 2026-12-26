@@ -1,0 +1,422 @@
+{
+  "source": "历史资料/018 · 朱木牌坊.blend",
+  "sha": "b483fdabe98106f53d1795f857b0c04dcb303e201922364af65e160a5769aeab",
+  "frame": 0.0,
+  "offset": [
+    26.36301040649414,
+    187.75167846679688,
+    0.0
+  ],
+  "config": {
+    "pos": [
+      -7.405551910400391,
+      -17.609880447387695,
+      5.302366256713867
+    ],
+    "rot": [
+      1.623155951499939,
+      -3.317394003943264e-08,
+      -0.31415924429893494
+    ],
+    "lens": 64,
+    "w": 1536,
+    "h": 1024,
+    "world": 0.69,
+    "sun": 2.2,
+    "dir": [
+      0.62,
+      0.73,
+      -1
+    ],
+    "seed": 104,
+    "exposure": 0,
+    "display": "AgX",
+    "look": "None",
+    "samples": 14,
+    "items": "m",
+    "sensor": 36
+  },
+  "device": "GPU",
+  "texture_limit": "1024",
+  "image": "c9e2d10101b7f1b1c6783f94b3cfee9d8e5c8ce7f755f1b488eeec3a841b41ef",
+  "sources": {
+    "AAA_M8_rough_wood_Diffuse.002": [
+      "0bd2b3195db9b54d55aa0f842801220ec5e1d389f5fc1e670b378bdaca3f8e7b",
+      "sRGB",
+      "STRAIGHT",
+      "24f75cbc57fd44a052316fd21742b89655a8ee396044aa05d578f5237a0e77f4"
+    ],
+    "AAA_M8_rough_wood_nor_gl.002": [
+      "b75cb1e989407e442c3255f3e05ea8c40162c0e5dc2efc9ef2515fce61319194",
+      "Non-Color",
+      "STRAIGHT",
+      "28e456368d7771ff2278c9dbbdf13c0504283ab1430c4884acfe30c6c5313d47"
+    ],
+    "AAA_M8_rough_wood_Rough.002": [
+      "38343cb062e7fadcda513ded0b17271c9d7f1da56765d03508dc84c8ff1bd475",
+      "Non-Color",
+      "STRAIGHT",
+      "3625b6e10433338c97b863c66c0cb872da5f9f1e6d330607f2a623a862703dd2"
+    ],
+    "AAA_M8_wood_table_001_Diffuse": [
+      "63ae5cd186197b40f18bc020fe2b652bb08df4d9fc6240c6cbf8a7e3bc32c096",
+      "sRGB",
+      "STRAIGHT",
+      "bd22eb45594b7a33f23ebe5a8bfbef79078f385a21ffa7b68955c6fa175e5872"
+    ],
+    "AAA_M8_wood_table_001_Diffuse.002": [
+      "63ae5cd186197b40f18bc020fe2b652bb08df4d9fc6240c6cbf8a7e3bc32c096",
+      "sRGB",
+      "STRAIGHT",
+      "bd22eb45594b7a33f23ebe5a8bfbef79078f385a21ffa7b68955c6fa175e5872"
+    ],
+    "AAA_M8_wood_table_001_nor_gl": [
+      "d56f02c911391267ddc6adc92e8a5bc29b9803196e8d57ad5b9702e6c842dc28",
+      "Non-Color",
+      "STRAIGHT",
+      "66f81c1aa3280ba82b2869a53e52670d781f1abc40df618c501a48fd3ed959d4"
+    ],
+    "AAA_M8_wood_table_001_nor_gl.002": [
+      "d56f02c911391267ddc6adc92e8a5bc29b9803196e8d57ad5b9702e6c842dc28",
+      "Non-Color",
+      "STRAIGHT",
+      "66f81c1aa3280ba82b2869a53e52670d781f1abc40df618c501a48fd3ed959d4"
+    ],
+    "AAA_M8_wood_table_001_Rough": [
+      "c788876d80e4d96598590631f8de92447fb1b0ba1265a812514ee717d270ac3e",
+      "Non-Color",
+      "STRAIGHT",
+      "0536233ae44f7dfb0ad6fbbda894303962798b6cb638e86752086dcbe6ba2c38"
+    ],
+    "AAA_M8_wood_table_001_Rough.002": [
+      "c788876d80e4d96598590631f8de92447fb1b0ba1265a812514ee717d270ac3e",
+      "Non-Color",
+      "STRAIGHT",
+      "0536233ae44f7dfb0ad6fbbda894303962798b6cb638e86752086dcbe6ba2c38"
+    ],
+    "Bluestone_BaseColor.png.001": [
+      "fad274106f3900e60848a6083161f9b2d64c59675675bb45e30e53579514b644",
+      "sRGB",
+      "STRAIGHT",
+      "fad274106f3900e60848a6083161f9b2d64c59675675bb45e30e53579514b644"
+    ],
+    "Bluestone_Normal.png.001": [
+      "866b4460787334dd1c4dcc0d9ad193fd7f69810c6f2295a96151e502a652bbbd",
+      "Non-Color",
+      "STRAIGHT",
+      "866b4460787334dd1c4dcc0d9ad193fd7f69810c6f2295a96151e502a652bbbd"
+    ],
+    "Bluestone_ORM.png.001": [
+      "671c428fec29122ad19fbd239e3416cac8d77c4c19521553c668d0454c157b94",
+      "Non-Color",
+      "STRAIGHT",
+      "671c428fec29122ad19fbd239e3416cac8d77c4c19521553c668d0454c157b94"
+    ],
+    "Bronze_BaseColor.png": [
+      "6dc8abdb3482bafc557524abcc557bd682456c1abc91920380b90b9eb0e2dc82",
+      "sRGB",
+      "STRAIGHT",
+      "6dc8abdb3482bafc557524abcc557bd682456c1abc91920380b90b9eb0e2dc82"
+    ],
+    "Bronze_Normal.png": [
+      "3c1e015b23facc3cc868252a77bb31ac86a1b6a0838938a07335e08deb15dbef",
+      "Non-Color",
+      "STRAIGHT",
+      "3c1e015b23facc3cc868252a77bb31ac86a1b6a0838938a07335e08deb15dbef"
+    ],
+    "Bronze_ORM.png": [
+      "20e2b0c8570f4ff4d7af6083088620bc66031ff3786bf03f716ec632d65f821c",
+      "Non-Color",
+      "STRAIGHT",
+      "20e2b0c8570f4ff4d7af6083088620bc66031ff3786bf03f716ec632d65f821c"
+    ],
+    "Cedar_BaseColor.png": [
+      "7fd21cd3b6353c5cd59f638dce8fbfeac7148fb1901981cd512906a8101786f1",
+      "sRGB",
+      "STRAIGHT",
+      "7fd21cd3b6353c5cd59f638dce8fbfeac7148fb1901981cd512906a8101786f1"
+    ],
+    "Cedar_Normal.png": [
+      "7536ed6a2c86f10677f0e3a33fc294487af860298ba507b3217ac103b5b671ee",
+      "Non-Color",
+      "STRAIGHT",
+      "7536ed6a2c86f10677f0e3a33fc294487af860298ba507b3217ac103b5b671ee"
+    ],
+    "Cedar_ORM.png": [
+      "756a87d5f5ae3e23602fae998de3793c1a594be35c8d96582d5c4da4edb6ba73",
+      "Non-Color",
+      "STRAIGHT",
+      "756a87d5f5ae3e23602fae998de3793c1a594be35c8d96582d5c4da4edb6ba73"
+    ],
+    "crepe_satin_NormalGL.jpg.002": [
+      "e1c02b7ce403e2ed494972abd91370222db88e27949eb1c5ad38a1ebf9c580f1",
+      "Non-Color",
+      "STRAIGHT",
+      "63ef95a42b84b5a92d54a4f11da62617866baecabb7f29538652dbcf7865a4d3"
+    ],
+    "Gneiss_BaseColor.png": [
+      "4f1e3bffc42648cbb2c2eb0f63240413d8b08fb3e6ade6831508fa59a11177ce",
+      "sRGB",
+      "STRAIGHT",
+      "4f1e3bffc42648cbb2c2eb0f63240413d8b08fb3e6ade6831508fa59a11177ce"
+    ],
+    "Gneiss_Normal.png": [
+      "290da6cdf215f443a93a246ae654af1585b46c56949e6ccad512e47d6c4cb5c8",
+      "Non-Color",
+      "STRAIGHT",
+      "290da6cdf215f443a93a246ae654af1585b46c56949e6ccad512e47d6c4cb5c8"
+    ],
+    "Gneiss_ORM.png": [
+      "4fc28cedcfc615600b4966ab734ff64e9beda7857f8f921230b2d5dce7777b19",
+      "Non-Color",
+      "STRAIGHT",
+      "4fc28cedcfc615600b4966ab734ff64e9beda7857f8f921230b2d5dce7777b19"
+    ],
+    "Image_3": [
+      "ffa20ea40c39242c760362052f2e6c7326268324c205722503651de1ea999c0f",
+      "sRGB",
+      "CHANNEL_PACKED",
+      "ffa20ea40c39242c760362052f2e6c7326268324c205722503651de1ea999c0f"
+    ],
+    "Image_4": [
+      "624be3ba854e61f0842549b0cd49c39a66b81021cec7d0cef48312677be7a9f8",
+      "Non-Color",
+      "CHANNEL_PACKED",
+      "624be3ba854e61f0842549b0cd49c39a66b81021cec7d0cef48312677be7a9f8"
+    ],
+    "Image_5": [
+      "dc05cb432db777fc0da904bd037a7637eccc92cf211c5fc59ec82f6c0c582262",
+      "Non-Color",
+      "CHANNEL_PACKED",
+      "dc05cb432db777fc0da904bd037a7637eccc92cf211c5fc59ec82f6c0c582262"
+    ],
+    "Lacquer_BaseColor.png": [
+      "0ccf604446b67a702ffa93e711a10eac2b763af66eeb3d275b6bb7df530bc25e",
+      "sRGB",
+      "STRAIGHT",
+      "0ccf604446b67a702ffa93e711a10eac2b763af66eeb3d275b6bb7df530bc25e"
+    ],
+    "Lacquer_Normal.png": [
+      "201b1ca3551be1aa2150c4286070d11f26814c420746739d83440b5469a6a926",
+      "Non-Color",
+      "STRAIGHT",
+      "201b1ca3551be1aa2150c4286070d11f26814c420746739d83440b5469a6a926"
+    ],
+    "Lacquer_ORM.png": [
+      "247936eaabb029d3a75ecfbae165e3551aadf792cfbaa1fbfbae4a65305afbcf",
+      "Non-Color",
+      "STRAIGHT",
+      "247936eaabb029d3a75ecfbae165e3551aadf792cfbaa1fbfbae4a65305afbcf"
+    ],
+    "屋面 · 远景瓦列法线": [
+      "9f1d0cefcca5dda4fa572db32b79f0f80fb39e408a439b3a9f1fba80009d69ca",
+      "Non-Color",
+      "CHANNEL_PACKED",
+      "9f1d0cefcca5dda4fa572db32b79f0f80fb39e408a439b3a9f1fba80009d69ca"
+    ],
+    "屋面 · 远景瓦列色彩与粗糙度": [
+      "a69b9405966254a470bbaa8acf7273bbef991b122290248c96cc52b11c46e732",
+      "sRGB",
+      "CHANNEL_PACKED",
+      "a69b9405966254a470bbaa8acf7273bbef991b122290248c96cc52b11c46e732"
+    ],
+    "屋面 · 青瓦与莲纹法线": [
+      "b77a5b433410cc8a9c9d4f312d4f042a51da807fe02acee8865dabaae622df62",
+      "Non-Color",
+      "CHANNEL_PACKED",
+      "b77a5b433410cc8a9c9d4f312d4f042a51da807fe02acee8865dabaae622df62"
+    ],
+    "屋面 · 青瓦与莲纹法线.001": [
+      "b77a5b433410cc8a9c9d4f312d4f042a51da807fe02acee8865dabaae622df62",
+      "Non-Color",
+      "CHANNEL_PACKED",
+      "b77a5b433410cc8a9c9d4f312d4f042a51da807fe02acee8865dabaae622df62"
+    ],
+    "屋面 · 青瓦色彩与粗糙度": [
+      "e497c70424675516cef1646ee026928172b98f585af9b435a7c71d092c2366e4",
+      "sRGB",
+      "CHANNEL_PACKED",
+      "e497c70424675516cef1646ee026928172b98f585af9b435a7c71d092c2366e4"
+    ],
+    "屋面 · 青瓦色彩与粗糙度.001": [
+      "e497c70424675516cef1646ee026928172b98f585af9b435a7c71d092c2366e4",
+      "sRGB",
+      "CHANNEL_PACKED",
+      "e497c70424675516cef1646ee026928172b98f585af9b435a7c71d092c2366e4"
+    ],
+    "山门 · 台基石 · 深灰.001": [
+      "9f4e7f972cea843d284a460b0d4eb640c25fda8f889333bc639b3d863c9d0219",
+      "sRGB",
+      "STRAIGHT",
+      "9f4e7f972cea843d284a460b0d4eb640c25fda8f889333bc639b3d863c9d0219"
+    ],
+    "山门 · 山门石 · 暖灰花岗岩.001": [
+      "ff91fe421eb29b10a702fab84f0f73c4c95ee3968f01a6420eca3b8ec97b6007",
+      "sRGB",
+      "STRAIGHT",
+      "ff91fe421eb29b10a702fab84f0f73c4c95ee3968f01a6420eca3b8ec97b6007"
+    ],
+    "山门 · 木柱 · 暗朱漆": [
+      "54d998052117f7f9f70dee1c8ebacd50fa27174a826f77c260a88e788eea3c4c",
+      "sRGB",
+      "STRAIGHT",
+      "54d998052117f7f9f70dee1c8ebacd50fa27174a826f77c260a88e788eea3c4c"
+    ],
+    "山门 · 木柱 · 暗朱漆.001": [
+      "54d998052117f7f9f70dee1c8ebacd50fa27174a826f77c260a88e788eea3c4c",
+      "sRGB",
+      "STRAIGHT",
+      "54d998052117f7f9f70dee1c8ebacd50fa27174a826f77c260a88e788eea3c4c"
+    ],
+    "山门 · 枋栱 · 古杉": [
+      "10f4d5392415f3b41cae97531f541413394152de47c393561201af1e7f5699cc",
+      "sRGB",
+      "STRAIGHT",
+      "10f4d5392415f3b41cae97531f541413394152de47c393561201af1e7f5699cc"
+    ],
+    "山门 · 枋栱 · 古杉.001": [
+      "10f4d5392415f3b41cae97531f541413394152de47c393561201af1e7f5699cc",
+      "sRGB",
+      "STRAIGHT",
+      "10f4d5392415f3b41cae97531f541413394152de47c393561201af1e7f5699cc"
+    ],
+    "山门 · 枋栱 · 古杉.002": [
+      "10f4d5392415f3b41cae97531f541413394152de47c393561201af1e7f5699cc",
+      "sRGB",
+      "STRAIGHT",
+      "10f4d5392415f3b41cae97531f541413394152de47c393561201af1e7f5699cc"
+    ],
+    "山门 · 瓦作 · 青灰陶": [
+      "83b3eb4f1d9da1a7da48f811e85428b8cad175a82e089ab7d557e387ee8a53eb",
+      "sRGB",
+      "STRAIGHT",
+      "83b3eb4f1d9da1a7da48f811e85428b8cad175a82e089ab7d557e387ee8a53eb"
+    ],
+    "山门 · 瓦作 · 青灰陶.001": [
+      "83b3eb4f1d9da1a7da48f811e85428b8cad175a82e089ab7d557e387ee8a53eb",
+      "sRGB",
+      "STRAIGHT",
+      "83b3eb4f1d9da1a7da48f811e85428b8cad175a82e089ab7d557e387ee8a53eb"
+    ],
+    "法线 · 山门 · 浮雕 · 浅灰阶石.001": [
+      "324f2016b891e0cbed132dfec3e2eb997ad9885ee87a0d3a64bebd03cb95ff93",
+      "Non-Color",
+      "STRAIGHT",
+      "324f2016b891e0cbed132dfec3e2eb997ad9885ee87a0d3a64bebd03cb95ff93"
+    ],
+    "法线 · 山门 · 题字 · 哑金": [
+      "35434eff6efdbf90810b309fb54fff4da398ef0ba7fbec5defce507887688ca8",
+      "Non-Color",
+      "STRAIGHT",
+      "35434eff6efdbf90810b309fb54fff4da398ef0ba7fbec5defce507887688ca8"
+    ],
+    "法线 · 山门 · 题字 · 哑金.001": [
+      "35434eff6efdbf90810b309fb54fff4da398ef0ba7fbec5defce507887688ca8",
+      "Non-Color",
+      "STRAIGHT",
+      "35434eff6efdbf90810b309fb54fff4da398ef0ba7fbec5defce507887688ca8"
+    ],
+    "法线 · 山门 · 题字 · 哑金.002": [
+      "35434eff6efdbf90810b309fb54fff4da398ef0ba7fbec5defce507887688ca8",
+      "Non-Color",
+      "STRAIGHT",
+      "35434eff6efdbf90810b309fb54fff4da398ef0ba7fbec5defce507887688ca8"
+    ],
+    "瓦作 · 烧色分布": [
+      "10a26171dbd4fcf36d5bc624f283dc3feb7c48500b9e42d2b72e27a21985b156",
+      "Non-Color",
+      "STRAIGHT",
+      "10a26171dbd4fcf36d5bc624f283dc3feb7c48500b9e42d2b72e27a21985b156"
+    ],
+    "瓦作 · 烧色分布.001": [
+      "10a26171dbd4fcf36d5bc624f283dc3feb7c48500b9e42d2b72e27a21985b156",
+      "Non-Color",
+      "STRAIGHT",
+      "10a26171dbd4fcf36d5bc624f283dc3feb7c48500b9e42d2b72e27a21985b156"
+    ],
+    "院落 · 窑色磨耗三通道": [
+      "6092501bd7eddb1a7eb58da235e14f0a4ff6689f2e1fce04e3dd7847abee22c6",
+      "Non-Color",
+      "STRAIGHT",
+      "6092501bd7eddb1a7eb58da235e14f0a4ff6689f2e1fce04e3dd7847abee22c6"
+    ],
+    "院落 · 窑色磨耗三通道.001": [
+      "6092501bd7eddb1a7eb58da235e14f0a4ff6689f2e1fce04e3dd7847abee22c6",
+      "Non-Color",
+      "STRAIGHT",
+      "6092501bd7eddb1a7eb58da235e14f0a4ff6689f2e1fce04e3dd7847abee22c6"
+    ],
+    "题材3 / foil / Metallic": [
+      "338976c9f19914d78c31473164cf71766a71005eec9621796d0186b97bf4376e",
+      "Non-Color",
+      "STRAIGHT",
+      "986748c6af8f720543c320101f1ed08c2400538cdb139f052fb19731dcdb3db9"
+    ],
+    "题材3 / foil / NormalGL": [
+      "698ee90c5fc793b5f6f1d646f77238e233c298e319a9173da706b9792298dc04",
+      "Non-Color",
+      "STRAIGHT",
+      "ad1f9667df986567fdb6296a652f468bf4741db84a88cc7b0ecb5dddf13b1721"
+    ],
+    "题材3 / foil / Roughness": [
+      "0060975492e4e6014246e0c0af2b2afc9dfff8de2eaf20f718f2f7ff64bfaabc",
+      "Non-Color",
+      "STRAIGHT",
+      "886cda057f0ce979c641b0cd58e7f6f4eb096470453f4ea384065b3896c0c295"
+    ],
+    "题材3 / foil / 浅金箔_Color": [
+      "998d6eb7b58c72e286b8dd7ffaa4c2a45b972825d25aa7ef51336e0c456f3b29",
+      "sRGB",
+      "STRAIGHT",
+      "b8f9f8676df1e3f9471b92fadef012865ff751a033ff0c015ea5fdc313b4cdb0"
+    ],
+    "题材3 / lacquer / NormalGL": [
+      "93eedb73e2a6ad1297231e7e8e5662d59cbe333beed4d3eac06c31aa2385cfc5",
+      "Non-Color",
+      "STRAIGHT",
+      "bb37902a83c0fffa407b8a8a6474409e4a136d77cb603e22a9eedea0d8666421"
+    ],
+    "题材3 / lacquer / Roughness": [
+      "78e111b630190623bfbb4b17ae374287b301713b4be120d81036b9a25f691f37",
+      "Non-Color",
+      "STRAIGHT",
+      "0e2b31fc1da0d67f18808909eeccb4ca886b78858925756efc13ad96a95bd320"
+    ],
+    "题材3 / lacquer / 栗红磨边_Color": [
+      "1aadbedb2416bbad399f2c80be4571894a357d24ce7458ca1f08c6a498ed2795",
+      "sRGB",
+      "STRAIGHT",
+      "e457cf5e2cd4b939e716c3054a1e74de21affa0fe26cab700aaeb248fe3186aa"
+    ],
+    "题材3 / lacquer / 靛青漆_Color": [
+      "ce4b35f5028b864a3def11a83add67ad4285e5e70fa767271d8dfe6a2c949cc0",
+      "sRGB",
+      "STRAIGHT",
+      "00e003cfc71e1af5142df27e2744f8925e46ffa829ea0ed2f1d218ffc9a3d1b0"
+    ],
+    "题材3 / oiled / NormalGL": [
+      "af60edb17edee987ecc510d5fd6766a58bb7ffe9368f7a393d0c89a1883d6dd0",
+      "Non-Color",
+      "STRAIGHT",
+      "e086fc8eef98ab057cf90731208b37510b3cb2790e163e2369192bb785bf032b"
+    ],
+    "题材3 / oiled / Roughness": [
+      "7f224e1080a5425ab85d91c368b51aef5f67c27db2b0f6d8fefed1c408a68773",
+      "Non-Color",
+      "STRAIGHT",
+      "21aceb783c5db2d019bf063e0d869d99ac49ffdc848c6c5b76d340f7afcb674a"
+    ],
+    "题材3 / oiled / 栗壳色木_Color": [
+      "ff7fc9cbd5be08387109ae6c0841a84825eb66f7b6bb02f0a640ea0ac6305bcf",
+      "sRGB",
+      "STRAIGHT",
+      "10b4da276ba625aae8c82f16ea9fe925b20172cf7f3e0fa55ea12569f33d70dd"
+    ],
+    "题材3 / 磨口 / 擦拭分区": [
+      "9de2ceae85f7863ac54581b5addf8c5a588576992b75cb88793beae1c09662b3",
+      "Non-Color",
+      "STRAIGHT",
+      "e77fc2407364d899113fa17420e662e869431fd18b467badccc171f092ba41ad"
+    ]
+  }
+}

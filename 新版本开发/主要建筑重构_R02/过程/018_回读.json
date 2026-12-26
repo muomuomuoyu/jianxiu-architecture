@@ -1,0 +1,138 @@
+{
+  "code": "018",
+  "title": "山门朱木坊",
+  "source": "018 山门朱木坊 · 重构 R01.blend",
+  "sourceSha": "2b4606b7db3690b33a09f2363947ab8405d3db2959111ebf0f035a8348685aa6",
+  "file": "018 山门朱木坊 · 重构 R02.blend",
+  "sha": "902fcd44332df4ffae6370317dcac09ea4bc70480f9267fab3355dc1cf091f11",
+  "deps": {
+    "001.blend": "99ce1b828d4760285bf39512e6f192e7405f433e1e7f25288cc5fa0aad4c7d49",
+    "104.blend": "fefdb5cec4ca54f3778e0542f081b8d49900bb0341ac7812a534a065169a5cc2"
+  },
+  "baseline": {
+    "code": "018",
+    "title": "山门朱木坊",
+    "design": "四柱三间高低三楼，朱木戗杆、格心、八角绢灯、原山门题额和曲面分垄瓦。",
+    "objects": 1189,
+    "meshes": 83,
+    "faces": 2110925,
+    "bounds": [
+      -8.0715,
+      -2.0884,
+      0.0,
+      8.0715,
+      2.0884,
+      10.92
+    ],
+    "size": [
+      16.1429,
+      4.1769,
+      10.92
+    ],
+    "posts": 4,
+    "roles": {
+      "V14原构件": 566,
+      "V14铺作": 570,
+      "原题匾": 8,
+      "实作": 32,
+      "屋面": 12,
+      "移装": 1
+    },
+    "stock": [
+      "001.blend",
+      "104.blend"
+    ],
+    "linked_meshes": 48,
+    "eaves": 3,
+    "passages": 3,
+    "axes": [
+      -7.15,
+      -3.4,
+      3.4,
+      7.15
+    ],
+    "plaque": "山門",
+    "plaque_x": [
+      0.542,
+      -0.511
+    ],
+    "max_joint_mm": 0.0,
+    "max_offset_mm": 0.01,
+    "geometrySlots": "2170b6ef3dd89331dd33c7e0e0471f33e949a91c92797098ae16ba0717d08402",
+    "overrides": 0
+  },
+  "audit": {
+    "code": "018",
+    "title": "山门朱木坊",
+    "design": "四柱三间高低三楼，朱木戗杆、格心、八角绢灯、原山门题额和曲面分垄瓦。前后戗杆补铜靴与穿销，额底补双层挂落、垂莲与支承。",
+    "objects": 1193,
+    "meshes": 87,
+    "faces": 2119613,
+    "bounds": [
+      -8.0715,
+      -2.0884,
+      0.0,
+      8.0715,
+      2.0884,
+      10.92
+    ],
+    "size": [
+      16.1429,
+      4.1769,
+      10.92
+    ],
+    "posts": 4,
+    "roles": {
+      "V14原构件": 566,
+      "V14铺作": 570,
+      "原题匾": 8,
+      "塔坊深化 · 木坊": 4,
+      "实作": 32,
+      "屋面": 12,
+      "移装": 1
+    },
+    "stock": [
+      "001.blend",
+      "104.blend"
+    ],
+    "linked_meshes": 48,
+    "eaves": 3,
+    "passages": 3,
+    "axes": [
+      -7.15,
+      -3.4,
+      3.4,
+      7.15
+    ],
+    "plaque": "山門",
+    "plaque_x": [
+      0.542,
+      -0.511
+    ],
+    "max_joint_mm": 0.0,
+    "max_offset_mm": 0.01,
+    "geometrySlots": "33269742bc56fcb1699c33a1f140341ff3440478fe39f02230ff71a69a2bf048",
+    "overrides": 24
+  },
+  "changes": {
+    "design": "前后戗杆补铜靴与穿销，额底补双层挂落、垂莲与支承。",
+    "instances": 4,
+    "unique": 4,
+    "newFaces": 8688,
+    "newUniqueFaces": 8688,
+    "materials": {
+      "swaps": {
+        "山门窑色": 24
+      },
+      "materialCount": 2,
+      "names": [
+        "R02 · 山门窑色 · 烟青烧陶",
+        "R02 · 山门窑色 · 脊瓦深黛"
+      ]
+    }
+  },
+  "driver": "c543f5e0153fa1968bbfd61bed6c1bf835861f149cec5b09008b29db35e78039",
+  "craft": "9c8069f739cbc2408daee07a9dc8b452325419e2772ca60d39920804ce6f1b98",
+  "script": "1ec8d4697ec15d55f95c33034a1e3b30f3881c0ab3c579cc729d3ebc7889ceba",
+  "reopened": true
+}

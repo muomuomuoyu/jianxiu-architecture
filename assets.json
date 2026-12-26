@@ -1,0 +1,170 @@
+[
+  {
+    "name": "R03-002.blend",
+    "path": "新版本开发/主要建筑重构_R03/002 文淵齋 · 重构 R03.blend",
+    "size": 15370379,
+    "sha256": "97e49074faa13385455e0044b3c05f83c76e6d8615db29ca58d3584d421e4caa"
+  },
+  {
+    "name": "R03-003.blend",
+    "path": "新版本开发/主要建筑重构_R03/003 问道院悬殿 · 重构 R03.blend",
+    "size": 12686951,
+    "sha256": "b56eb7c3b9a1c771a8f348e40365a0f64d6c05d0b851acb0fff8b58e9e0f8efb"
+  },
+  {
+    "name": "R03-005.blend",
+    "path": "新版本开发/主要建筑重构_R03/005 炼丹堂 · 重构 R03.blend",
+    "size": 5716304,
+    "sha256": "0609d2efeab3c202d5af3a13d25e4a38dbfc370638d49010278ff87e68287202"
+  },
+  {
+    "name": "R03-006.blend",
+    "path": "新版本开发/主要建筑重构_R03/006 傳功堂 · 重构 R03.blend",
+    "size": 4809221,
+    "sha256": "37c91ee1e0d1fa8195ad483674bf6760c078368419c996570fafd342732d5f67"
+  },
+  {
+    "name": "R03-009.blend",
+    "path": "新版本开发/主要建筑重构_R03/009 朝陽院 · 重构 R03.blend",
+    "size": 4069919,
+    "sha256": "5251469937ca0cb2101803493c771a11a6a0d8f54f7ff27433d2bdac83cc1d0c"
+  },
+  {
+    "name": "R03-010.blend",
+    "path": "新版本开发/主要建筑重构_R03/010 落霞院 · 重构 R03.blend",
+    "size": 4805869,
+    "sha256": "4c80a016437c7fce7c1888beb70e3fdb0dd85e7a3264f53762e7f6a412524205"
+  },
+  {
+    "name": "R03-013.blend",
+    "path": "新版本开发/主要建筑重构_R03/013 百兵閣 · 重构 R03.blend",
+    "size": 5695775,
+    "sha256": "8af06787e295349c339131bccf601b67dd14782eb28547c3d581f43719417b5b"
+  },
+  {
+    "name": "R03-014.blend",
+    "path": "新版本开发/主要建筑重构_R03/014 东崖栖霞阁 · 重构 R03.blend",
+    "size": 13412078,
+    "sha256": "1a3465e8cbc82678181dd93d1b2fa575df2dd2d82a6601016021cf3acd21a8c0"
+  },
+  {
+    "name": "R03-015.blend",
+    "path": "新版本开发/主要建筑重构_R03/015 镇山剑塔 · 重构 R03.blend",
+    "size": 19364569,
+    "sha256": "1f34d1ba9cdd95ffc06b9e70c39d108bd824ab26bd1b449ebbdd7e3faa2bdff2"
+  },
+  {
+    "name": "R03-016.blend",
+    "path": "新版本开发/主要建筑重构_R03/016 凌云塔 · 重构 R03.blend",
+    "size": 19278398,
+    "sha256": "49a5c2714f295333ca4242c7365cea0360b1b71a51b19162786844615bfc3b0c"
+  },
+  {
+    "name": "R03-017.blend",
+    "path": "新版本开发/主要建筑重构_R03/017 天剑宗全石雕牌坊 · 重构 R03.blend",
+    "size": 200699001,
+    "sha256": "c7fa91353eaa331d18343791a0a9ee89955bd0474fe25c43facf5a96803868ce"
+  },
+  {
+    "name": "R03-018.blend",
+    "path": "新版本开发/主要建筑重构_R03/018 山门朱木坊 · 重构 R03.blend",
+    "size": 10773596,
+    "sha256": "fa295b6cebfd6ab3a5066c4ce024d2e2b7e094a20f3b6f071dbb72dca9a5d45c"
+  },
+  {
+    "name": "LIB-001.blend",
+    "path": "新版本开发/主要建筑重构_R03/构件库/001.blend",
+    "size": 128576433,
+    "sha256": "99ce1b828d4760285bf39512e6f192e7405f433e1e7f25288cc5fa0aad4c7d49"
+  },
+  {
+    "name": "LIB-104.blend",
+    "path": "新版本开发/主要建筑重构_R03/构件库/104.blend",
+    "size": 493194739,
+    "sha256": "fefdb5cec4ca54f3778e0542f081b8d49900bb0341ac7812a534a065169a5cc2"
+  },
+  {
+    "name": "R02-002.blend",
+    "path": "新版本开发/主要建筑重构_R02/002 文淵齋 · 重构 R02.blend",
+    "size": 12059806,
+    "sha256": "3d92c8d13a207e7dc424b6cfd45b838b5c2c6264cfba9bde5591e7ab39e162f4"
+  },
+  {
+    "name": "R02-003.blend",
+    "path": "新版本开发/主要建筑重构_R02/003 问道院悬殿 · 重构 R02.blend",
+    "size": 12160577,
+    "sha256": "ce621dd293355fee48015b58dbfffa783f863473955c794ab0b03e1996c25430"
+  },
+  {
+    "name": "R02-005.blend",
+    "path": "新版本开发/主要建筑重构_R02/005 炼丹堂 · 重构 R02.blend",
+    "size": 5064065,
+    "sha256": "819e9546b12f06af85de3dc6031c9109ee3a88828e1f83e9ba5a4edfac0426b1"
+  },
+  {
+    "name": "R02-006.blend",
+    "path": "新版本开发/主要建筑重构_R02/006 傳功堂 · 重构 R02.blend",
+    "size": 3594870,
+    "sha256": "909e0503df25a24cbed427d33970fb2c97f269350a2c9a4bf72e15524ecf6508"
+  },
+  {
+    "name": "R02-009.blend",
+    "path": "新版本开发/主要建筑重构_R02/009 朝陽院 · 重构 R02.blend",
+    "size": 3744778,
+    "sha256": "bbd73f6ada3e5357a9bd2eef0ebd47b527deff8b6ef97a5902740a40e024afaa"
+  },
+  {
+    "name": "R02-010.blend",
+    "path": "新版本开发/主要建筑重构_R02/010 落霞院 · 重构 R02.blend",
+    "size": 3761500,
+    "sha256": "53f99eb129b08f5f56fb96674938923e52ab37ab41af227b1625e9757edbfa0d"
+  },
+  {
+    "name": "R02-013.blend",
+    "path": "新版本开发/主要建筑重构_R02/013 百兵閣 · 重构 R02.blend",
+    "size": 4343877,
+    "sha256": "5202e311b4649c3f2fcc4483610bf18eea4e2923a568b4dd19a4378f28405ed5"
+  },
+  {
+    "name": "R02-014.blend",
+    "path": "新版本开发/主要建筑重构_R02/014 东崖栖霞阁 · 重构 R02.blend",
+    "size": 13221029,
+    "sha256": "40fa0215623de55f246017861e9598f51d9b03aa5452c4f98cc98ef323848289"
+  },
+  {
+    "name": "R02-015.blend",
+    "path": "新版本开发/主要建筑重构_R02/015 镇山剑塔 · 重构 R02.blend",
+    "size": 19487400,
+    "sha256": "632fb0181e52675a9b48fb0dd1779498994a0edef0f24933aa719c6d02c82fb9"
+  },
+  {
+    "name": "R02-016.blend",
+    "path": "新版本开发/主要建筑重构_R02/016 凌云塔 · 重构 R02.blend",
+    "size": 19547799,
+    "sha256": "470cf2d1e7beb3ed5f036758a68cfb15abe187a3e1765546fec330fb145c2cce"
+  },
+  {
+    "name": "R02-017.blend",
+    "path": "新版本开发/主要建筑重构_R02/017 天剑宗全石雕牌坊 · 重构 R02.blend",
+    "size": 200190480,
+    "sha256": "ad6a2ed26f1310292260c9fc162a24dd6d056597ba70cdfc505f20e1f0a6ef35"
+  },
+  {
+    "name": "R02-018.blend",
+    "path": "新版本开发/主要建筑重构_R02/018 山门朱木坊 · 重构 R02.blend",
+    "size": 9014100,
+    "sha256": "902fcd44332df4ffae6370317dcac09ea4bc70480f9267fab3355dc1cf091f11"
+  },
+  {
+    "name": "V14-001.blend",
+    "path": "新版本开发/天剑殿与藏经阁_写实精修_V14/001 天剑殿（双匾）· 写实精修 V14.blend",
+    "size": 522047641,
+    "sha256": "5d004228826f2024cb7c1581d7df68d75be4cce65edbbc3fa66e28810a4e556b"
+  },
+  {
+    "name": "V14-104.blend",
+    "path": "新版本开发/天剑殿与藏经阁_写实精修_V14/104 迎泽式藏经阁 · 写实精修 V14.blend",
+    "size": 519919137,
+    "sha256": "5e80bf99c16a07a1923a2141e94ee85c7b0edd71d9ba90956b018164c6896eba"
+  }
+]
