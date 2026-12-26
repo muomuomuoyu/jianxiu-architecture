@@ -1,0 +1,24 @@
+# Blender inputs and local work are kept outside Git history.
+*.blend
+*.blend[0-9]*
+*.blend@
+*.blend.*
+*.part
+*.tmp
+*.log
+*.zip
+*.exe
+*.dll
+*.pdb
+__pycache__/
+*.py[cod]
+.cache/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+/tmp/
+/artifacts/
+/local/
+.memory/
+
